@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Návrhy hlavní stránky</title>
+<style>
+  :root { --pri: #1d2b7a; --dark: #121a52; --deep: #0b1038; --acc: #ff8a1f; --accd: #d96a05; --hi: #ffd23f; --hid: #d9ab14; --ink: #1a2040; --soft: #c9d2ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #2a2f45; font-family: system-ui, "Segoe UI", Roboto, sans-serif; color: #fff; }
+  header.top { text-align: center; padding: 20px 16px 4px; }
+  header.top h1 { margin: 0 0 6px; font-size: 1.6rem; }
+  header.top p { margin: 0; color: #b9c0dc; }
+  .row { display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; padding: 20px 16px 40px; }
+  .col { display: grid; gap: 10px; justify-items: center; }
+  .label { font-weight: 900; font-size: 1.25rem; }
+  .desc { max-width: 360px; color: #c9cfe6; text-align: center; font-size: .95rem; line-height: 1.4; }
+  .phone {
+    width: 360px; height: 760px; border-radius: 34px; overflow: hidden; position: relative;
+    border: 8px solid #10131f; box-shadow: 0 20px 50px rgba(0,0,0,.45); display: flex; flex-direction: column;
+    background: radial-gradient(ellipse at 50% 0%, #34479f 0%, var(--pri) 40%, var(--deep) 100%);
+  }
+  .status { height: 26px; background: var(--dark); flex: none; font-size: .75rem; padding: 5px 14px; color: #fff; opacity: .9; }
+  /* společné */
+  .hero { display: block; width: 100%; }
+  .title { text-align: center; font-weight: 900; font-size: 2rem; margin: 2px 0 0; text-shadow: 0 3px 0 rgba(0,0,0,.25); }
+  .pts { display: inline-block; background: rgba(0,0,0,.25); color: var(--hi); font-weight: 900; border-radius: 999px; padding: 4px 14px; font-size: 1.1rem; }
+  .big {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    background: var(--hi); color: var(--ink); border: 2px solid var(--hid); box-shadow: 0 5px 0 var(--hid);
+    border-radius: 20px; font-weight: 900; font-size: 1.5rem; padding: 18px;
+  }
+  .icons { display: flex; gap: 8px; justify-content: flex-end; padding: 8px 12px 0; }
+  .ico { width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.14); display: grid; place-items: center; font-size: 1.2rem; }
+  .player { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,.14); border-radius: 999px; padding: 6px 12px; font-weight: 800; font-size: .95rem; }
+
+  /* A: velké dlaždice pod sebou */
+  .a .tiles { display: grid; gap: 10px; padding: 0 14px 16px; }
+  .a .tile {
+    display: grid; grid-template-columns: 56px 1fr 20px; align-items: center; gap: 12px;
+    background: #fff; color: var(--ink); border-radius: 20px; padding: 12px 14px; box-shadow: 0 5px 0 rgba(0,0,0,.2);
+  }
+  .a .tile .em { font-size: 2.1rem; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: #eef1fb; }
+  .a .tile b { font-size: 1.25rem; display: block; }
+  .a .tile small { color: #5e6687; font-weight: 700; }
+  .a .tile i { font-style: normal; color: var(--acc); font-weight: 900; font-size: 1.3rem; }
+
+  /* B: mřížka karet */
+  .b .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 14px 16px; }
+  .b .card {
+    background: #fff; color: var(--ink); border-radius: 22px; padding: 14px 10px; text-align: center;
+    box-shadow: 0 5px 0 rgba(0,0,0,.2); display: grid; gap: 2px; justify-items: center;
+  }
+  .b .card .em { font-size: 2.6rem; line-height: 1.1; }
+  .b .card b { font-size: 1.2rem; }
+  .b .card small { color: #5e6687; font-weight: 700; font-size: .85rem; }
+  .b .card.me { background: rgba(255,255,255,.12); color: #fff; border: 2px dashed rgba(255,255,255,.35); box-shadow: none; }
+  .b .card.me small { color: var(--soft); }
+
+  /* C: výkop uprostřed + spodní lišta */
+  .c .topbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; }
+  .c .kick {
+    width: 200px; height: 200px; border-radius: 50%; margin: 8px auto 6px; display: grid; place-items: center; text-align: center;
+    background: radial-gradient(circle at 35% 30%, #ffe680, var(--hi) 55%, var(--hid));
+    box-shadow: 0 8px 0 #a8820b, 0 0 0 10px rgba(255,210,63,.18), 0 0 0 22px rgba(255,210,63,.08);
+    color: var(--ink); font-weight: 900; font-size: 1.7rem; line-height: 1.1;
+  }
+  .c .kick span { font-size: 3rem; display: block; }
+  .c .tabbar { margin-top: auto; display: grid; grid-template-columns: repeat(3, 1fr); background: var(--dark); border-top: 2px solid rgba(255,255,255,.08); }
+  .c .tab { text-align: center; padding: 12px 4px 14px; font-weight: 800; font-size: 1rem; }
+  .c .tab .em { font-size: 2rem; display: block; }
+  .c .tab small { display: block; color: var(--soft); font-weight: 700; font-size: .75rem; }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>YPSILAND – 3 návrhy hlavní stránky</h1>
+  <p>Čísla v kartách (medaile, rekord) jsou jen příklad – v aplikaci budou skutečná.</p>
+</header>
+
+<div class="row">
+  <!-- ===== A ===== -->
+  <div class="col">
+    <div class="label">A · Velké dlaždice</div>
+    <div class="phone a">
+      <div class="status">9:41</div>
+      <div class="icons"><span class="player">⚽ Kanonýr ✏️</span><span style="flex:1"></span><span class="ico">🎨</span><span class="ico">🔊</span></div>
+      <svg class="hero" viewBox="0 0 360 120"><rect x="110" y="10" width="140" height="80" rx="12" fill="#0b1038" stroke="#ff8a1f" stroke-width="5"/><text x="180" y="72" text-anchor="middle" font-family="Consolas,monospace" font-weight="900" font-size="44" fill="#ffd23f">I : Y</text><g fill="#ffd23f"><circle cx="60" cy="110" r="9"/><circle cx="300" cy="110" r="9"/></g><g fill="#4cc9f0"><circle cx="84" cy="106" r="9"/><circle cx="276" cy="106" r="9"/></g><g fill="#f15bb5"><circle cx="108" cy="110" r="9"/><circle cx="252" cy="110" r="9"/></g></svg>
+      <div class="title">YPSILAND</div>
+      <div style="text-align:center;margin:6px 0 12px"><span class="pts">⭐ 187 bodů</span></div>
+      <div style="padding:0 14px 12px"><div class="big">🏆 Trénink</div></div>
+      <div class="tiles">
+        <div class="tile"><span class="em">🏅</span><span><b>Medaile</b><small>4 medaile · další: 🥈 Hokej</small></span><i>›</i></div>
+        <div class="tile"><span class="em">🏆</span><span><b>Rekordy</b><small>Nejlepší trénink: 46 ⭐</small></span><i>›</i></div>
+        <div class="tile"><span class="em">📖</span><span><b>Slova</b><small>Vyjmenovaná slova B–Z</small></span><i>›</i></div>
+      </div>
+    </div>
+    <div class="desc">Všechna tlačítka stejně široká a velká, s obrázkem a krátkou informací. Vzhled a zvuk jako malé ikonky nahoře. Přehledné, nic nezapadne.</div>
+  </div>
+
+  <!-- ===== B ===== -->
+  <div class="col">
+    <div class="label">B · Mřížka karet</div>
+    <div class="phone b">
+      <div class="status">9:41</div>
+      <svg class="hero" viewBox="0 0 360 150"><g fill="#fff6c8" opacity=".25"><polygon points="30,10 60,10 150,150 -40,150"/><polygon points="300,10 330,10 400,150 210,150"/></g><rect x="100" y="20" width="160" height="90" rx="14" fill="#0b1038" stroke="#ff8a1f" stroke-width="5"/><text x="180" y="86" text-anchor="middle" font-family="Consolas,monospace" font-weight="900" font-size="50" fill="#ffd23f">I : Y</text><g><circle cx="20" cy="140" r="10" fill="#ff8a1f"/><circle cx="60" cy="136" r="10" fill="#4cc9f0"/><circle cx="100" cy="140" r="10" fill="#ffd23f"/><circle cx="140" cy="136" r="10" fill="#f15bb5"/><circle cx="180" cy="140" r="10" fill="#7bd389"/><circle cx="220" cy="136" r="10" fill="#ffd23f"/><circle cx="260" cy="140" r="10" fill="#4cc9f0"/><circle cx="300" cy="136" r="10" fill="#ff8a1f"/><circle cx="340" cy="140" r="10" fill="#f15bb5"/></g></svg>
+      <div class="title">YPSILAND</div>
+      <div style="text-align:center;margin:6px 0 12px"><span class="pts">⭐ 187 bodů</span></div>
+      <div style="padding:0 14px 10px"><div class="big">🏆 Trénink</div></div>
+      <div class="grid">
+        <div class="card"><span class="em">🏅</span><b>Medaile</b><small>4 získané</small></div>
+        <div class="card"><span class="em">🏆</span><b>Rekordy</b><small>nejlepší 46 ⭐</small></div>
+        <div class="card"><span class="em">📖</span><b>Slova</b><small>B L M P S V Z</small></div>
+        <div class="card me"><span class="em">⚽</span><b>Kanonýr</b><small>🎨 vzhled · 🔊 zvuk</small></div>
+      </div>
+    </div>
+    <div class="desc">Velký Trénink a pod ním čtyři stejně velké čtvercové karty s velkými obrázky. Hráč, vzhled a zvuk mají vlastní kartu. Hravější, jako v dětských hrách.</div>
+  </div>
+
+  <!-- ===== C ===== -->
+  <div class="col">
+    <div class="label">C · Výkop uprostřed</div>
+    <div class="phone c">
+      <div class="status">9:41</div>
+      <div class="topbar"><span class="player">⚽ Kanonýr ✏️</span><span class="pts">⭐ 187</span></div>
+      <div class="title" style="margin-top:6px">YPSILAND</div>
+      <div style="text-align:center;color:#c9d2ff;margin-bottom:6px">Vyjmenovaná slova</div>
+      <div class="kick"><div><span>⚽</span>HRÁT!</div></div>
+      <div style="display:flex;gap:8px;justify-content:center;margin-top:18px"><span class="ico">🎨</span><span class="ico">🔊</span></div>
+      <div class="tabbar">
+        <div class="tab"><span class="em">🏅</span>Medaile<small>4 získané</small></div>
+        <div class="tab"><span class="em">🏆</span>Rekordy<small>46 ⭐</small></div>
+        <div class="tab"><span class="em">📖</span>Slova<small>B–Z</small></div>
+      </div>
+    </div>
+    <div class="desc">Velké kulaté tlačítko HRÁT jako výkop. Medaile, rekordy a slova ve spodní liště s velkými ikonami, jak to znají děti z mobilních her.</div>
+  </div>
+</div>
+</body>
+</html>

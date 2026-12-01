@@ -1,0 +1,51 @@
+# Po každém nahrání do větve main: všechny testy, a jen když projdou, zveřejnění hry pro iPhone (GitHub Pages).
+name: Testy a web pro iPhone
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  testy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Prohlížeče pro testy (Chromium a engine Safari)
+        run: npx playwright-core install --with-deps chromium webkit
+      - name: Všechny testy (obsah, pravidla, hra v Chromiu, offline režim)
+        run: npm test
+      - name: Hra v enginu Safari (jako na iPhonu)
+        run: npm run test:iphone
+      - name: Kontrola, že vygenerovaná data odpovídají obsahu
+        run: git diff --exit-code -- app/data.js app/sw.js
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: app
+
+  zverejneni:
+    if: github.event_name != 'pull_request'
+    needs: testy
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

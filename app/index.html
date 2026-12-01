@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#121a52">
+  <meta name="description" content="YPSILAND – procvičování vyjmenovaných slov pro děti">
+  <title>YPSILAND</title>
+  <!-- instalace na plochu (iPhone, Android v prohlížeči) -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="ikony/ikona-192.png">
+  <link rel="apple-touch-icon" href="ikony/ikona-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="YPSILAND">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+
+    <!-- Hlavní menu -->
+    <section id="scr-home" class="screen active">
+      <div class="home-bar">
+        <button id="btn-player" class="player-chip" hidden>
+          <!-- ikona profilu: postavička podle vzhledu (výr / jednorožec) -->
+          <svg class="avatar" viewBox="0 0 48 48" aria-hidden="true">
+            <circle class="av-bg" cx="24" cy="24" r="22"/>
+            <g class="only-owl" transform="translate(4 7)">
+              <path d="M4 10 L10 0 L14 10 M26 10 L30 0 L36 10" fill="#8a5a2b"/>
+              <ellipse cx="20" cy="22" rx="17" ry="16" fill="#a8703a"/>
+              <ellipse cx="20" cy="27" rx="10" ry="9" fill="#e6c08f"/>
+              <circle cx="13" cy="17" r="7" fill="#fff"/><circle cx="27" cy="17" r="7" fill="#fff"/>
+              <circle cx="14" cy="18" r="3.5" fill="#1a1f4d"/><circle cx="28" cy="18" r="3.5" fill="#1a1f4d"/>
+              <path d="M17 23 L20 28 L23 23 Z" fill="#ffb02e"/>
+            </g>
+            <g class="only-unicorn" transform="translate(5 1)">
+              <path d="M24 2 L29 20 L21 19 Z" fill="#ffd23f" stroke="#e0a800" stroke-width="1"/>
+              <ellipse cx="22" cy="30" rx="16" ry="14" fill="#fff" stroke="#e3b8f5" stroke-width="1.5"/>
+              <path d="M8 24 C2 30 4 40 10 42 C8 36 10 30 14 27 Z" fill="#ff8fc7"/>
+              <path d="M12 18 C8 22 8 28 10 30 C12 26 14 22 18 20 Z" fill="#b48cff"/>
+              <circle cx="27" cy="29" r="2.6" fill="#2b1740"/>
+              <circle cx="31" cy="35" r="2.2" fill="#ffb3d4"/>
+              <path d="M14 14 L16 10 L18 16 Z" fill="#fff"/>
+            </g>
+          </svg>
+          <span id="player-hello"></span>
+        </button>
+        <span class="spacer"></span>
+        <button id="btn-backup" class="round-btn" aria-label="Záloha">💾</button>
+        <button id="btn-theme" class="round-btn" aria-label="Vzhled">🎨</button>
+        <button id="btn-sound" class="round-btn" aria-label="Zvuk">🔊</button>
+      </div>
+      <div class="home-top">
+        <svg class="hero" viewBox="0 0 360 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff6c8" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#fff6c8" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="board" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1a1f4d"/>
+              <stop offset="1" stop-color="#0b0f2e"/>
+            </linearGradient>
+          </defs>
+          <!-- reflektory -->
+          <polygon class="beam b1" points="30,18 60,18 170,200 -40,200" fill="url(#beam)"/>
+          <polygon class="beam b2" points="300,18 330,18 400,200 190,200" fill="url(#beam)"/>
+          <g fill="#c9d2ff">
+            <rect x="40" y="26" width="10" height="120" rx="2" opacity=".5"/>
+            <rect x="310" y="26" width="10" height="120" rx="2" opacity=".5"/>
+          </g>
+          <g fill="#fff8d6">
+            <rect x="24" y="8" width="42" height="18" rx="4"/>
+            <rect x="294" y="8" width="42" height="18" rx="4"/>
+          </g>
+          <g fill="#ffe680">
+            <circle cx="33" cy="17" r="4"/><circle cx="45" cy="17" r="4"/><circle cx="57" cy="17" r="4"/>
+            <circle cx="303" cy="17" r="4"/><circle cx="315" cy="17" r="4"/><circle cx="327" cy="17" r="4"/>
+          </g>
+          <!-- duha (jen jednorožec) -->
+          <g class="only-unicorn" fill="none" stroke-width="9" opacity=".9">
+            <path d="M58 175 A122 165 0 0 1 302 175" stroke="#ff6fb5"/>
+            <path d="M67 175 A113 156 0 0 1 293 175" stroke="#ffb547"/>
+            <path d="M76 175 A104 147 0 0 1 284 175" stroke="#ffe066"/>
+            <path d="M85 175 A95 138 0 0 1 275 175" stroke="#8ff0d6"/>
+            <path d="M94 175 A86 129 0 0 1 266 175" stroke="#9db8ff"/>
+          </g>
+          <!-- světelná tabule -->
+          <rect x="92" y="34" width="176" height="104" rx="14" fill="url(#board)" class="board-frame" stroke-width="5"/>
+          <!-- výr na tabuli -->
+          <g class="only-owl owl" transform="translate(238 8)">
+            <path d="M4 10 L10 0 L14 10 M26 10 L30 0 L36 10" fill="#8a5a2b"/>
+            <ellipse cx="20" cy="22" rx="17" ry="16" fill="#a8703a"/>
+            <ellipse cx="20" cy="27" rx="10" ry="9" fill="#e6c08f"/>
+            <circle cx="13" cy="17" r="7" fill="#fff"/><circle cx="27" cy="17" r="7" fill="#fff"/>
+            <circle class="pupil" cx="14" cy="18" r="3.5" fill="#1a1f4d"/><circle class="pupil" cx="28" cy="18" r="3.5" fill="#1a1f4d"/>
+            <path d="M17 23 L20 28 L23 23 Z" fill="#ffb02e"/>
+          </g>
+          <!-- jednorožec na tabuli -->
+          <g class="only-unicorn uni" transform="translate(236 2)">
+            <path d="M24 2 L29 20 L21 19 Z" fill="#ffd23f" stroke="#e0a800" stroke-width="1"/>
+            <ellipse cx="22" cy="30" rx="16" ry="14" fill="#fff"/>
+            <path d="M8 24 C2 30 4 40 10 42 C8 36 10 30 14 27 Z" fill="#ff8fc7"/>
+            <path d="M12 18 C8 22 8 28 10 30 C12 26 14 22 18 20 Z" fill="#b48cff"/>
+            <circle cx="27" cy="29" r="2.6" fill="#2b1740"/>
+            <circle cx="31" cy="35" r="2.2" fill="#ffb3d4"/>
+            <path d="M14 14 L16 10 L18 16 Z" fill="#fff"/>
+          </g>
+          <!-- třpytky (jen jednorožec) -->
+          <g class="only-unicorn sparkles" fill="#fff">
+            <path d="M80 30 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/>
+            <path d="M286 64 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
+            <path d="M120 152 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
+            <path d="M300 130 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3z"/>
+          </g>
+          <text x="180" y="58" text-anchor="middle" class="board-label">DOMÁCÍ · HOSTÉ</text>
+          <text x="180" y="118" text-anchor="middle" class="board-score">I : Y</text>
+          <rect x="172" y="138" width="16" height="30" fill="#c9d2ff" opacity=".5"/>
+          <!-- diváci -->
+          <g class="crowd">
+            <circle cx="10" cy="192" r="11" fill="#ff8a1f"/><circle cx="34" cy="188" r="11" fill="#4cc9f0"/>
+            <circle cx="58" cy="193" r="11" fill="#ffd23f"/><circle cx="82" cy="189" r="11" fill="#f15bb5"/>
+            <circle cx="106" cy="192" r="11" fill="#4cc9f0"/><circle cx="130" cy="188" r="11" fill="#ff8a1f"/>
+            <circle cx="154" cy="193" r="11" fill="#ffd23f"/><circle cx="178" cy="189" r="11" fill="#7bd389"/>
+            <circle cx="202" cy="192" r="11" fill="#f15bb5"/><circle cx="226" cy="188" r="11" fill="#ffd23f"/>
+            <circle cx="250" cy="193" r="11" fill="#4cc9f0"/><circle cx="274" cy="189" r="11" fill="#ff8a1f"/>
+            <circle cx="298" cy="192" r="11" fill="#7bd389"/><circle cx="322" cy="188" r="11" fill="#f15bb5"/>
+            <circle cx="346" cy="193" r="11" fill="#ffd23f"/>
+          </g>
+        </svg>
+        <h1>YPSILAND</h1>
+        <p id="home-points" class="home-points">⭐ 0 bodů</p>
+      </div>
+      <div class="home-buttons">
+        <button class="btn big primary" data-go="setup">🏆 Trénink</button>
+        <div class="tiles">
+          <button class="tile" data-go="medals">
+            <span class="t-em">🏅</span><span class="t-txt"><b>Medaile</b><small id="tile-medals"></small></span><i>›</i>
+          </button>
+          <button class="tile" data-go="album">
+            <span class="t-em">🌟</span><span class="t-txt"><b>Album nálepek</b><small id="tile-album"></small></span><i>›</i>
+          </button>
+          <button class="tile" data-go="records">
+            <span class="t-em">🏆</span><span class="t-txt"><b>Rekordy</b><small id="tile-records"></small></span><i>›</i>
+          </button>
+          <button class="tile" data-go="words">
+            <span class="t-em">📖</span><span class="t-txt"><b>Vyjmenovaná slova</b><small id="tile-words" class="letters"></small></span><i>›</i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Výběr písmen a obtížnosti -->
+    <section id="scr-setup" class="screen">
+      <header class="bar">
+        <button class="icon-btn" data-go="home" aria-label="Zpět">←</button>
+        <h2>Trénink</h2>
+        <span></span>
+      </header>
+      <div class="scroll">
+        <h3>Která písmena?</h3>
+        <div id="letter-grid" class="letter-grid"></div>
+        <button id="btn-all" class="btn small ghost">Vybrat všechna</button>
+
+        <h3>Jak těžké?</h3>
+        <div class="levels">
+          <button class="level" data-level="easy">
+            <span class="lv-name">🟢 Lehká</span>
+            <span class="lv-desc">5 vět · 1 mezera · tlačítka I / Y</span>
+          </button>
+          <button class="level" data-level="medium">
+            <span class="lv-name">🟡 Střední</span>
+            <span class="lv-desc">8 vět · 2 mezery · I / Í / Y / Ý</span>
+          </button>
+          <button class="level" data-level="hard">
+            <span class="lv-name">🔴 Těžká</span>
+            <span class="lv-desc">10 vět · 3–4 mezery · zrádná slova</span>
+          </button>
+        </div>
+
+        <h3>Jaký sport?</h3>
+        <div id="sport-grid" class="sport-grid"></div>
+      </div>
+      <div class="footer">
+        <button id="btn-start" class="btn big primary" disabled>Hrajeme! ▶</button>
+      </div>
+    </section>
+
+    <!-- Hra -->
+    <section id="scr-game" class="screen">
+      <header class="bar game-bar">
+        <button id="btn-quit" class="icon-btn" aria-label="Ukončit">✕</button>
+        <h2 id="game-progress">Věta 1 / 5</h2>
+        <button id="btn-game-sound" class="icon-btn" aria-label="Zapnout nebo vypnout zvuk">🔊</button>
+        <span id="game-score" class="score">⭐ 0</span>
+      </header>
+      <div id="progress" class="progress"></div>
+      <div class="game-body">
+        <div id="sentence" class="sentence"></div>
+        <div class="stage"><canvas id="stage"></canvas></div>
+        <div id="feedback" class="feedback" hidden></div>
+      </div>
+      <div class="footer">
+        <div id="answer-buttons" class="answers"></div>
+        <button id="btn-check" class="btn big primary check" hidden>Zkontrolovat ✔</button>
+        <button id="btn-next" class="btn big primary" hidden>Další ▶</button>
+      </div>
+    </section>
+
+    <!-- Výsledek -->
+    <section id="scr-result" class="screen">
+      <div class="result-body">
+        <div id="res-player" class="res-player"></div>
+        <div id="res-emoji" class="res-emoji">🏆</div>
+        <h2 id="res-title">Výborně!</h2>
+        <p id="res-round" class="res-big">5 z 5</p>
+        <p id="res-total" class="res-small"></p>
+        <div id="res-events" class="res-events"></div>
+      </div>
+      <div class="footer stack">
+        <button id="btn-overtime" class="btn big primary">⏱️ Prodloužení</button>
+        <button id="btn-finish" class="btn big">Konec</button>
+      </div>
+    </section>
+
+    <!-- Medaile -->
+    <section id="scr-medals" class="screen">
+      <header class="bar">
+        <button class="icon-btn" data-go="home" aria-label="Zpět">←</button>
+        <h2>Medaile</h2>
+        <span id="medals-points" class="score"></span>
+      </header>
+      <div class="scroll">
+        <div id="medal-table" class="medal-table"></div>
+        <div class="rules">
+          <p><b>Jak získat medaili</b> (pro každý sport a obtížnost zvlášť):</p>
+          <p>🥉 Bronz – 3 lekce aspoň na 60 %</p>
+          <p>🥈 Stříbro – 5 lekcí aspoň na 80 %</p>
+          <p>🥇 Zlato – 3 lekce úplně bez chyby</p>
+          <p><b>Body:</b> 1 bod za každé správné písmeno, +5 bodů za lekci bez chyby.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Album nálepek -->
+    <section id="scr-album" class="screen">
+      <header class="bar">
+        <button class="icon-btn" data-go="home" aria-label="Zpět">←</button>
+        <h2>Album nálepek</h2>
+        <span id="album-count" class="score"></span>
+      </header>
+      <div id="album-tabs" class="tabs"></div>
+      <div class="scroll">
+        <p class="album-hint">Nálepku získáš, když slovo doplníš správně ve 3 různých lekcích.</p>
+        <div id="album-page" class="album-page"></div>
+      </div>
+    </section>
+
+    <!-- Rekordy -->
+    <section id="scr-records" class="screen">
+      <header class="bar">
+        <button class="icon-btn" data-go="home" aria-label="Zpět">←</button>
+        <h2>Rekordy</h2>
+        <span></span>
+      </header>
+      <div class="scroll">
+        <p class="album-hint">10 nejlepších tréninků podle bodů. Body z prodloužení se sčítají do jednoho tréninku.</p>
+        <ol id="record-list" class="record-list"></ol>
+      </div>
+    </section>
+
+    <!-- Seznam slov -->
+    <section id="scr-words" class="screen">
+      <header class="bar">
+        <button class="icon-btn" data-go="home" aria-label="Zpět">←</button>
+        <h2>Seznam slov</h2>
+        <span></span>
+      </header>
+      <div id="word-tabs" class="tabs"></div>
+      <div class="scroll">
+        <div id="word-list" class="word-list"></div>
+      </div>
+    </section>
+
+    <!-- Přezdívka hráče -->
+    <div id="dlg-name" class="dialog" hidden>
+      <form id="name-form" class="dialog-box">
+        <p class="dlg-title">⚽ Jak se jmenuje hráč?</p>
+        <p>Napiš svoji přezdívku:</p>
+        <input id="name-input" type="text" maxlength="16" autocomplete="off" placeholder="např. Kanonýr">
+        <div class="row one">
+          <button type="submit" class="btn primary">Hotovo</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Výběr vzhledu -->
+    <div id="dlg-theme" class="dialog" hidden>
+      <div class="dialog-box">
+        <p class="dlg-title">🎨 Vyber si vzhled</p>
+        <div class="themes">
+          <button class="theme-card" data-theme="owl">
+            <span class="swatch owl-sw"><i></i><i></i><i></i></span>
+            <span class="th-name">🦉 Noční výr</span>
+            <span class="th-desc">Večerní stadion pod reflektory</span>
+          </button>
+          <button class="theme-card" data-theme="unicorn">
+            <span class="swatch uni-sw"><i></i><i></i><i></i></span>
+            <span class="th-name">🦄 Třpytivý jednorožec</span>
+            <span class="th-desc">Duhová aréna plná třpytek</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Záloha a obnova -->
+    <div id="dlg-backup" class="dialog" hidden>
+      <div class="dialog-box">
+        <p class="dlg-title">💾 Záloha</p>
+        <p class="dlg-text">Body, medaile, nálepky a rekordy jsou uložené jen v tomhle zařízení. Zálohu si ulož
+          do souboru – hodí se při výměně telefonu nebo před odinstalováním aplikace.</p>
+        <div class="row one">
+          <button id="btn-export" class="btn primary">💾 Uložit zálohu</button>
+          <button id="btn-import" class="btn">📂 Obnovit ze zálohy</button>
+          <button id="btn-backup-close" class="btn ghost">Zavřít</button>
+        </div>
+        <p id="backup-status" class="dlg-status" hidden></p>
+        <input id="import-file" type="file" accept=".json,application/json" hidden>
+      </div>
+    </div>
+    <div id="dlg-restore" class="dialog" hidden>
+      <div class="dialog-box">
+        <p class="dlg-title">📂 Obnovit zálohu?</p>
+        <p id="restore-summary" class="dlg-text"></p>
+        <p class="dlg-text warn">⚠️ Současný postup v tomhle zařízení se nahradí obsahem zálohy.</p>
+        <div class="row">
+          <button id="restore-no" class="btn">Zrušit</button>
+          <button id="restore-yes" class="btn primary">Obnovit</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Potvrzení ukončení -->
+    <div id="dlg-quit" class="dialog" hidden>
+      <div class="dialog-box">
+        <p>Opravdu chceš skončit? Rozehrané kolo se nezapočítá.</p>
+        <div class="row">
+          <button id="dlg-no" class="btn">Hrát dál</button>
+          <button id="dlg-yes" class="btn danger">Skončit</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+  <script src="platforma.js"></script>
+  <script src="errorlog.js"></script>
+  <script src="data.js"></script>
+  <script src="logic.js"></script>
+  <script src="sound.js"></script>
+  <script src="anim.js"></script>
+  <script src="sporty/bowling.js"></script>
+  <script src="sporty/lukostrelba.js"></script>
+  <script src="sporty/volejbal.js"></script>
+  <script src="sporty/golf.js"></script>
+  <script src="sporty/sipky.js"></script>
+  <script src="sporty/tenis.js"></script>
+  <script src="sporty/kulecnik.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

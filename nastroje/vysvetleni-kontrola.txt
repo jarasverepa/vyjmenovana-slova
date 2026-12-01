@@ -1,0 +1,2234 @@
+B-easy-1	bylina	y	„bylina“ je vyjmenované slovo, píše se y.
+B-easy-2	Kobyla	y	„Kobyla“ je vyjmenované slovo, píše se y.
+B-easy-3	Bydlíme	y	„Bydlíme“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-easy-4	byt	y	„byt“ je vyjmenované slovo, píše se y.
+B-easy-5	dobytek	y	„dobytek“ je vyjmenované slovo, píše se y.
+B-easy-6	bystrý	y	„bystrý“ je vyjmenované slovo, píše se y.
+B-easy-7	Obyvatelé	y	„Obyvatelé“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-easy-8	nábytek	y	„nábytek“ je vyjmenované slovo, píše se y.
+B-easy-9	Zbyněk	y	„Zbyněk“ je vyjmenované slovo, píše se y.
+B-easy-10	byli	y	„byli“ patří k vyjmenovanému slovu „být“, píše se y.
+B-easy-11	babička	i	„babička“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-12	obilí	i	„obilí“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-13	bičem	i	„bičem“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-14	bitvu	i	„bitvu“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-15	bijí	i	„bijí“ je od slova bít (tlouct). Píše se i.
+B-easy-16	zbytek	y	„zbytek“ patří k vyjmenovanému slovu „být“, píše se y.
+B-easy-17	obyčej	y	„obyčej“ je vyjmenované slovo, píše se y.
+B-easy-18	Zbyšek	y	„Zbyšek“ je vyjmenované slovo, píše se y.
+B-easy-19	Kobylka	y	„Kobylka“ patří k vyjmenovanému slovu „kobyla“, píše se y.
+B-easy-20	babyka	y	„babyka“ je vyjmenované slovo, píše se y.
+B-easy-21	rybička	i	„rybička“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-22	holubička	i	„holubička“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-23	žabička	i	„žabička“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-24	bizona	i	„bizona“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-25	obilí	i	„obilí“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-26	bystřina	y	„bystřina“ patří k vyjmenovanému slovu „bystrý“, píše se y.
+B-easy-27	zbytečný	y	„zbytečný“ patří k vyjmenovanému slovu „být“, píše se y.
+B-easy-28	ubytovali	y	„ubytovali“ patří k vyjmenovanému slovu „byt“, píše se y.
+B-easy-29	bydlí	y	„bydlí“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-easy-30	byt	y	„byt“ je vyjmenované slovo, píše se y.
+B-easy-31	bystrá	y	„bystrá“ patří k vyjmenovanému slovu „bystrý“, píše se y.
+B-easy-32	Kobyla	y	„Kobyla“ je vyjmenované slovo, píše se y.
+B-easy-33	bylinky	y	„bylinky“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-easy-34	obyčejné	y	„obyčejné“ patří k vyjmenovanému slovu „obyčej“, píše se y.
+B-easy-35	Zbyňkova	y	„Zbyňkova“ patří k vyjmenovanému slovu „Zbyněk“, píše se y.
+B-easy-36	nábytek	y	„nábytek“ je vyjmenované slovo, píše se y.
+B-easy-37	dobytek	y	„dobytek“ je vyjmenované slovo, píše se y.
+B-easy-38	zbylo	y	„zbylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-easy-39	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-easy-40	byli	y	„byli“ patří k vyjmenovanému slovu „být“, píše se y.
+B-easy-41	Zbyšek	y	„Zbyšek“ je vyjmenované slovo, píše se y.
+B-easy-42	Obyvatelé	y	„Obyvatelé“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-easy-43	Přibyslavi	y	„Přibyslavi“ patří k vyjmenovanému slovu „Přibyslav“, píše se y.
+B-easy-44	Babyka	y	„Babyka“ je vyjmenované slovo, píše se y.
+B-easy-45	Bydžova	y	„Bydžova“ patří k vyjmenovanému slovu „Bydžov“, píše se y.
+B-easy-46	nebyl	y	„nebyl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-easy-47	bylinkový	y	„bylinkový“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-easy-48	Kobylky	y	„Kobylky“ patří k vyjmenovanému slovu „kobyla“, píše se y.
+B-easy-49	bystrý	y	„bystrý“ je vyjmenované slovo, píše se y.
+B-easy-50	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-easy-51	slabiky	i	„slabiky“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-52	houbičkou	i	„houbičkou“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-53	hubičku	i	„hubičku“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-54	bidýlku	i	„bidýlku“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-55	kabině	i	„kabině“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-56	jeřabiny	i	„jeřabiny“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-57	obinadlem	i	„obinadlem“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-58	bičíkem	i	„bičíkem“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-59	bicí	i	„bicí“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-60	obilnina	i	„obilnina“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-61	bili	i	„bili“ je od slova bít (tlouct). Nezaměňuj s „byli“ (být). Píše se i.
+B-easy-62	bil	i	„bil“ je od slova bít (tlouct). Nezaměňuj s „byl“ (být). Píše se i.
+B-easy-63	bingo	i	„bingo“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-64	bikiny	i	„bikiny“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-65	bistro	i	„bistro“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-66	Bivoj	i	„Bivoj“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-67	rozbil	i	„rozbil“ je od slova rozbít (rozbít na kusy). Nezaměňuj s „byl“ (být). Píše se i.
+B-easy-68	rozbité	i	„rozbité“ je od slova rozbít (rozbít na kusy). Píše se i.
+B-easy-69	přibil	i	„přibil“ je od slova přibít (zatlouct hřebíkem). Nezaměňuj s „přibyl“ (přibýt = je toho víc). Píše se i.
+B-easy-70	odbily	i	„odbily“ je od slova odbít (hodiny bijí). Píše se i.
+B-easy-71	nabil	i	„nabil“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-72	mobil	i	„mobil“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-73	Tobiáš	i	„Tobiáš“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-74	bioodpad	i	„bioodpad“ není vyjmenované ani příbuzné slovo, píše se i.
+B-easy-75	kombinézu	i	„kombinézu“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-1	býk	ý	„býk“ je vyjmenované slovo, píše se y.
+B-medium-1	bílá	í	„bílá“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-2	Babička	i	„Babička“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-2	bylinky	y	„bylinky“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-medium-3	Zbyškově	y	„Zbyškově“ patří k vyjmenovanému slovu „Zbyšek“, píše se y.
+B-medium-3	nábytek	y	„nábytek“ je vyjmenované slovo, píše se y.
+B-medium-4	bydlí	y	„bydlí“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-medium-4	Přibyslavi	y	„Přibyslavi“ patří k vyjmenovanému slovu „Přibyslav“, píše se y.
+B-medium-5	obyčej	y	„obyčej“ je vyjmenované slovo, píše se y.
+B-medium-5	bylinkový	y	„bylinkový“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-medium-6	Babyka	y	„Babyka“ je vyjmenované slovo, píše se y.
+B-medium-6	bývá	ý	„bývá“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-7	Kobyla	y	„Kobyla“ je vyjmenované slovo, píše se y.
+B-medium-7	obíhala	í	„obíhala“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-8	Bydžova	y	„Bydžova“ patří k vyjmenovanému slovu „Bydžov“, píše se y.
+B-medium-8	babičkou	i	„babičkou“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-9	Zbytek	y	„Zbytek“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-9	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-10	obývacím	ý	„obývacím“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-medium-10	bílá	í	„bílá“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-11	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-11	bitvě	i	„bitvě“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-12	obilí	i	„obilí“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-12	dobytek	y	„dobytek“ je vyjmenované slovo, píše se y.
+B-medium-13	Babička	i	„Babička“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-13	bývala	ý	„bývala“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-14	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-14	bílý	í	„bílý“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-15	Zbyšek	y	„Zbyšek“ je vyjmenované slovo, píše se y.
+B-medium-15	bystrý	y	„bystrý“ je vyjmenované slovo, píše se y.
+B-medium-16	bydlí	y	„bydlí“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-medium-16	bílý	í	„bílý“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-17	Kobylka	y	„Kobylka“ patří k vyjmenovanému slovu „kobyla“, píše se y.
+B-medium-17	obilí	i	„obilí“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-18	příbytku	y	„příbytku“ patří k vyjmenovanému slovu „příbytek“, píše se y.
+B-medium-18	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-19	Býk	ý	„Býk“ je vyjmenované slovo, píše se y.
+B-medium-19	kobyly	y	„kobyly“ patří k vyjmenovanému slovu „kobyla“, píše se y.
+B-medium-20	bídě	í	„bídě“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-20	nábytek	y	„nábytek“ je vyjmenované slovo, píše se y.
+B-medium-21	obýváku	ý	„obýváku“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-medium-21	bylinky	y	„bylinky“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-medium-22	vybíjenou	í	„vybíjenou“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-22	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-23	nabíhal	í	„nabíhal“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-23	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-24	Mobil	i	„Mobil“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-24	nabíjí	í	„nabíjí“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-25	bydleli	y	„bydleli“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-medium-25	nábytkem	y	„nábytkem“ patří k vyjmenovanému slovu „nábytek“, píše se y.
+B-medium-26	Bývalý	ý	„Bývalý“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-26	bydlí	y	„bydlí“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-medium-27	býček	ý	„býček“ patří k vyjmenovanému slovu „býk“, píše se y.
+B-medium-27	kobylou	y	„kobylou“ patří k vyjmenovanému slovu „kobyla“, píše se y.
+B-medium-28	sbírá	í	„sbírá“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-28	sbírám	í	„sbírám“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-29	Hřebík	í	„Hřebík“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-29	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-30	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-30	bystřina	y	„bystřina“ patří k vyjmenovanému slovu „bystrý“, píše se y.
+B-medium-31	Zbytečně	y	„Zbytečně“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-31	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-32	sbírali	í	„sbírali“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-32	bylinky	y	„bylinky“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-medium-33	ubytovali	y	„ubytovali“ patří k vyjmenovanému slovu „byt“, píše se y.
+B-medium-33	bystřiny	y	„bystřiny“ patří k vyjmenovanému slovu „bystrý“, píše se y.
+B-medium-34	Obyčejný	y	„Obyčejný“ patří k vyjmenovanému slovu „obyčej“, píše se y.
+B-medium-34	chlebíček	í	„chlebíček“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-35	přibil	i	„přibil“ je od slova přibít (zatlouct hřebíkem). Nezaměňuj s „přibyl“ (přibýt = je toho víc). Píše se i.
+B-medium-35	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-36	přibývá	ý	„přibývá“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-36	ubývá	ý	„ubývá“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-37	Babyka	y	„Babyka“ je vyjmenované slovo, píše se y.
+B-medium-37	jeřabina	i	„jeřabina“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-38	Zbyněk	y	„Zbyněk“ je vyjmenované slovo, píše se y.
+B-medium-38	rozbil	i	„rozbil“ je od slova rozbít (rozbít na kusy). Nezaměňuj s „byl“ (být). Píše se i.
+B-medium-39	Zbyšek	y	„Zbyšek“ je vyjmenované slovo, píše se y.
+B-medium-39	nabídl	í	„nabídl“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-40	Bydžově	y	„Bydžově“ patří k vyjmenovanému slovu „Bydžov“, píše se y.
+B-medium-40	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-41	Obyvatelé	y	„Obyvatelé“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-medium-41	Přibyslavi	y	„Přibyslavi“ patří k vyjmenovanému slovu „Přibyslav“, píše se y.
+B-medium-42	příbytek	y	„příbytek“ je vyjmenované slovo, píše se y.
+B-medium-42	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-43	dobytek	y	„dobytek“ je vyjmenované slovo, píše se y.
+B-medium-43	bizonů	i	„bizonů“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-44	kabiny	i	„kabiny“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-44	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-45	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-45	bystrá	y	„bystrá“ patří k vyjmenovanému slovu „bystrý“, píše se y.
+B-medium-46	zbytečné	y	„zbytečné“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-46	zbytky	y	„zbytky“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-47	bývalá	ý	„bývalá“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-47	bydlí	y	„bydlí“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-medium-48	byly	y	„byly“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-48	chlebíčky	í	„chlebíčky“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-49	Kobyla	y	„Kobyla“ je vyjmenované slovo, píše se y.
+B-medium-49	bila	i	„bila“ je od slova bít (tlouct). Nezaměňuj s „byla“ (být). Píše se i.
+B-medium-50	obyčejném	y	„obyčejném“ patří k vyjmenovanému slovu „obyčej“, píše se y.
+B-medium-50	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-51	odbíjely	í	„odbíjely“ je od slova odbíjet (hodiny bijí). Píše se í.
+B-medium-51	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-52	rozbité	i	„rozbité“ je od slova rozbít (rozbít na kusy). Píše se i.
+B-medium-52	zbytek	y	„zbytek“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-53	kobyla	y	„kobyla“ je vyjmenované slovo, píše se y.
+B-medium-53	bidýlku	i	„bidýlku“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-54	kobyla	y	„kobyla“ je vyjmenované slovo, píše se y.
+B-medium-54	slabiky	i	„slabiky“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-55	Mobil	i	„Mobil“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-55	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-56	sbírá	í	„sbírá“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-56	byliny	y	„byliny“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-medium-57	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-57	ubytovna	y	„ubytovna“ patří k vyjmenovanému slovu „byt“, píše se y.
+B-medium-58	Tobiáš	i	„Tobiáš“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-58	bydlí	y	„bydlí“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-medium-59	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-medium-59	obíhá	í	„obíhá“ není vyjmenované ani příbuzné slovo, píše se í.
+B-medium-60	kombinéza	i	„kombinéza“ není vyjmenované ani příbuzné slovo, píše se i.
+B-medium-60	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-1	Přibyslavi	y	„Přibyslavi“ patří k vyjmenovanému slovu „Přibyslav“, píše se y.
+B-hard-1	bil	i	„bil“ je od slova bít (tlouct). Nezaměňuj s „byl“ (být). Píše se i.
+B-hard-1	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-2	Zbyněk	y	„Zbyněk“ je vyjmenované slovo, píše se y.
+B-hard-2	být	ý	„být“ je vyjmenované slovo, píše se y.
+B-hard-2	bít	í	„bít“ znamená tlouct. Nezaměňuj s „být“ (existovat). Píše se í.
+B-hard-3	bily	i	„bily“ je od slova bít (tlouct). Nezaměňuj s „byly“ (být). Píše se i.
+B-hard-3	byli	y	„byli“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-3	Bydžově	y	„Bydžově“ patří k vyjmenovanému slovu „Bydžov“, píše se y.
+B-hard-4	Obyvatelé	y	„Obyvatelé“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-hard-4	bydlí	y	„bydlí“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-hard-4	bílými	í	„bílými“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-5	Babička	i	„Babička“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-5	bylinkový	y	„bylinkový“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-hard-5	byli	y	„byli“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-6	Kobylka	y	„Kobylka“ patří k vyjmenovanému slovu „kobyla“, píše se y.
+B-hard-6	obilí	i	„obilí“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-6	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-6	bylin	y	„bylin“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-hard-7	býk	ý	„býk“ je vyjmenované slovo, píše se y.
+B-hard-7	bil	i	„bil“ je od slova bít (tlouct). Nezaměňuj s „byl“ (být). Píše se i.
+B-hard-7	bystrý	y	„bystrý“ je vyjmenované slovo, píše se y.
+B-hard-8	Zbyšek	y	„Zbyšek“ je vyjmenované slovo, píše se y.
+B-hard-8	bil	i	„bil“ je od slova bít (tlouct). Nezaměňuj s „byl“ (být). Píše se i.
+B-hard-8	zbytek	y	„zbytek“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-9	příbytku	y	„příbytku“ patří k vyjmenovanému slovu „příbytek“, píše se y.
+B-hard-9	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-9	nábytek	y	„nábytek“ je vyjmenované slovo, píše se y.
+B-hard-9	bič	i	„bič“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-10	Byty	y	„Byty“ patří k vyjmenovanému slovu „byt“, píše se y.
+B-hard-10	byly	y	„byly“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-10	obyvatelé	y	„obyvatelé“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-hard-11	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-11	bily	i	„bily“ je od slova bít (tlouct). Nezaměňuj s „byly“ (být). Píše se i.
+B-hard-11	bytu	y	„bytu“ patří k vyjmenovanému slovu „byt“, píše se y.
+B-hard-12	bili	i	„bili“ je od slova bít (tlouct). Nezaměňuj s „byli“ (být). Píše se i.
+B-hard-12	být	ý	„být“ je vyjmenované slovo, píše se y.
+B-hard-12	bydlet	y	„bydlet“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-hard-13	Zbyněk	y	„Zbyněk“ je vyjmenované slovo, píše se y.
+B-hard-13	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-13	Bydžově	y	„Bydžově“ patří k vyjmenovanému slovu „Bydžov“, píše se y.
+B-hard-13	bitvu	i	„bitvu“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-14	dobytek	y	„dobytek“ je vyjmenované slovo, píše se y.
+B-hard-14	býk	ý	„býk“ je vyjmenované slovo, píše se y.
+B-hard-14	bil	i	„bil“ je od slova bít (tlouct). Nezaměňuj s „byl“ (být). Píše se i.
+B-hard-14	kobyla	y	„kobyla“ je vyjmenované slovo, píše se y.
+B-hard-15	Bylinkář	y	„Bylinkář“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-hard-15	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-15	bystrý	y	„bystrý“ je vyjmenované slovo, píše se y.
+B-hard-15	bydlel	y	„bydlel“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-hard-16	přibil	i	„přibil“ je od slova přibít (zatlouct hřebíkem). Nezaměňuj s „přibyl“ (přibýt = je toho víc). Píše se i.
+B-hard-16	bytě	y	„bytě“ patří k vyjmenovanému slovu „byt“, píše se y.
+B-hard-16	přibylo	y	„přibylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-17	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-17	Zbyněk	y	„Zbyněk“ je vyjmenované slovo, píše se y.
+B-hard-17	bil	i	„bil“ je od slova bít (tlouct). Nezaměňuj s „byl“ (být). Píše se i.
+B-hard-18	odbily	i	„odbily“ je od slova odbít (hodiny bijí). Píše se i.
+B-hard-18	obýváku	ý	„obýváku“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-hard-18	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-19	bil	i	„bil“ je od slova bít (tlouct). Nezaměňuj s „byl“ (být). Píše se i.
+B-hard-19	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-19	byli	y	„byli“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-20	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-20	býček	ý	„býček“ patří k vyjmenovanému slovu „býk“, píše se y.
+B-hard-20	kobyla	y	„kobyla“ je vyjmenované slovo, píše se y.
+B-hard-21	bylinky	y	„bylinky“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-hard-21	jeřabiny	i	„jeřabiny“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-21	babyka	y	„babyka“ je vyjmenované slovo, píše se y.
+B-hard-22	být	ý	„být“ je vyjmenované slovo, píše se y.
+B-hard-22	vybíjené	í	„vybíjené“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-22	být	ý	„být“ je vyjmenované slovo, píše se y.
+B-hard-22	bystrý	y	„bystrý“ je vyjmenované slovo, píše se y.
+B-hard-23	Rozbitý	i	„rozbitý“ je od slova rozbít (rozbít na kusy). Píše se i.
+B-hard-23	mobil	i	„mobil“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-23	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-24	Tobiáš	i	„Tobiáš“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-24	nabídl	í	„nabídl“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-24	nábytek	y	„nábytek“ je vyjmenované slovo, píše se y.
+B-hard-25	Přibyslavi	y	„Přibyslavi“ patří k vyjmenovanému slovu „Přibyslav“, píše se y.
+B-hard-25	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-25	sbírali	í	„sbírali“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-26	Obyvatelé	y	„Obyvatelé“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-hard-26	obyčej	y	„obyčej“ je vyjmenované slovo, píše se y.
+B-hard-26	zbytky	y	„zbytky“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-27	Bydžově	y	„Bydžově“ patří k vyjmenovanému slovu „Bydžov“, píše se y.
+B-hard-27	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-27	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-28	Zbyšek	y	„Zbyšek“ je vyjmenované slovo, píše se y.
+B-hard-28	ubytoval	y	„ubytoval“ patří k vyjmenovanému slovu „byt“, píše se y.
+B-hard-28	nabil	i	„nabil“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-28	mobil	i	„mobil“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-29	bil	i	„bil“ je od slova bít (tlouct). Nezaměňuj s „byl“ (být). Píše se i.
+B-hard-29	bicích	i	„bicích“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-29	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-30	přibývá	ý	„přibývá“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-30	ubývá	ý	„ubývá“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-30	bývá	ý	„bývá“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-31	dobytek	y	„dobytek“ je vyjmenované slovo, píše se y.
+B-hard-31	býk	ý	„býk“ je vyjmenované slovo, píše se y.
+B-hard-31	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-31	obíhal	í	„obíhal“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-32	bydlel	y	„bydlel“ patří k vyjmenovanému slovu „bydlit“, píše se y.
+B-hard-32	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-32	příbytek	y	„příbytek“ je vyjmenované slovo, píše se y.
+B-hard-32	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-33	kabině	i	„kabině“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-33	nabízejí	í	„nabízejí“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-33	byli	y	„byli“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-34	obinadlem	i	„obinadlem“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-34	rozbil	i	„rozbil“ je od slova rozbít (rozbít na kusy). Nezaměňuj s „byl“ (být). Píše se i.
+B-hard-34	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-35	Zbyněk	y	„Zbyněk“ je vyjmenované slovo, píše se y.
+B-hard-35	byl	y	„byl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-35	bystrý	y	„bystrý“ je vyjmenované slovo, píše se y.
+B-hard-36	bili	i	„bili“ je od slova bít (tlouct). Nezaměňuj s „byli“ (být). Píše se i.
+B-hard-36	obyvatelé	y	„obyvatelé“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-hard-36	byli	y	„byli“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-37	jeřabinách	i	„jeřabinách“ není vyjmenované ani příbuzné slovo, píše se i.
+B-hard-37	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-37	byly	y	„byly“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-38	Babyka	y	„Babyka“ je vyjmenované slovo, píše se y.
+B-hard-38	bylinka	y	„bylinka“ patří k vyjmenovanému slovu „bylina“, píše se y.
+B-hard-38	kobylka	y	„kobylka“ patří k vyjmenovanému slovu „kobyla“, píše se y.
+B-hard-39	Bývalý	ý	„Bývalý“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-39	byt	y	„byt“ je vyjmenované slovo, píše se y.
+B-hard-39	nábytek	y	„nábytek“ je vyjmenované slovo, píše se y.
+B-hard-40	bystřina	y	„bystřina“ patří k vyjmenovanému slovu „bystrý“, píše se y.
+B-hard-40	bylo	y	„bylo“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-40	bije	i	„bije“ je od slova bít (tlouct). Píše se i.
+B-hard-41	Zbytečně	y	„Zbytečně“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-41	nebyl	y	„nebyl“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-41	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-42	odbíjely	í	„odbíjely“ je od slova odbíjet (hodiny bijí). Píše se í.
+B-hard-42	obyvatelé	y	„obyvatelé“ patří k vyjmenovanému slovu „obyvatel“, píše se y.
+B-hard-42	bytu	y	„bytu“ patří k vyjmenovanému slovu „byt“, píše se y.
+B-hard-43	být	ý	„být“ je vyjmenované slovo, píše se y.
+B-hard-43	bít	í	„bít“ znamená tlouct. Nezaměňuj s „být“ (existovat). Píše se í.
+B-hard-43	být	ý	„být“ je vyjmenované slovo, píše se y.
+B-hard-44	sbírá	í	„sbírá“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-44	sbírá	í	„sbírá“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-44	sbírám	í	„sbírám“ není vyjmenované ani příbuzné slovo, píše se í.
+B-hard-44	byly	y	„byly“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-45	byla	y	„byla“ patří k vyjmenovanému slovu „být“, píše se y.
+B-hard-45	bystřina	y	„bystřina“ patří k vyjmenovanému slovu „bystrý“, píše se y.
+B-hard-45	nebyl	y	„nebyl“ patří k vyjmenovanému slovu „být“, píše se y.
+L-easy-1	lyžích	y	„lyžích“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-easy-2	lysý	y	„lysý“ je vyjmenované slovo, píše se y.
+L-easy-3	slyšet	y	„slyšet“ je vyjmenované slovo, píše se y.
+L-easy-4	plyne	y	„plyne“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-easy-5	polykal	y	„polykal“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-easy-6	vzlykala	y	„vzlykala“ patří k vyjmenovanému slovu „vzlykat“, píše se y.
+L-easy-7	pelyněk	y	„pelyněk“ je vyjmenované slovo, píše se y.
+L-easy-8	plyšového	y	„plyšového“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-easy-9	plytká	y	„plytká“ patří k vyjmenovanému slovu „plytký“, píše se y.
+L-easy-10	plynu	y	„plynu“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-easy-11	Mlynář	y	„Mlynář“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-easy-12	lyžař	y	„lyžař“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-easy-13	lysinu	y	„lysinu“ patří k vyjmenovanému slovu „lysý“, píše se y.
+L-easy-14	Volyni	y	„Volyni“ patří k vyjmenovanému slovu „Volyně“, píše se y.
+L-easy-15	lyžovali	y	„lyžovali“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-easy-16	listí	i	„listí“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-17	lišku	i	„lišku“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-18	lidí	i	„lidí“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-19	limonádu	i	„limonádu“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-20	maliny	i	„maliny“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-21	klid	i	„klid“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-22	Kolik	i	„Kolik“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-23	polibek	i	„polibek“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-24	lilie	i	„lilie“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-25	slib	i	„slib“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-26	neslyšíme	y	„neslyšíme“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-easy-27	Slyšíš	y	„Slyšíš“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-easy-28	plynem	y	„plynem“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-easy-29	plyne	y	„plyne“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-easy-30	plynule	y	„plynule“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-easy-31	lyžovat	y	„lyžovat“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-easy-32	lyžáku	y	„lyžáku“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-easy-33	Lyžařka	y	„Lyžařka“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-easy-34	lyžáky	y	„lyžáky“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-easy-35	lysinu	y	„lysinu“ patří k vyjmenovanému slovu „lysý“, píše se y.
+L-easy-36	spolykal	y	„spolykal“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-easy-37	polykat	y	„polykat“ je vyjmenované slovo, píše se y.
+L-easy-38	vzlykalo	y	„vzlykalo“ patří k vyjmenovanému slovu „vzlykat“, píše se y.
+L-easy-39	Pelyněk	y	„Pelyněk“ je vyjmenované slovo, píše se y.
+L-easy-40	plyšovou	y	„plyšovou“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-easy-41	Plyšák	y	„Plyšák“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-easy-42	plytké	y	„plytké“ patří k vyjmenovanému slovu „plytký“, píše se y.
+L-easy-43	Mlynářka	y	„Mlynářka“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-easy-44	Mlynářův	y	„Mlynářův“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-easy-45	Volyně	y	„Volyně“ je vyjmenované slovo, píše se y.
+L-easy-46	slyne	y	„slyne“ patří k vyjmenovanému slovu „slynout“, píše se y.
+L-easy-47	Slyšel	y	„Slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-easy-48	slyší	y	„slyší“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-easy-49	lysý	y	„lysý“ je vyjmenované slovo, píše se y.
+L-easy-50	plynový	y	„plynový“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-easy-51	lince	i	„lince“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-52	linkovaného	i	„linkovaného“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-53	litry	i	„litry“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-54	liják	i	„liják“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-55	liché	i	„liché“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-56	liáně	i	„liáně“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-57	limetky	i	„limetky“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-58	ligu	i	„ligu“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-59	Liberci	i	„Liberci“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-60	Lipně	i	„Lipně“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-61	slimák	i	„slimák“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-62	olivy	i	„olivy“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-63	Pelikán	i	„Pelikán“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-64	Kolibřík	i	„Kolibřík“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-65	Neplivej	i	„Neplivej“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-66	bliká	i	„bliká“ je od slova blikat, to není příbuzné s „blýskat se“. Píše se i.
+L-easy-67	Klikni	i	„Klikni“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-68	palicí	i	„palicí“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-69	ulici	i	„ulici“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-70	Listonoš	i	„Listonoš“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-71	Libuše	i	„Libuše“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-72	Eliška	i	„Eliška“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-73	lidová	i	„lidová“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-74	Libor	i	„Libor“ není vyjmenované ani příbuzné slovo, píše se i.
+L-easy-75	olizuje	i	„olizuje“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-1	mlýně	ý	„mlýně“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-medium-1	obilí	í	„obilí“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-2	blýskalo	ý	„blýskalo“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-medium-2	lilo	i	„lilo“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-3	Líná	í	„Líná“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-3	slyšela	y	„slyšela“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-medium-4	lýtku	ý	„lýtku“ patří k vyjmenovanému slovu „lýtko“, píše se y.
+L-medium-4	lyží	y	„lyží“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-medium-5	Liška	i	„Liška“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-5	plížila	í	„plížit se“ není příbuzné s „plynout“. Píše se í.
+L-medium-6	Neplýtvej	ý	„Neplýtvej“ patří k vyjmenovanému slovu „plýtvat“, píše se y.
+L-medium-6	lidé	i	„lidé“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-7	plynul	y	„plynul“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-medium-7	list	i	„list“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-8	Klika	i	„Klika“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-8	blýskala	ý	„blýskala“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-medium-9	Pelyněk	y	„Pelyněk“ je vyjmenované slovo, píše se y.
+L-medium-9	blízko	í	„blízko“ není příbuzné s „blýskat se“. Píše se í.
+L-medium-10	plyšovým	y	„plyšovým“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-medium-10	líbá	í	„líbá“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-11	lysinou	y	„lysinou“ patří k vyjmenovanému slovu „lysý“, píše se y.
+L-medium-11	plytkého	y	„plytkého“ patří k vyjmenovanému slovu „plytký“, píše se y.
+L-medium-12	Volyně	y	„Volyně“ je vyjmenované slovo, píše se y.
+L-medium-12	lyžích	y	„lyžích“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-medium-13	Plyn	y	„Plyn“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-medium-13	plíce	í	„plíce“ nejsou příbuzné se slovem „plyn“. Píše se í.
+L-medium-14	vzlykalo	y	„vzlykalo“ patří k vyjmenovanému slovu „vzlykat“, píše se y.
+L-medium-14	lízátko	í	„lízátko“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-15	spolykala	y	„spolykala“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-medium-15	list	i	„list“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-16	Slyšel	y	„Slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-medium-16	liška	i	„liška“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-17	slyne	y	„slyne“ patří k vyjmenovanému slovu „slynout“, píše se y.
+L-medium-17	lidé	i	„lidé“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-18	lípou	í	„lípou“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-18	lysý	y	„lysý“ je vyjmenované slovo, píše se y.
+L-medium-19	lýko	ý	„lýko“ je vyjmenované slovo, píše se y.
+L-medium-19	listí	i	„listí“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-20	mlýnem	ý	„mlýnem“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-medium-20	plytký	y	„plytký“ je vyjmenované slovo, píše se y.
+L-medium-21	Mlynářka	y	„Mlynářka“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-medium-21	mlýnku	ý	„mlýnku“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-medium-22	Blýskavé	ý	„Blýskavé“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-medium-22	ulici	i	„ulici“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-23	Slyšel	y	„Slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-medium-23	listonoš	i	„listonoš“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-24	lízal	í	„lízal“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-24	spolykal	y	„spolykal“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-medium-25	lyžáku	y	„lyžáku“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-medium-25	líbilo	í	„líbilo“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-26	Neplýtvej	ý	„Neplýtvej“ patří k vyjmenovanému slovu „plýtvat“, píše se y.
+L-medium-26	ukliď	i	„ukliď“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-27	pelíšku	í	„pelíšku“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-27	plyšovou	y	„plyšovou“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-medium-28	Eliška	i	„Eliška“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-28	vzlykala	y	„vzlykala“ patří k vyjmenovanému slovu „vzlykat“, píše se y.
+L-medium-29	Volyni	y	„Volyni“ patří k vyjmenovanému slovu „Volyně“, píše se y.
+L-medium-29	Libor	i	„Libor“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-30	Lysý	y	„Lysý“ je vyjmenované slovo, píše se y.
+L-medium-30	lysinu	y	„lysinu“ patří k vyjmenovanému slovu „lysý“, píše se y.
+L-medium-31	Pelyněk	y	„Pelyněk“ je vyjmenované slovo, píše se y.
+L-medium-31	limetka	i	„limetka“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-32	plytká	y	„plytká“ patří k vyjmenovanému slovu „plytký“, píše se y.
+L-medium-32	malinké	i	„malinké“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-33	Plynová	y	„Plynová“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-medium-33	linky	i	„linky“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-34	plyne	y	„plyne“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-medium-34	blikají	i	„blikají“ je od slova blikat, to není příbuzné s „blýskat se“. Píše se i.
+L-medium-35	blikala	i	„blikala“ je od slova blikat, to není příbuzné s „blýskat se“. Píše se i.
+L-medium-35	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-medium-36	Slimák	i	„Slimák“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-36	sliz	i	„sliz“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-37	Mlynářův	y	„Mlynářův“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-medium-37	lízal	í	„lízal“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-38	lyžovali	y	„lyžovali“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-medium-38	blýskat	ý	„blýskat“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-medium-39	Pelikán	i	„Pelikán“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-39	spolykal	y	„spolykal“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-medium-40	Liberec	i	„Liberec“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-40	slyne	y	„slyne“ patří k vyjmenovanému slovu „slynout“, píše se y.
+L-medium-41	Kolibříka	i	„Kolibříka“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-41	slyšet	y	„slyšet“ je vyjmenované slovo, píše se y.
+L-medium-42	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-medium-42	lidovou	i	„lidovou“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-43	plyšák	y	„plyšák“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-medium-43	lijáku	i	„lijáku“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-44	plynule	y	„plynule“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-medium-44	klikaté	i	„klikaté“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-45	lyžích	y	„lyžích“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-medium-45	malíček	í	„malíček“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-46	Volyně	y	„Volyně“ je vyjmenované slovo, píše se y.
+L-medium-46	líbí	í	„líbí“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-47	líně	í	„líně“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-47	spolykal	y	„spolykal“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-medium-48	blýskalo	ý	„blýskalo“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-medium-48	linku	i	„linku“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-49	vzlykala	y	„vzlykala“ patří k vyjmenovanému slovu „vzlykat“, píše se y.
+L-medium-49	líto	í	„líto“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-50	Lipně	i	„Lipně“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-50	plytká	y	„plytká“ patří k vyjmenovanému slovu „plytký“, píše se y.
+L-medium-51	mlýn	ý	„mlýn“ je vyjmenované slovo, píše se y.
+L-medium-51	lípou	í	„lípou“ není vyjmenované ani příbuzné slovo, píše se í.
+L-medium-52	plivali	i	„plivali“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-52	slyšet	y	„slyšet“ je vyjmenované slovo, píše se y.
+L-medium-53	mlýně	ý	„mlýně“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-medium-53	mlynář	y	„mlynář“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-medium-54	blikají	i	„blikají“ je od slova blikat, to není příbuzné s „blýskat se“. Píše se i.
+L-medium-54	slyšet	y	„slyšet“ je vyjmenované slovo, píše se y.
+L-medium-55	spolykal	y	„spolykal“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-medium-55	olivy	i	„olivy“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-56	plyn	y	„plyn“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-medium-56	kapalina	i	„kapalina“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-57	Lyžaři	y	„Lyžaři“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-medium-57	lichými	i	„lichými“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-58	Eliška	i	„Eliška“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-58	lyžovat	y	„lyžovat“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-medium-59	lysý	y	„lysý“ je vyjmenované slovo, píše se y.
+L-medium-59	pelyněk	y	„pelyněk“ je vyjmenované slovo, píše se y.
+L-medium-60	Libuši	i	„Libuši“ není vyjmenované ani příbuzné slovo, píše se i.
+L-medium-60	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-1	líže	í	„líže“ je od slova lízat. Nezaměňuj s „lyže“. Píše se í.
+L-hard-1	lyže	y	„lyže“ je vyjmenované slovo, píše se y.
+L-hard-1	slyším	y	„slyším“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-2	Mlynář	y	„Mlynář“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-hard-2	mlýně	ý	„mlýně“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-hard-2	mlít	í	„mlít“ není vyjmenované slovo, i když „mlýn“ je. Píše se í.
+L-hard-2	plyš	y	„plyš“ je vyjmenované slovo, píše se y.
+L-hard-3	Blízko	í	„blízko“ není příbuzné s „blýskat se“. Píše se í.
+L-hard-3	blýskalo	ý	„blýskalo“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-hard-3	lil	i	„lil“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-4	Plyny	y	„Plyny“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-4	plícím	í	„plícím“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-4	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-5	plížila	í	„plížit se“ není příbuzné s „plynout“. Píše se í.
+L-hard-5	spolykala	y	„spolykala“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-hard-5	neslyšeli	y	„neslyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-6	polibek	i	„polibek“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-6	slíbila	í	„slíbila“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-6	lyže	y	„lyže“ je vyjmenované slovo, píše se y.
+L-hard-7	plyne	y	„plyne“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-7	neplýtvejte	ý	„neplýtvejte“ patří k vyjmenovanému slovu „plýtvat“, píše se y.
+L-hard-7	líní	í	„líní“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-8	Lyžař	y	„Lyžař“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-hard-8	lýtko	ý	„lýtko“ je vyjmenované slovo, píše se y.
+L-hard-8	slyšel	y	„slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-9	Volyni	y	„Volyni“ patří k vyjmenovanému slovu „Volyně“, píše se y.
+L-hard-9	lidé	i	„lidé“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-9	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-10	lýka	ý	„lýka“ patří k vyjmenovanému slovu „lýko“, píše se y.
+L-hard-10	lidé	i	„lidé“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-10	lípového	í	„lípového“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-11	Lysý	y	„Lysý“ je vyjmenované slovo, píše se y.
+L-hard-11	slyšel	y	„slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-11	blíž	í	„blíž“ není příbuzné s „blýskat se“. Píše se í.
+L-hard-12	vzlykal	y	„vzlykal“ patří k vyjmenovanému slovu „vzlykat“, píše se y.
+L-hard-12	plyšový	y	„plyšový“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-hard-12	plytkého	y	„plytkého“ patří k vyjmenovanému slovu „plytký“, píše se y.
+L-hard-13	Pelyněk	y	„Pelyněk“ je vyjmenované slovo, píše se y.
+L-hard-13	blízko	í	„blízko“ není příbuzné s „blýskat se“. Píše se í.
+L-hard-13	listy	i	„listy“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-14	slyne	y	„slyne“ patří k vyjmenovanému slovu „slynout“, píše se y.
+L-hard-14	lidé	i	„lidé“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-14	líbezně	í	„líbezně“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-15	plyne	y	„plyne“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-15	mlýna	ý	„mlýna“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-hard-15	lidé	i	„lidé“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-15	slyší	y	„slyší“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-16	Slyšeli	y	„Slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-16	lije	i	„lije“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-16	blýskalo	ý	„blýskalo“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-hard-16	lyžování	y	„lyžování“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-hard-17	blikat	i	„blikat“ není příbuzné s „blýskat se“. Píše se i.
+L-hard-17	blýskat	ý	„blýskat“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-hard-17	blikat	i	„blikat“ není příbuzné s „blýskat se“. Píše se i.
+L-hard-18	Mlynář	y	„Mlynář“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-hard-18	mlýnské	ý	„mlýnské“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-hard-18	plynula	y	„plynula“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-19	Pelikán	i	„Pelikán“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-19	spolykal	y	„spolykal“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-hard-19	neslyšeli	y	„neslyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-20	Lysý	y	„Lysý“ je vyjmenované slovo, píše se y.
+L-hard-20	Volyně	y	„Volyně“ je vyjmenované slovo, píše se y.
+L-hard-20	listuje	i	„listuje“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-21	Libor	i	„Libor“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-21	vzlykal	y	„vzlykal“ patří k vyjmenovanému slovu „vzlykat“, píše se y.
+L-hard-21	plyšový	y	„plyšový“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-hard-21	lijáku	i	„lijáku“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-22	Neplýtvej	ý	„Neplýtvej“ patří k vyjmenovanému slovu „plýtvat“, píše se y.
+L-hard-22	plynem	y	„plynem“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-22	linky	i	„linky“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-23	lyžáku	y	„lyžáku“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-hard-23	klikatých	i	„klikatých“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-23	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-24	Liberec	i	„Liberec“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-24	slyne	y	„slyne“ patří k vyjmenovanému slovu „slynout“, píše se y.
+L-hard-24	Volyně	y	„Volyně“ je vyjmenované slovo, píše se y.
+L-hard-25	Slimák	i	„Slimák“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-25	listu	i	„listu“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-25	neslyšeli	y	„neslyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-26	olizoval	i	„olizoval“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-26	lyží	y	„lyží“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-hard-26	líbilo	í	„líbilo“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-27	lijáku	i	„lijáku“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-27	plytká	y	„plytká“ patří k vyjmenovanému slovu „plytký“, píše se y.
+L-hard-27	plyne	y	„plyne“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-28	mlýně	ý	„mlýně“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-hard-28	klid	i	„klid“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-28	slyšet	y	„slyšet“ je vyjmenované slovo, píše se y.
+L-hard-29	Eliška	i	„Eliška“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-29	polykala	y	„polykala“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-hard-29	slyšela	y	„slyšela“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-30	Limetka	i	„Limetka“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-30	pelyněk	y	„pelyněk“ je vyjmenované slovo, píše se y.
+L-hard-30	limonáda	i	„limonáda“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-31	Kolibřík	i	„Kolibřík“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-31	slyšet	y	„slyšet“ je vyjmenované slovo, píše se y.
+L-hard-31	blýská	ý	„blýská“ patří k vyjmenovanému slovu „blýskat se“, píše se y.
+L-hard-32	ulici	i	„ulici“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-32	lyžařka	y	„lyžařka“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-hard-32	slyne	y	„slyne“ patří k vyjmenovanému slovu „slynout“, píše se y.
+L-hard-33	Neplýtvej	ý	„Neplýtvej“ patří k vyjmenovanému slovu „plýtvat“, píše se y.
+L-hard-33	limonádou	i	„limonádou“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-33	litr	i	„litr“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-34	lišák	i	„lišák“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-34	spolykal	y	„spolykal“ patří k vyjmenovanému slovu „polykat“, píše se y.
+L-hard-34	neslyšel	y	„neslyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-35	lýko	ý	„lýko“ je vyjmenované slovo, píše se y.
+L-hard-35	lípy	í	„lípy“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-35	lidé	i	„lidé“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-36	plivali	i	„plivali“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-36	olizovaly	i	„olizovaly“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-36	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-37	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-37	kapalina	i	„kapalina“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-37	plyn	y	„plyn“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-38	lyžích	y	„lyžích“ patří k vyjmenovanému slovu „lyže“, píše se y.
+L-hard-38	lýtko	ý	„lýtko“ je vyjmenované slovo, píše se y.
+L-hard-38	malíček	í	„malíček“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-39	plyne	y	„plyne“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-39	Libor	i	„Libor“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-39	lyže	y	„lyže“ je vyjmenované slovo, píše se y.
+L-hard-40	Slyšel	y	„Slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-40	Volyni	y	„Volyni“ patří k vyjmenovanému slovu „Volyně“, píše se y.
+L-hard-40	lidovou	i	„lidovou“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-41	olivy	i	„olivy“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-41	limonádu	i	„limonádu“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-41	slyšeli	y	„slyšeli“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-42	líně	í	„líně“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-42	plyšovém	y	„plyšovém“ patří k vyjmenovanému slovu „plyš“, píše se y.
+L-hard-42	slyšel	y	„slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-43	plytkém	y	„plytkém“ patří k vyjmenovanému slovu „plytký“, píše se y.
+L-hard-43	listí	i	„listí“ není vyjmenované ani příbuzné slovo, píše se i.
+L-hard-43	lít	í	„lít“ není vyjmenované ani příbuzné slovo, píše se í.
+L-hard-44	mlynář	y	„mlynář“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-hard-44	slyšel	y	„slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-44	plyne	y	„plyne“ patří k vyjmenovanému slovu „plynout“, píše se y.
+L-hard-44	mlýnským	ý	„mlýnským“ patří k vyjmenovanému slovu „mlýn“, píše se y.
+L-hard-45	blikala	i	„blikala“ je od slova blikat, to není příbuzné s „blýskat se“. Píše se i.
+L-hard-45	slyšel	y	„slyšel“ patří k vyjmenovanému slovu „slyšet“, píše se y.
+L-hard-45	ulici	i	„ulici“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-1	myš	y	„myš“ je vyjmenované slovo, píše se y.
+M-easy-2	My	y	„My“ je vyjmenované slovo, píše se y.
+M-easy-3	hmyz	y	„hmyz“ je vyjmenované slovo, píše se y.
+M-easy-4	zamyká	y	„zamyká“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-easy-5	promyslet	y	„promyslet“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-6	myška	y	„myška“ patří k vyjmenovanému slovu „myš“, píše se y.
+M-easy-7	umyl	y	„umyl“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-easy-8	umyvadlo	y	„umyvadlo“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-easy-9	myčky	y	„myčky“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-easy-10	omyl	y	„omyl“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-easy-11	Litomyšli	y	„Litomyšli“ patří k vyjmenovanému slovu „Litomyšl“, píše se y.
+M-easy-12	myšlenka	y	„myšlenka“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-13	odemykám	y	„odemykám“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-easy-14	smyslů	y	„smyslů“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-15	zamyšleně	y	„zamyšleně“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-16	minutu	i	„minutu“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-17	milá	i	„milá“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-18	minci	i	„minci“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-19	mizí	i	„mizí“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-20	mistr	i	„mistr“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-21	mimo	i	„mimo“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-22	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-easy-23	mimino	i	„mimino“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-24	miluje	i	„miluje“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-25	zamilovala	i	„zamilovala“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-26	My	y	„My“ je vyjmenované slovo, píše se y.
+M-easy-27	my	y	„my“ je vyjmenované slovo, píše se y.
+M-easy-28	myje	y	„myje“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-easy-29	myl	y	„myl“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-easy-30	mycí	y	„mycí“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-easy-31	Myslivec	y	„Myslivec“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-32	Vymyslel	y	„Vymyslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-33	nesmysl	y	„nesmysl“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-34	umyl	y	„umyl“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-easy-35	myšáka	y	„myšáka“ patří k vyjmenovanému slovu „myš“, píše se y.
+M-easy-36	hmyz	y	„hmyz“ je vyjmenované slovo, píše se y.
+M-easy-37	zamykají	y	„zamykají“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-easy-38	smyk	y	„smyk“ patří k vyjmenovanému slovu „smýkat“, píše se y.
+M-easy-39	Litomyšli	y	„Litomyšli“ patří k vyjmenovanému slovu „Litomyšl“, píše se y.
+M-easy-40	myjí	y	„myjí“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-easy-41	myšlenek	y	„myšlenek“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-42	myška	y	„myška“ patří k vyjmenovanému slovu „myš“, píše se y.
+M-easy-43	smysl	y	„smysl“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-44	Myslíš	y	„Myslíš“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-45	myší	y	„myší“ patří k vyjmenovanému slovu „myš“, píše se y.
+M-easy-46	My	y	„My“ je vyjmenované slovo, píše se y.
+M-easy-47	Přemysl	y	„Přemysl“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-48	Myslivna	y	„Myslivna“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-49	hmyzí	y	„hmyzí“ patří k vyjmenovanému slovu „hmyz“, píše se y.
+M-easy-50	Pomysli	y	„Pomysli“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-easy-51	mikinu	i	„mikinu“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-52	mikrofon	i	„mikrofon“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-53	mixéru	i	„mixéru“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-54	minerálkou	i	„minerálkou“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-55	milion	i	„milion“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-56	Mikuláše	i	„Mikuláše“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-57	Mirek	i	„Mirek“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-58	Milan	i	„Milan“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-59	Michal	i	„Michal“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-60	Minulý	i	„Minulý“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-61	kamion	i	„kamion“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-62	komik	i	„komik“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-63	komiksy	i	„komiksy“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-64	pyramidy	i	„pyramidy“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-65	domino	i	„domino“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-66	Kamila	i	„Kamila“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-67	Kominík	i	„Kominík“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-68	mimozemšťan	i	„mimozemšťan“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-69	minigolf	i	„minigolf“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-70	mikrovlnce	i	„mikrovlnce“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-71	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-easy-72	miloučký	i	„miloučký“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-73	Emil	i	„Emil“ není vyjmenované ani příbuzné slovo, píše se i.
+M-easy-74	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-easy-75	mikroskop	i	„mikroskop“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-1	My	y	„My“ je vyjmenované slovo, píše se y.
+M-medium-1	míčové	í	„míčové“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-2	myje	y	„myje“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-2	míchám	í	„míchat“ není příbuzné s „dmýchat“. Píše se í.
+M-medium-3	Hlemýžď	ý	„Hlemýžď“ je vyjmenované slovo, píše se y.
+M-medium-3	myš	y	„myš“ je vyjmenované slovo, píše se y.
+M-medium-4	mýtině	ý	„mýtině“ patří k vyjmenovanému slovu „mýtit“, píše se y.
+M-medium-4	hmyz	y	„hmyz“ je vyjmenované slovo, píše se y.
+M-medium-5	Chmýří	ý	„Chmýří“ je vyjmenované slovo, píše se y.
+M-medium-5	mimo	i	„mimo“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-6	myji	y	„myji“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-6	mýdlem	ý	„mýdlem“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-7	Míč	í	„Míč“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-7	umyvadla	y	„umyvadla“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-8	zamykal	y	„zamykal“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-medium-8	my	y	„my“ je vyjmenované slovo, píše se y.
+M-medium-9	milý	i	„milý“ není příbuzné s „mýlit se“. Píše se i.
+M-medium-9	zmýlil	ý	„zmýlil“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-medium-10	mýtí	ý	„mýtí“ patří k vyjmenovanému slovu „mýtit“, píše se y.
+M-medium-10	místě	í	„místě“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-11	dmýchal	ý	„dmýchal“ patří k vyjmenovanému slovu „dmýchat“, píše se y.
+M-medium-11	míchal	í	„míchat“ není příbuzné s „dmýchat“. Píše se í.
+M-medium-12	Litomyšli	y	„Litomyšli“ patří k vyjmenovanému slovu „Litomyšl“, píše se y.
+M-medium-12	místním	í	„místním“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-13	Kamýku	ý	„Kamýku“ patří k vyjmenovanému slovu „Kamýk“, píše se y.
+M-medium-13	kamínek	í	„kamínek“ je od slova kámen. Nezaměňuj s „Kamýk“. Píše se í.
+M-medium-14	nachomýtl	ý	„nachomýtl“ patří k vyjmenovanému slovu „nachomýtnout se“, píše se y.
+M-medium-14	milý	i	„milý“ není příbuzné s „mýlit se“. Píše se i.
+M-medium-15	Myslivec	y	„Myslivec“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-15	miluje	i	„miluje“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-16	smýkal	ý	„smýkal“ patří k vyjmenovanému slovu „smýkat“, píše se y.
+M-medium-16	my	y	„my“ je vyjmenované slovo, píše se y.
+M-medium-17	minut	i	„minut“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-17	myslím	y	„myslím“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-18	myšku	y	„myšku“ patří k vyjmenovanému slovu „myš“, píše se y.
+M-medium-18	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-medium-19	mír	í	„mír“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-19	myslí	y	„myslí“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-20	Hmyz	y	„Hmyz“ je vyjmenované slovo, píše se y.
+M-medium-20	mísy	í	„mísy“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-21	My	y	„My“ je vyjmenované slovo, píše se y.
+M-medium-21	minerálku	i	„minerálku“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-22	Michal	i	„Michal“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-22	hlemýždě	ý	„hlemýždě“ patří k vyjmenovanému slovu „hlemýžď“, píše se y.
+M-medium-23	umývám	ý	„umývám“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-23	místo	í	„místo“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-24	mýdlo	ý	„mýdlo“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-24	Mikuláše	i	„Mikuláše“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-25	přemýšlím	ý	„přemýšlím“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-25	míň	í	„míň“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-26	Kamýk	ý	„Kamýk“ je vyjmenované slovo, píše se y.
+M-medium-26	milé	i	„milé“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-27	zamykal	y	„zamykal“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-medium-27	Mirek	i	„Mirek“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-28	myčce	y	„myčce“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-28	mísy	í	„mísy“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-29	Myslivec	y	„Myslivec“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-29	mířil	í	„mířil“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-30	dmýchala	ý	„dmýchala“ patří k vyjmenovanému slovu „dmýchat“, píše se y.
+M-medium-30	Emil	i	„Emil“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-31	Mikuláše	i	„Mikuláše“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-31	chmýří	ý	„chmýří“ je vyjmenované slovo, píše se y.
+M-medium-32	smyk	y	„smyk“ patří k vyjmenovanému slovu „smýkat“, píše se y.
+M-medium-32	mimo	i	„mimo“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-33	Zmýlil	ý	„Zmýlil“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-medium-33	mikina	i	„mikina“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-34	smýkal	ý	„smýkal“ patří k vyjmenovanému slovu „smýkat“, píše se y.
+M-medium-34	mikinou	i	„mikinou“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-35	nachomýtl	ý	„nachomýtl“ patří k vyjmenovanému slovu „nachomýtnout se“, píše se y.
+M-medium-35	komik	i	„komik“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-36	myšlenku	y	„myšlenku“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-36	pyramidu	i	„pyramidu“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-37	Hmyz	y	„Hmyz“ je vyjmenované slovo, píše se y.
+M-medium-37	mikroskopem	i	„mikroskopem“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-38	My	y	„My“ je vyjmenované slovo, píše se y.
+M-medium-38	domino	i	„domino“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-39	Milan	i	„Milan“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-39	Litomyšli	y	„Litomyšli“ patří k vyjmenovanému slovu „Litomyšl“, píše se y.
+M-medium-40	Umyj	y	„Umyj“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-40	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-medium-41	odemykala	y	„odemykala“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-medium-41	Michal	i	„Michal“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-42	mýtině	ý	„mýtině“ patří k vyjmenovanému slovu „mýtit“, píše se y.
+M-medium-42	Mirek	i	„Mirek“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-43	Vymyslel	y	„Vymyslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-43	komiks	i	„komiks“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-44	Hmyzí	y	„Hmyzí“ patří k vyjmenovanému slovu „hmyz“, píše se y.
+M-medium-44	Emilem	i	„Emilem“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-45	Myš	y	„Myš“ je vyjmenované slovo, píše se y.
+M-medium-45	komiks	i	„komiks“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-46	Myslím	y	„Myslím“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-46	mimozemšťani	i	„mimozemšťani“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-47	My	y	„My“ je vyjmenované slovo, píše se y.
+M-medium-47	mixér	i	„mixér“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-48	komik	i	„komik“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-48	smysl	y	„smysl“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-49	Mýlíš	ý	„Mýlíš“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-medium-49	Milan	i	„Milan“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-50	Kominík	i	„Kominík“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-50	my	y	„my“ je vyjmenované slovo, píše se y.
+M-medium-51	minigolfu	i	„minigolfu“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-51	myslel	y	„myslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-52	Mycí	y	„Mycí“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-52	mísy	í	„mísy“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-53	umyl	y	„umyl“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-medium-53	mísy	í	„mísy“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-54	Minulý	i	„Minulý“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-54	myslivec	y	„myslivec“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-55	Myška	y	„Myška“ patří k vyjmenovanému slovu „myš“, píše se y.
+M-medium-55	misky	i	„misky“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-56	Zamykám	y	„Zamykám“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-medium-56	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-medium-57	Myslivecký	y	„Myslivecký“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-57	míček	í	„míček“ není vyjmenované ani příbuzné slovo, píše se í.
+M-medium-58	myšce	y	„myšce“ patří k vyjmenovanému slovu „myš“, píše se y.
+M-medium-58	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-medium-59	nesmysl	y	„nesmysl“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-59	vymyslel	y	„vymyslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-medium-60	pyramidách	i	„pyramidách“ není vyjmenované ani příbuzné slovo, píše se i.
+M-medium-60	hmyzu	y	„hmyzu“ patří k vyjmenovanému slovu „hmyz“, píše se y.
+M-hard-1	My	y	„My“ je vyjmenované slovo, píše se y.
+M-hard-1	mít	í	„mít“ znamená vlastnit. Nezaměňuj s „mýt“ (umývat). Píše se í.
+M-hard-1	mýt	ý	„mýt“ je vyjmenované slovo, píše se y.
+M-hard-2	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-2	my	y	„my“ je vyjmenované slovo, píše se y.
+M-hard-2	nejmilejší	i	„nejmilejší“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-3	Myslím	y	„Myslím“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-3	zmýlil	ý	„zmýlil“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-hard-3	míč	í	„míč“ není vyjmenované ani příbuzné slovo, píše se í.
+M-hard-4	dmýchal	ý	„dmýchal“ patří k vyjmenovanému slovu „dmýchat“, píše se y.
+M-hard-4	míchala	í	„míchat“ není příbuzné s „dmýchat“. Píše se í.
+M-hard-4	myla	y	„myla“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-5	Kamýku	ý	„Kamýku“ patří k vyjmenovanému slovu „Kamýk“, píše se y.
+M-hard-5	mýtině	ý	„mýtině“ patří k vyjmenovanému slovu „mýtit“, píše se y.
+M-hard-5	minci	i	„minci“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-5	kamínek	í	„kamínek“ je od slova kámen. Nezaměňuj s „Kamýk“. Píše se í.
+M-hard-6	smýkal	ý	„smýkal“ patří k vyjmenovanému slovu „smýkat“, píše se y.
+M-hard-6	my	y	„my“ je vyjmenované slovo, píše se y.
+M-hard-6	smíchem	í	„smích“ není příbuzné se „smýkat“. Píše se í.
+M-hard-7	Hlemýžď	ý	„Hlemýžď“ je vyjmenované slovo, píše se y.
+M-hard-7	myš	y	„myš“ je vyjmenované slovo, píše se y.
+M-hard-7	hmyz	y	„hmyz“ je vyjmenované slovo, píše se y.
+M-hard-7	mimo	i	„mimo“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-8	Litomyšli	y	„Litomyšli“ patří k vyjmenovanému slovu „Litomyšl“, píše se y.
+M-hard-8	my	y	„my“ je vyjmenované slovo, píše se y.
+M-hard-8	místním	í	„místním“ není vyjmenované ani příbuzné slovo, píše se í.
+M-hard-9	chmýří	ý	„chmýří“ je vyjmenované slovo, píše se y.
+M-hard-9	myslím	y	„myslím“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-9	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-10	zamykal	y	„zamykal“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-hard-10	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-10	mýdlo	ý	„mýdlo“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-11	myslel	y	„myslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-11	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-11	mýlil	ý	„mýlil“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-hard-12	Místo	í	„Místo“ není vyjmenované ani příbuzné slovo, píše se í.
+M-hard-12	umyl	y	„umyl“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-12	míčem	í	„míčem“ není vyjmenované ani příbuzné slovo, píše se í.
+M-hard-13	zamyšleně	y	„zamyšleně“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-13	myš	y	„myš“ je vyjmenované slovo, píše se y.
+M-hard-13	mimo	i	„mimo“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-14	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-14	smysl	y	„smysl“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-14	myslím	y	„myslím“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-14	vymyslel	y	„vymyslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-15	minutu	i	„minutu“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-15	myji	y	„myji“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-15	mít	í	„mít“ znamená vlastnit. Nezaměňuj s „mýt“ (umývat). Píše se í.
+M-hard-16	My	y	„My“ je vyjmenované slovo, píše se y.
+M-hard-16	myli	y	„myli“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-16	mimino	i	„mimino“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-17	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-17	mýdlo	ý	„mýdlo“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-17	mýt	ý	„mýt“ je vyjmenované slovo, píše se y.
+M-hard-18	mít	í	„mít“ znamená vlastnit. Nezaměňuj s „mýt“ (umývat). Píše se í.
+M-hard-18	mýt	ý	„mýt“ je vyjmenované slovo, píše se y.
+M-hard-18	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-19	Myslivec	y	„Myslivec“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-19	zamykal	y	„zamykal“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-hard-19	myslivnu	y	„myslivnu“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-20	Mikuláš	i	„Mikuláš“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-20	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-20	my	y	„my“ je vyjmenované slovo, píše se y.
+M-hard-21	Michal	i	„Michal“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-21	myslel	y	„myslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-21	mikina	i	„mikina“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-21	mýlil	ý	„mýlil“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-hard-22	Hmyz	y	„Hmyz“ je vyjmenované slovo, píše se y.
+M-hard-22	mikroskopem	i	„mikroskopem“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-22	mimozemšťan	i	„mimozemšťan“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-23	Kominík	i	„Kominík“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-23	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-23	my	y	„my“ je vyjmenované slovo, píše se y.
+M-hard-24	Myš	y	„Myš“ je vyjmenované slovo, píše se y.
+M-hard-24	myčku	y	„myčku“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-24	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-25	Litomyšli	y	„Litomyšli“ patří k vyjmenovanému slovu „Litomyšl“, píše se y.
+M-hard-25	zmýlili	ý	„zmýlili“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-hard-25	mimo	i	„mimo“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-26	smyk	y	„smyk“ patří k vyjmenovanému slovu „smýkat“, píše se y.
+M-hard-26	myslel	y	„myslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-26	minibusu	i	„minibusu“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-27	mýtině	ý	„mýtině“ patří k vyjmenovanému slovu „mýtit“, píše se y.
+M-hard-27	Kamýku	ý	„Kamýku“ patří k vyjmenovanému slovu „Kamýk“, píše se y.
+M-hard-27	míčem	í	„míčem“ není vyjmenované ani příbuzné slovo, píše se í.
+M-hard-28	přemýšlela	ý	„přemýšlela“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-28	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-28	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-29	Myslím	y	„Myslím“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-29	myšlenka	y	„myšlenka“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-29	minigolf	i	„minigolf“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-30	Hlemýžď	ý	„Hlemýžď“ je vyjmenované slovo, píše se y.
+M-hard-30	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-30	minutová	i	„minutová“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-31	Milan	i	„Milan“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-31	umyl	y	„umyl“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-31	Mirek	i	„Mirek“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-31	umyl	y	„umyl“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-32	myslí	y	„myslí“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-32	nemýlí	ý	„nemýlí“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-hard-32	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-33	dmýchal	ý	„dmýchal“ patří k vyjmenovanému slovu „dmýchat“, píše se y.
+M-hard-33	my	y	„my“ je vyjmenované slovo, píše se y.
+M-hard-33	mimo	i	„mimo“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-34	Chmýří	ý	„Chmýří“ je vyjmenované slovo, píše se y.
+M-hard-34	misek	i	„misek“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-34	my	y	„my“ je vyjmenované slovo, píše se y.
+M-hard-35	Vymyslel	y	„Vymyslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-35	komiks	i	„komiks“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-35	myšákovi	y	„myšákovi“ patří k vyjmenovanému slovu „myš“, píše se y.
+M-hard-36	Odemykej	y	„Odemykej“ patří k vyjmenovanému slovu „zamykat“, píše se y.
+M-hard-36	mimino	i	„mimino“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-36	my	y	„my“ je vyjmenované slovo, píše se y.
+M-hard-37	Mirku	i	„Mirku“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-37	mít	í	„mít“ znamená vlastnit. Nezaměňuj s „mýt“ (umývat). Píše se í.
+M-hard-37	umyj	y	„umyj“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-38	hmyzí	y	„hmyzí“ patří k vyjmenovanému slovu „hmyz“, píše se y.
+M-hard-38	milion	i	„milion“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-38	myslím	y	„myslím“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-39	pyramidám	i	„pyramidám“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-39	nachomýtl	ý	„nachomýtl“ patří k vyjmenovanému slovu „nachomýtnout se“, píše se y.
+M-hard-39	místní	í	„místní“ není vyjmenované ani příbuzné slovo, píše se í.
+M-hard-40	Minulý	i	„Minulý“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-40	zmýlil	ý	„zmýlil“ patří k vyjmenovanému slovu „mýlit se“, píše se y.
+M-hard-40	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-41	My	y	„My“ je vyjmenované slovo, píše se y.
+M-hard-41	Kamila	i	„Kamila“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-41	Michal	i	„Michal“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-42	myčku	y	„myčku“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-42	myl	y	„myl“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-42	mi	i	„mi“ znamená „mně“ (dej mi). Nezaměňuj s „my“ (my jdeme). Píše se i.
+M-hard-43	Myslivec	y	„Myslivec“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-43	Emilovi	i	„Emilovi“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-43	myš	y	„myš“ je vyjmenované slovo, píše se y.
+M-hard-44	mikinu	i	„mikinu“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-44	komiks	i	„komiks“ není vyjmenované ani příbuzné slovo, píše se i.
+M-hard-44	myslel	y	„myslel“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-45	smysl	y	„smysl“ patří k vyjmenovanému slovu „myslit“, píše se y.
+M-hard-45	umyje	y	„umyje“ patří k vyjmenovanému slovu „mýt“, píše se y.
+M-hard-45	my	y	„my“ je vyjmenované slovo, píše se y.
+P-easy-1	pytel	y	„pytel“ je vyjmenované slovo, píše se y.
+P-easy-2	kopyto	y	„kopyto“ je vyjmenované slovo, píše se y.
+P-easy-3	pyl	y	„pyl“ je vyjmenované slovo, píše se y.
+P-easy-4	třpytí	y	„třpytí“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-easy-5	pyšná	y	„pyšná“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-easy-6	pytlíku	y	„pytlíku“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-easy-7	pysk	y	„pysk“ je vyjmenované slovo, píše se y.
+P-easy-8	pykat	y	„pykat“ je vyjmenované slovo, píše se y.
+P-easy-9	Pyšelích	y	„Pyšelích“ patří k vyjmenovanému slovu „Pyšely“, píše se y.
+P-easy-10	opylují	y	„opylují“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-easy-11	kopytníky	y	„kopytníky“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-easy-12	třpytivé	y	„třpytivé“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-easy-13	pylu	y	„pylu“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-easy-14	pyšný	y	„pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-easy-15	pytel	y	„pytel“ je vyjmenované slovo, píše se y.
+P-easy-16	pilou	i	„pilou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-17	pirát	i	„pirát“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-18	opice	i	„opice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-19	pizzu	i	„pizzu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-20	pilot	i	„pilot“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-21	kapitán	i	„kapitán“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-22	spinká	i	„spinká“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-23	kapitolu	i	„kapitolu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-24	pilný	i	„pilný“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-25	kapička	i	„kapička“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-26	pytle	y	„pytle“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-easy-27	pytlíku	y	„pytlíku“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-easy-28	pytláka	y	„pytláka“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-easy-29	pyl	y	„pyl“ je vyjmenované slovo, píše se y.
+P-easy-30	opylil	y	„opylil“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-easy-31	pysky	y	„pysky“ patří k vyjmenovanému slovu „pysk“, píše se y.
+P-easy-32	pyšný	y	„pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-easy-33	pyšně	y	„pyšně“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-easy-34	kopyto	y	„kopyto“ je vyjmenované slovo, píše se y.
+P-easy-35	třpytily	y	„třpytily“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-easy-36	třpytivé	y	„třpytivé“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-easy-37	pykám	y	„pykám“ patří k vyjmenovanému slovu „pykat“, píše se y.
+P-easy-38	Pyšel	y	„Pyšel“ patří k vyjmenovanému slovu „Pyšely“, píše se y.
+P-easy-39	Třpytky	y	„Třpytky“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-easy-40	pysky	y	„pysky“ patří k vyjmenovanému slovu „pysk“, píše se y.
+P-easy-41	pylu	y	„pylu“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-easy-42	pylová	y	„pylová“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-easy-43	pytel	y	„pytel“ je vyjmenované slovo, píše se y.
+P-easy-44	kopyta	y	„kopyta“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-easy-45	pyšný	y	„pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-easy-46	kopyta	y	„kopyta“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-easy-47	pyšnil	y	„pyšnil“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-easy-48	pytlík	y	„pytlík“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-easy-49	Opylování	y	„Opylování“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-easy-50	pysk	y	„pysk“ je vyjmenované slovo, píše se y.
+P-easy-51	pivoňka	i	„pivoňka“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-52	pingpong	i	„pingpong“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-53	pistoli	i	„pistoli“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-54	pijavice	i	„pijavice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-55	Pipi	i	„Pipi“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-56	piáno	i	„piáno“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-57	piruetu	i	„piruetu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-58	pistáciovou	i	„pistáciovou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-59	Napiš	i	„Napiš“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-60	zapisuju	i	„zapisuju“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-61	opisovat	i	„opisovat“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-62	cupitají	i	„cupitají“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-63	zápisníku	i	„zápisníku“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-64	pití	i	„pití“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-65	Popiš	i	„Popiš“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-66	opičáka	i	„opičáka“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-67	pinzetou	i	„pinzetou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-68	kapitánku	i	„kapitánku“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-69	topinku	i	„topinku“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-70	krupicovou	i	„krupicovou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-71	lepidlem	i	„lepidlem“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-72	Pinocchiovi	i	„Pinocchiovi“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-73	Napij	i	„napij“ je od slova napít se. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-easy-74	spirálu	i	„spirálu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-easy-75	pichlavý	i	„pichlavý“ je od slova píchat, není příbuzné s „pýcha“. Píše se i.
+P-medium-1	pytel	y	„pytel“ je vyjmenované slovo, píše se y.
+P-medium-1	písku	í	„písku“ není vyjmenované ani příbuzné slovo, píše se í.
+P-medium-2	klopýtl	ý	„klopýtl“ patří k vyjmenovanému slovu „klopýtat“, píše se y.
+P-medium-2	kopyto	y	„kopyto“ je vyjmenované slovo, píše se y.
+P-medium-3	Netopýr	ý	„Netopýr“ je vyjmenované slovo, píše se y.
+P-medium-3	pirátské	i	„pirátské“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-4	Slepýš	ý	„Slepýš“ je vyjmenované slovo, píše se y.
+P-medium-4	písku	í	„písku“ není vyjmenované ani příbuzné slovo, píše se í.
+P-medium-5	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-5	pýr	ý	„pýr“ je vyjmenované slovo, píše se y.
+P-medium-6	Slepice	i	„slepice“ není příbuzná se „slepýš“. Píše se i.
+P-medium-6	slepýše	ý	„slepýše“ patří k vyjmenovanému slovu „slepýš“, píše se y.
+P-medium-7	zapýřila	ý	„zapýřila“ patří k vyjmenovanému slovu „pýřit se“, píše se y.
+P-medium-7	písničku	í	„písničku“ není vyjmenované ani příbuzné slovo, píše se í.
+P-medium-8	načepýřil	ý	„načepýřil“ patří k vyjmenovanému slovu „čepýřit se“, píše se y.
+P-medium-8	pípal	í	„pípal“ není vyjmenované ani příbuzné slovo, píše se í.
+P-medium-9	zpytoval	y	„zpytoval“ patří k vyjmenovanému slovu „zpytovat“, píše se y.
+P-medium-9	pizzu	i	„pizzu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-10	kopyty	y	„kopyty“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-medium-10	pískal	í	„pískal“ není vyjmenované ani příbuzné slovo, píše se í.
+P-medium-11	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-11	pyl	y	„pyl“ je vyjmenované slovo, píše se y.
+P-medium-12	třpytí	y	„třpytí“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-medium-12	opice	i	„opice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-13	Pyšel	y	„Pyšel“ patří k vyjmenovanému slovu „Pyšely“, píše se y.
+P-medium-13	dopis	i	„dopis“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-14	pysk	y	„pysk“ je vyjmenované slovo, píše se y.
+P-medium-14	napil	i	„napil“ je od slova napít se. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-medium-15	Pirát	i	„Pirát“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-15	odpykal	y	„odpykal“ patří k vyjmenovanému slovu „pykat“, píše se y.
+P-medium-16	třpytily	y	„třpytily“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-medium-16	pily	i	„pily“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-17	Pytlík	y	„Pytlík“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-medium-17	pilný	i	„pilný“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-18	pilná	i	„pilná“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-18	opyluje	y	„opyluje“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-medium-19	Kapitán	i	„Kapitán“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-19	pyšný	y	„pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-medium-20	piknik	i	„piknik“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-20	pytlík	y	„pytlík“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-medium-21	Netopýr	ý	„Netopýr“ je vyjmenované slovo, píše se y.
+P-medium-21	spí	í	„spí“ není vyjmenované ani příbuzné slovo, píše se í.
+P-medium-22	Slepýš	ý	„Slepýš“ je vyjmenované slovo, píše se y.
+P-medium-22	cupitala	i	„cupitala“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-23	klopýtal	ý	„klopýtal“ patří k vyjmenovanému slovu „klopýtat“, píše se y.
+P-medium-23	kopytem	y	„kopytem“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-medium-24	pýcha	ý	„pýcha“ je vyjmenované slovo, píše se y.
+P-medium-24	pingpongu	i	„pingpongu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-25	pýr	ý	„pýr“ je vyjmenované slovo, píše se y.
+P-medium-25	pil	i	„pil“ je od slova pít. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-medium-26	zapýřil	ý	„zapýřil“ patří k vyjmenovanému slovu „pýřit se“, píše se y.
+P-medium-26	popis	i	„popis“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-27	načepýřil	ý	„načepýřil“ patří k vyjmenovanému slovu „čepýřit se“, píše se y.
+P-medium-27	slepice	i	„slepice“ není příbuzná se „slepýš“. Píše se i.
+P-medium-28	třpytivých	y	„třpytivých“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-medium-28	piruetu	i	„piruetu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-29	Pyšelích	y	„Pyšelích“ patří k vyjmenovanému slovu „Pyšely“, píše se y.
+P-medium-29	pistáciovou	i	„pistáciovou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-30	pytel	y	„pytel“ je vyjmenované slovo, píše se y.
+P-medium-30	papírem	í	„papírem“ není vyjmenované ani příbuzné slovo, píše se í.
+P-medium-31	pyskem	y	„pyskem“ patří k vyjmenovanému slovu „pysk“, píše se y.
+P-medium-31	napil	i	„napil“ je od slova napít se. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-medium-32	pyl	y	„pyl“ je vyjmenované slovo, píše se y.
+P-medium-32	pivoňkám	i	„pivoňkám“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-33	opylují	y	„opylují“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-medium-33	pivoňky	i	„pivoňky“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-34	pijavice	i	„pijavice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-34	klopýtl	ý	„klopýtl“ patří k vyjmenovanému slovu „klopýtat“, píše se y.
+P-medium-35	Pinocchio	i	„Pinocchio“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-35	zpytoval	y	„zpytoval“ patří k vyjmenovanému slovu „zpytovat“, píše se y.
+P-medium-36	opisuje	i	„opisuje“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-36	pyká	y	„pyká“ patří k vyjmenovanému slovu „pykat“, píše se y.
+P-medium-37	třpytily	y	„třpytily“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-medium-37	netopýři	ý	„netopýři“ patří k vyjmenovanému slovu „netopýr“, píše se y.
+P-medium-38	Pyšný	y	„Pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-medium-38	opice	i	„opice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-39	pytlíku	y	„pytlíku“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-medium-39	topinky	i	„topinky“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-40	pichlavý	i	„pichlavý“ je od slova píchat, není příbuzné s „pýcha“. Píše se i.
+P-medium-40	slepýš	ý	„slepýš“ je vyjmenované slovo, píše se y.
+P-medium-41	netopýr	ý	„netopýr“ je vyjmenované slovo, píše se y.
+P-medium-41	piráti	i	„piráti“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-42	kopyto	y	„kopyto“ je vyjmenované slovo, píše se y.
+P-medium-42	pilníkem	i	„pilníkem“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-43	třpytky	y	„třpytky“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-medium-43	lepidla	i	„lepidla“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-44	načepýřila	ý	„načepýřila“ patří k vyjmenovanému slovu „čepýřit se“, píše se y.
+P-medium-44	pistole	i	„pistole“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-45	Klopýtal	ý	„Klopýtal“ patří k vyjmenovanému slovu „klopýtat“, píše se y.
+P-medium-45	piána	i	„piána“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-46	pýr	ý	„pýr“ je vyjmenované slovo, píše se y.
+P-medium-46	pivoňky	i	„pivoňky“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-47	pyl	y	„pyl“ je vyjmenované slovo, píše se y.
+P-medium-47	pije	i	„pije“ je od slova pít. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-medium-48	pysky	y	„pysky“ patří k vyjmenovanému slovu „pysk“, píše se y.
+P-medium-48	pistáciové	i	„pistáciové“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-49	piliny	i	„piliny“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-49	pytle	y	„pytle“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-medium-50	pýchou	ý	„pýchou“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-medium-50	pingpong	i	„pingpong“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-51	pivoňkách	i	„pivoňkách“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-51	třpytila	y	„třpytila“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-medium-52	Netopýr	ý	„Netopýr“ je vyjmenované slovo, píše se y.
+P-medium-52	zápisníku	i	„zápisníku“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-53	kopýtka	ý	„kopýtka“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-medium-53	cupitá	i	„cupitá“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-54	pyšně	y	„pyšně“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-medium-54	piánu	i	„piánu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-55	pysky	y	„pysky“ patří k vyjmenovanému slovu „pysk“, píše se y.
+P-medium-55	opičák	i	„opičák“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-56	Spisovatel	i	„Spisovatel“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-56	pyšný	y	„pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-medium-57	pití	i	„pití“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-57	pytlík	y	„pytlík“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-medium-58	Pipi	i	„Pipi“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-58	kopyta	y	„kopyta“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-medium-59	zapýřila	ý	„zapýřila“ patří k vyjmenovanému slovu „pýřit se“, píše se y.
+P-medium-59	piáno	i	„piáno“ není vyjmenované ani příbuzné slovo, píše se i.
+P-medium-60	Slepice	i	„slepice“ není příbuzná se „slepýš“. Píše se i.
+P-medium-60	pýr	ý	„pýr“ je vyjmenované slovo, píše se y.
+P-hard-1	pyl	y	„pyl“ je vyjmenované slovo, píše se y.
+P-hard-1	pil	i	„pil“ je od slova pít. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-hard-1	pískal	í	„pískal“ není vyjmenované ani příbuzné slovo, píše se í.
+P-hard-2	Slepice	i	„slepice“ není příbuzná se „slepýš“. Píše se i.
+P-hard-2	slepýše	ý	„slepýše“ patří k vyjmenovanému slovu „slepýš“, píše se y.
+P-hard-2	písku	í	„písku“ není vyjmenované ani příbuzné slovo, píše se í.
+P-hard-3	Pýcha	ý	„Pýcha“ je vyjmenované slovo, píše se y.
+P-hard-3	pyšně	y	„pyšně“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-hard-3	pirátskou	i	„pirátskou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-4	klopýtl	ý	„klopýtl“ patří k vyjmenovanému slovu „klopýtat“, píše se y.
+P-hard-4	kopyto	y	„kopyto“ je vyjmenované slovo, píše se y.
+P-hard-4	píchnout	í	„píchnout“ není příbuzné s „pýcha“. Píše se í.
+P-hard-5	Netopýr	ý	„Netopýr“ je vyjmenované slovo, píše se y.
+P-hard-5	třpytivé	y	„třpytivé“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-hard-5	opice	i	„opice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-6	zapýřila	ý	„zapýřila“ patří k vyjmenovanému slovu „pýřit se“, píše se y.
+P-hard-6	kapitán	i	„kapitán“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-6	pytlík	y	„pytlík“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-hard-7	pyšný	y	„pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-hard-7	pyká	y	„pyká“ patří k vyjmenovanému slovu „pykat“, píše se y.
+P-hard-7	píše	í	„píše“ není vyjmenované ani příbuzné slovo, píše se í.
+P-hard-8	Pyšelích	y	„Pyšelích“ patří k vyjmenovanému slovu „Pyšely“, píše se y.
+P-hard-8	piknik	i	„piknik“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-8	pytel	y	„pytel“ je vyjmenované slovo, píše se y.
+P-hard-8	napili	i	„napili“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-9	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-9	pýr	ý	„pýr“ je vyjmenované slovo, píše se y.
+P-hard-9	pil	i	„pil“ je od slova pít. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-hard-10	načepýřil	ý	„načepýřil“ patří k vyjmenovanému slovu „čepýřit se“, píše se y.
+P-hard-10	pípal	í	„pípal“ není vyjmenované ani příbuzné slovo, píše se í.
+P-hard-10	pytlíku	y	„pytlíku“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-hard-11	zpytoval	y	„zpytoval“ patří k vyjmenovanému slovu „zpytovat“, píše se y.
+P-hard-11	vypil	i	„vypil“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-11	pizzu	i	„pizzu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-12	kopytníci	y	„kopytníci“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-hard-12	opice	i	„opice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-12	netopýr	ý	„netopýr“ je vyjmenované slovo, píše se y.
+P-hard-13	třpytila	y	„třpytila“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-hard-13	slepýš	ý	„slepýš“ je vyjmenované slovo, píše se y.
+P-hard-13	slepice	i	„slepice“ není příbuzná se „slepýš“. Píše se i.
+P-hard-13	písku	í	„písku“ není vyjmenované ani příbuzné slovo, píše se í.
+P-hard-14	pysk	y	„pysk“ je vyjmenované slovo, píše se y.
+P-hard-14	kopytem	y	„kopytem“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-hard-14	písek	í	„písek“ není vyjmenované ani příbuzné slovo, píše se í.
+P-hard-15	opylují	y	„opylují“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-hard-15	pyl	y	„pyl“ je vyjmenované slovo, píše se y.
+P-hard-15	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-16	pyl	y	„pyl“ je vyjmenované slovo, píše se y.
+P-hard-16	pije	i	„pije“ je od slova pít. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-hard-16	opice	i	„opice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-17	Pyšný	y	„Pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-hard-17	piráti	i	„piráti“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-17	pykali	y	„pykali“ patří k vyjmenovanému slovu „pykat“, píše se y.
+P-hard-18	Netopýři	ý	„Netopýři“ patří k vyjmenovanému slovu „netopýr“, píše se y.
+P-hard-18	slepýš	ý	„slepýš“ je vyjmenované slovo, píše se y.
+P-hard-18	pijavice	i	„pijavice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-19	klopýtalo	ý	„klopýtalo“ patří k vyjmenovanému slovu „klopýtat“, píše se y.
+P-hard-19	kopýtkách	ý	„kopýtkách“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-hard-19	cupitala	i	„cupitala“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-20	zpytoval	y	„zpytoval“ patří k vyjmenovanému slovu „zpytovat“, píše se y.
+P-hard-20	opisoval	i	„opisoval“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-20	pyká	y	„pyká“ patří k vyjmenovanému slovu „pykat“, píše se y.
+P-hard-21	pivoňky	i	„pivoňky“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-21	opylují	y	„opylují“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-hard-21	pylu	y	„pylu“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-hard-22	pingpongovém	i	„pingpongovém“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-22	pytlík	y	„pytlík“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-hard-22	kapitánka	i	„kapitánka“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-23	pýr	ý	„pýr“ je vyjmenované slovo, píše se y.
+P-hard-23	pysk	y	„pysk“ je vyjmenované slovo, píše se y.
+P-hard-23	napil	i	„napil“ je od slova napít se. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-hard-24	pýr	ý	„pýr“ je vyjmenované slovo, píše se y.
+P-hard-24	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-24	pilou	i	„pilou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-25	pyšně	y	„pyšně“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-hard-25	piruetu	i	„piruetu“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-25	třpytily	y	„třpytily“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-hard-26	piliny	i	„piliny“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-26	pytle	y	„pytle“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-hard-26	netopýři	ý	„netopýři“ patří k vyjmenovanému slovu „netopýr“, píše se y.
+P-hard-27	načepýřil	ý	„načepýřil“ patří k vyjmenovanému slovu „čepýřit se“, píše se y.
+P-hard-27	slepice	i	„slepice“ není příbuzná se „slepýš“. Píše se i.
+P-hard-27	cupitala	i	„cupitala“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-28	Pyšelích	y	„Pyšelích“ patří k vyjmenovanému slovu „Pyšely“, píše se y.
+P-hard-28	pistáciovou	i	„pistáciovou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-28	pili	i	„pili“ je od slova pít. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-hard-29	zapýřila	ý	„zapýřila“ patří k vyjmenovanému slovu „pýřit se“, píše se y.
+P-hard-29	pyšná	y	„pyšná“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-hard-29	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-30	pichlavý	i	„pichlavý“ je od slova píchat, není příbuzné s „pýcha“. Píše se i.
+P-hard-30	slepýš	ý	„slepýš“ je vyjmenované slovo, píše se y.
+P-hard-30	netopýr	ý	„netopýr“ je vyjmenované slovo, píše se y.
+P-hard-31	pytláka	y	„pytláka“ patří k vyjmenovanému slovu „pytel“, píše se y.
+P-hard-31	pilou	i	„pilou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-31	pykat	y	„pykat“ je vyjmenované slovo, píše se y.
+P-hard-32	třpytily	y	„třpytily“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-hard-32	netopýři	ý	„netopýři“ patří k vyjmenovanému slovu „netopýr“, píše se y.
+P-hard-32	popisovali	i	„popisovali“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-33	pylu	y	„pylu“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-hard-33	pil	i	„pil“ je od slova pít. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-hard-33	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-33	zapisoval	i	„zapisoval“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-34	pysky	y	„pysky“ patří k vyjmenovanému slovu „pysk“, píše se y.
+P-hard-34	opice	i	„opice“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-34	kopyta	y	„kopyta“ patří k vyjmenovanému slovu „kopyto“, píše se y.
+P-hard-35	Pinocchio	i	„Pinocchio“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-35	pykal	y	„pykal“ patří k vyjmenovanému slovu „pykat“, píše se y.
+P-hard-35	zpytoval	y	„zpytoval“ patří k vyjmenovanému slovu „zpytovat“, píše se y.
+P-hard-36	třpytky	y	„třpytky“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-hard-36	pistoli	i	„pistoli“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-36	piráta	i	„piráta“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-37	písku	í	„písku“ není vyjmenované ani příbuzné slovo, píše se í.
+P-hard-37	slepýš	ý	„slepýš“ je vyjmenované slovo, píše se y.
+P-hard-37	cupitala	i	„cupitala“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-38	pilný	i	„pilný“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-38	pyká	y	„pyká“ patří k vyjmenovanému slovu „pykat“, píše se y.
+P-hard-38	napije	i	„napije“ je od slova napít se. Nezaměňuj s „pyl“ (z květů). Píše se i.
+P-hard-39	pylu	y	„pylu“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-hard-39	pýr	ý	„pýr“ je vyjmenované slovo, píše se y.
+P-hard-39	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-40	Pyšel	y	„Pyšel“ patří k vyjmenovanému slovu „Pyšely“, píše se y.
+P-hard-40	topinky	i	„topinky“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-40	pití	i	„pití“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-41	Netopýři	ý	„Netopýři“ patří k vyjmenovanému slovu „netopýr“, píše se y.
+P-hard-41	piští	i	„piští“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-41	třpytivé	y	„třpytivé“ patří k vyjmenovanému slovu „třpytit se“, píše se y.
+P-hard-42	pyšně	y	„pyšně“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-hard-42	klopýtne	ý	„klopýtne“ patří k vyjmenovanému slovu „klopýtat“, píše se y.
+P-hard-42	píše	í	„píše“ není vyjmenované ani příbuzné slovo, píše se í.
+P-hard-43	Spisovatel	i	„Spisovatel“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-43	popisal	i	„popisal“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-43	pyšný	y	„pyšný“ patří k vyjmenovanému slovu „pýcha“, píše se y.
+P-hard-43	zpytoval	y	„zpytoval“ patří k vyjmenovanému slovu „zpytovat“, píše se y.
+P-hard-44	opylují	y	„opylují“ patří k vyjmenovanému slovu „pyl“, píše se y.
+P-hard-44	pilně	i	„pilně“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-44	zapisovali	i	„zapisovali“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-44	spirálou	i	„spirálou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-45	pytel	y	„pytel“ je vyjmenované slovo, píše se y.
+P-hard-45	pinzetou	i	„pinzetou“ není vyjmenované ani příbuzné slovo, píše se i.
+P-hard-45	napila	i	„napila“ je od slova napít se. Nezaměňuj s „pyl“ (z květů). Píše se i.
+S-easy-1	syna	y	„syna“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-easy-2	sytý	y	„sytý“ je vyjmenované slovo, píše se y.
+S-easy-3	syrovou	y	„syrovou“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-easy-4	sychravé	y	„sychravé“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-easy-5	usychají	y	„usychají“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-easy-6	sysel	y	„sysel“ je vyjmenované slovo, píše se y.
+S-easy-7	syčí	y	„syčí“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-easy-8	sypáme	y	„sypáme“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-9	synka	y	„synka“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-easy-10	synovce	y	„synovce“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-easy-11	nasypala	y	„nasypala“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-12	posypali	y	„posypali“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-13	osychá	y	„osychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-easy-14	nasytila	y	„nasytila“ patří k vyjmenovanému slovu „sytý“, píše se y.
+S-easy-15	syčel	y	„syčel“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-easy-16	silnici	i	„silnici“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-17	silný	i	„silný“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-18	sirup	i	„sirup“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-19	sirkou	i	„sirkou“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-20	Silvestra	i	„Silvestra“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-21	Hasiči	i	„Hasiči“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-22	kasičky	i	„kasičky“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-23	prosinci	i	„prosinci“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-24	nosit	i	„nosit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-25	prosil	i	„prosil“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-26	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-easy-27	syny	y	„syny“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-easy-28	sytí	y	„sytí“ patří k vyjmenovanému slovu „sytý“, píše se y.
+S-easy-29	sytá	y	„sytá“ patří k vyjmenovanému slovu „sytý“, píše se y.
+S-easy-30	nasytili	y	„nasytili“ patří k vyjmenovanému slovu „sytý“, píše se y.
+S-easy-31	syrové	y	„syrové“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-easy-32	syrovátka	y	„syrovátka“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-easy-33	sychravo	y	„sychravo“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-easy-34	vysychají	y	„vysychají“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-easy-35	osychá	y	„osychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-easy-36	Sysel	y	„Sysel“ je vyjmenované slovo, píše se y.
+S-easy-37	syčí	y	„syčí“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-easy-38	zasyčel	y	„zasyčel“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-easy-39	sypou	y	„sypou“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-40	nasypali	y	„nasypali“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-41	posypali	y	„posypali“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-42	sypký	y	„sypký“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-43	sypou	y	„sypou“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-44	synovec	y	„synovec“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-easy-45	sykl	y	„sykl“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-easy-46	syčel	y	„syčel“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-easy-47	sypal	y	„sypal“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-easy-48	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-easy-49	sychravé	y	„sychravé“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-easy-50	Syslové	y	„Syslové“ patří k vyjmenovanému slovu „sysel“, píše se y.
+S-easy-51	sirénu	i	„sirénu“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-52	Simona	i	„Simona“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-53	sirotek	i	„sirotek“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-54	Sibiři	i	„Sibiři“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-55	osika	i	„osika“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-56	husička	i	„husička“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-57	brusinky	i	„brusinky“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-58	hasit	i	„hasit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-59	kosit	i	„kosit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-60	Asii	i	„Asii“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-61	silák	i	„silák“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-62	nosič	i	„nosič“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-63	signál	i	„signál“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-64	asistentku	i	„asistentku“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-65	věsit	i	„věsit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-66	Silvie	i	„Silvie“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-67	Jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-easy-68	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-easy-69	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-easy-70	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-easy-71	sice	i	„sice“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-72	Asi	i	„Asi“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-73	nosil	i	„nosil“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-74	hasicí	i	„hasicí“ není vyjmenované ani příbuzné slovo, píše se i.
+S-easy-75	zápasili	i	„zápasili“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-1	sýrem	ý	„sýrem“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-medium-1	sytý	y	„sytý“ je vyjmenované slovo, píše se y.
+S-medium-2	nasypali	y	„nasypali“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-2	sýkorky	ý	„sýkorky“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-medium-3	sýček	ý	„sýček“ je vyjmenované slovo, píše se y.
+S-medium-3	silně	i	„silně“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-4	Sysel	y	„Sysel“ je vyjmenované slovo, píše se y.
+S-medium-4	nosil	i	„nosil“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-5	síť	í	„síť“ není vyjmenované ani příbuzné slovo, píše se í.
+S-medium-5	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-medium-6	sídlišti	í	„sídlišti“ není vyjmenované ani příbuzné slovo, píše se í.
+S-medium-6	synovec	y	„synovec“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-medium-7	sítem	í	„sítem“ není vyjmenované ani příbuzné slovo, píše se í.
+S-medium-7	sypali	y	„sypali“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-8	silnice	i	„silnice“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-8	osychá	y	„osychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-medium-9	Hasič	i	„Hasič“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-9	sýrem	ý	„sýrem“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-medium-10	syčel	y	„syčel“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-medium-10	silně	i	„silně“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-11	sýrovou	ý	„sýrovou“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-medium-11	sirup	i	„sirup“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-12	sychravém	y	„sychravém“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-medium-12	nosíme	í	„nosíme“ není vyjmenované ani příbuzné slovo, píše se í.
+S-medium-13	Sýkorka	ý	„Sýkorka“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-medium-13	silné	i	„silné“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-14	Sýček	ý	„Sýček“ je vyjmenované slovo, píše se y.
+S-medium-14	sýkora	ý	„sýkora“ je vyjmenované slovo, píše se y.
+S-medium-15	syrových	y	„syrových“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-medium-15	nasytí	y	„nasytí“ patří k vyjmenovanému slovu „sytý“, píše se y.
+S-medium-16	přesýpacích	ý	„přesýpacích“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-16	sype	y	„sype“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-17	Prosím	í	„Prosím“ není vyjmenované ani příbuzné slovo, píše se í.
+S-medium-17	nasyp	y	„nasyp“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-18	Synovec	y	„Synovec“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-medium-18	kasičku	i	„kasičku“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-19	Silvestra	i	„Silvestra“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-19	sychravo	y	„sychravo“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-medium-20	usychá	y	„usychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-medium-20	musíme	í	„musíme“ není vyjmenované ani příbuzné slovo, píše se í.
+S-medium-21	nasypali	y	„nasypali“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-21	sýra	ý	„sýra“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-medium-22	Sýkorka	ý	„Sýkorka“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-medium-22	věsili	i	„věsili“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-23	sýček	ý	„sýček“ je vyjmenované slovo, píše se y.
+S-medium-23	osice	i	„osice“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-24	Sysel	y	„Sysel“ je vyjmenované slovo, píše se y.
+S-medium-24	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-25	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-medium-25	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-26	syrová	y	„syrová“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-medium-26	brusinky	i	„brusinky“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-27	sýr	ý	„sýr“ je vyjmenované slovo, píše se y.
+S-medium-27	syrovátku	y	„syrovátku“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-medium-28	sychravém	y	„sychravém“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-medium-28	sirénu	i	„sirénu“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-29	vysychá	y	„vysychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-medium-29	kosit	i	„kosit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-30	syčela	y	„syčela“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-medium-30	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-31	sypal	y	„sypal“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-31	asi	i	„asi“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-32	Simona	i	„Simona“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-32	přesýpací	ý	„přesýpací“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-33	sýpce	ý	„sýpce“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-33	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-34	synovec	y	„synovec“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-medium-34	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-35	jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-medium-35	sytý	y	„sytý“ je vyjmenované slovo, píše se y.
+S-medium-36	Sýrové	ý	„Sýrové“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-medium-36	jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-medium-37	věsili	i	„věsili“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-37	osychá	y	„osychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-medium-38	Syslové	y	„Syslové“ patří k vyjmenovanému slovu „sysel“, píše se y.
+S-medium-38	Sibiři	i	„Sibiři“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-39	kosit	i	„kosit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-39	sýkorky	ý	„sýkorky“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-medium-40	Silvie	i	„Silvie“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-40	sytá	y	„sytá“ patří k vyjmenovanému slovu „sytý“, píše se y.
+S-medium-41	Posypala	y	„Posypala“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-41	jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-medium-42	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-medium-42	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-43	Syrové	y	„Syrové“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-medium-43	jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-medium-44	Asii	i	„Asii“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-44	usychá	y	„usychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-medium-45	syčela	y	„syčela“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-medium-45	siréna	i	„siréna“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-46	zasypala	y	„zasypala“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-46	hasiči	i	„hasiči“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-47	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-47	sýra	ý	„sýra“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-medium-48	Sýkorka	ý	„Sýkorka“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-medium-48	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-49	zápasila	i	„zápasila“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-49	sýra	ý	„sýra“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-medium-50	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-50	nasypal	y	„nasypal“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-51	sychravém	y	„sychravém“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-medium-51	brusinky	i	„brusinky“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-52	synek	y	„synek“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-medium-52	husičky	i	„husičky“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-53	vysychá	y	„vysychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-medium-53	nosit	i	„nosit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-54	syčení	y	„syčení“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-medium-54	asi	i	„asi“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-55	sýrárně	ý	„sýrárně“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-medium-55	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-56	posypali	y	„posypali“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-medium-56	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-57	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-medium-57	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-58	Sýček	ý	„Sýček“ je vyjmenované slovo, píše se y.
+S-medium-58	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-medium-59	Sýkorky	ý	„Sýkorky“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-medium-59	brusinky	i	„brusinky“ není vyjmenované ani příbuzné slovo, píše se i.
+S-medium-60	jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-medium-60	sykot	y	„sykot“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-hard-1	Sýrová	ý	„Sýrová“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-hard-1	sírové	í	„sírový“ je ze síry. Nezaměňuj se „sýrový“ (ze sýra). Píše se í.
+S-hard-1	silně	i	„silně“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-2	sypal	y	„sypal“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-2	sýkorkám	ý	„sýkorkám“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-hard-2	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-hard-2	nosit	i	„nosit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-3	sípal	í	„sípat“ znamená chraptivě dýchat. Nezaměňuj se „sypat“. Píše se í.
+S-hard-3	sirup	i	„sirup“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-3	nasypala	y	„nasypala“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-4	syčel	y	„syčel“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-hard-4	sysel	y	„sysel“ je vyjmenované slovo, píše se y.
+S-hard-4	sýkora	ý	„sýkora“ je vyjmenované slovo, píše se y.
+S-hard-4	silnou	i	„silnou“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-5	hasiči	i	„hasiči“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-5	nosili	i	„nosili“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-5	osychaly	y	„osychaly“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-hard-6	sychravém	y	„sychravém“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-hard-6	prosinci	i	„prosinci“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-6	nosíme	í	„nosíme“ není vyjmenované ani příbuzné slovo, píše se í.
+S-hard-7	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-hard-7	síť	í	„síť“ není vyjmenované ani příbuzné slovo, píše se í.
+S-hard-7	silně	i	„silně“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-8	Sýček	ý	„Sýček“ je vyjmenované slovo, píše se y.
+S-hard-8	sychravo	y	„sychravo“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-hard-8	silný	i	„silný“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-9	sype	y	„sype“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-9	síto	í	„síto“ není vyjmenované ani příbuzné slovo, píše se í.
+S-hard-9	mísíme	í	„mísíme“ není vyjmenované ani příbuzné slovo, píše se í.
+S-hard-10	Hasič	i	„Hasič“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-10	sýrový	ý	„sýrový“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-hard-10	sytý	y	„sytý“ je vyjmenované slovo, píše se y.
+S-hard-11	Silvestra	i	„Silvestra“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-11	posypali	y	„posypali“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-11	silnice	i	„silnice“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-12	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-hard-12	kasičku	i	„kasičku“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-12	přesýpací	ý	„přesýpací“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-13	syrového	y	„syrového“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-hard-13	sýr	ý	„sýr“ je vyjmenované slovo, píše se y.
+S-hard-13	syrovátka	y	„syrovátka“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-hard-14	usychaly	y	„usychaly“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-hard-14	nosit	i	„nosit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-14	silné	i	„silné“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-15	prosil	i	„prosil“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-15	sýr	ý	„sýr“ je vyjmenované slovo, píše se y.
+S-hard-15	syrovou	y	„syrovou“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-hard-16	Sýrová	ý	„Sýrová“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-hard-16	nasytila	y	„nasytila“ patří k vyjmenovanému slovu „sytý“, píše se y.
+S-hard-16	asi	i	„asi“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-17	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-hard-17	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-17	nasypal	y	„nasypal“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-18	sychravo	y	„sychravo“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-hard-18	sype	y	„sype“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-18	hasičské	i	„hasičské“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-19	sirénu	i	„sirénu“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-19	syčela	y	„syčela“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-hard-19	hasiči	i	„hasiči“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-20	Sýkorky	ý	„Sýkorky“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-hard-20	sypeme	y	„sypeme“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-20	sýček	ý	„sýček“ je vyjmenované slovo, píše se y.
+S-hard-21	Sysel	y	„Sysel“ je vyjmenované slovo, píše se y.
+S-hard-21	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-21	zasypal	y	„zasypal“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-22	vysychají	y	„vysychají“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-hard-22	usychá	y	„usychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-hard-22	nosit	i	„nosit“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-23	syčela	y	„syčela“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-hard-23	Simona	i	„Simona“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-23	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-24	syrového	y	„syrového“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-hard-24	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-24	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-25	Přesýpací	ý	„Přesýpací“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-25	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-25	sype	y	„sype“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-26	Sibiři	i	„Sibiři“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-26	sychravo	y	„sychravo“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-hard-26	sype	y	„sype“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-27	Hasiči	i	„Hasiči“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-27	syčel	y	„syčel“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-hard-27	osychaly	y	„osychaly“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-hard-28	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-hard-28	synovec	y	„synovec“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-hard-28	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-29	sýrárně	ý	„sýrárně“ patří k vyjmenovanému slovu „sýr“, píše se y.
+S-hard-29	syrového	y	„syrového“ patří k vyjmenovanému slovu „syrový“, píše se y.
+S-hard-29	sýr	ý	„sýr“ je vyjmenované slovo, píše se y.
+S-hard-30	zápasili	i	„zápasili“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-30	usychala	y	„usychala“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-hard-30	sýkorky	ý	„sýkorky“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-hard-31	Jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-hard-31	sytý	y	„sytý“ je vyjmenované slovo, píše se y.
+S-hard-31	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-32	sypkého	y	„sypkého“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-32	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-32	asi	i	„asi“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-33	Brusinky	i	„Brusinky“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-33	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-33	posypala	y	„posypala“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-34	sýček	ý	„sýček“ je vyjmenované slovo, píše se y.
+S-hard-34	sysel	y	„sysel“ je vyjmenované slovo, píše se y.
+S-hard-34	sýkorky	ý	„sýkorky“ patří k vyjmenovanému slovu „sýkora“, píše se y.
+S-hard-35	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-35	sýr	ý	„sýr“ je vyjmenované slovo, píše se y.
+S-hard-35	posypal	y	„posypal“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-35	sytý	y	„sytý“ je vyjmenované slovo, píše se y.
+S-hard-36	sykl	y	„sykl“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-hard-36	Silvie	i	„Silvie“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-36	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-37	sychravo	y	„sychravo“ patří k vyjmenovanému slovu „sychravý“, píše se y.
+S-hard-37	osychá	y	„osychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-hard-37	asi	i	„asi“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-38	vysypal	y	„vysypal“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-38	synovec	y	„synovec“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-hard-38	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-39	věsila	i	„věsila“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-39	kosil	i	„kosil“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-39	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-hard-39	husičky	i	„husičky“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-40	Asii	i	„Asii“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-40	vysychá	y	„vysychá“ patří k vyjmenovanému slovu „usychat“, píše se y.
+S-hard-40	sype	y	„sype“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-41	Jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-hard-41	syn	y	„syn“ je vyjmenované slovo, píše se y.
+S-hard-41	silně	i	„silně“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-42	nasytila	y	„nasytila“ patří k vyjmenovanému slovu „sytý“, píše se y.
+S-hard-42	synovce	y	„synovce“ patří k vyjmenovanému slovu „syn“, píše se y.
+S-hard-42	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-43	syčí	y	„syčí“ patří k vyjmenovanému slovu „syčet“, píše se y.
+S-hard-43	asi	i	„asi“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-43	jsi	i	„jsi“ je tvar slova být (ty jsi), ale po s se tu píše i. Píše se i.
+S-hard-44	Sýkora	ý	„Sýkora“ je vyjmenované slovo, píše se y.
+S-hard-44	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+S-hard-44	pověsili	i	„pověsili“ není vyjmenované ani příbuzné slovo, píše se i.
+S-hard-45	sýpce	ý	„sýpce“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-45	sypké	y	„sypké“ patří k vyjmenovanému slovu „sypat“, píše se y.
+S-hard-45	si	i	„si“ je zájmeno (umyj si ruce, sedni si). Píše se i.
+V-easy-1	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-easy-2	vysoký	y	„vysoký“ je vyjmenované slovo, píše se y.
+V-easy-3	vydra	y	„vydra“ je vyjmenované slovo, píše se y.
+V-easy-4	vyžle	y	„vyžle“ je vyjmenované slovo, píše se y.
+V-easy-5	povyk	y	„povyk“ je vyjmenované slovo, píše se y.
+V-easy-6	zvyknout	y	„zvyknout“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-easy-7	vyskočil	y	„vyskočil“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-8	vyletěl	y	„vyletěl“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-9	vyhrálo	y	„vyhrálo“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-10	vypila	y	„vypila“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-11	zvyk	y	„zvyk“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-easy-12	vysvědčení	y	„vysvědčení“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-13	vyběhl	y	„vyběhl“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-14	vyprala	y	„vyprala“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-15	vyjí	y	„vyjí“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-easy-16	vidím	i	„vidím“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-17	vidličkou	i	„vidličkou“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-18	vitamínů	i	„vitamínů“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-19	konvici	i	„konvici“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-20	lavici	i	„lavici“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-21	kviká	i	„kviká“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-22	vidlemi	i	„vidlemi“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-23	vile	i	„vila“ je dům. Nezaměňuj s „vyla“ (vlčice vyla). Píše se i.
+V-easy-24	zavinula	i	„zavinula“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-25	Vilém	i	„Vilém“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-26	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-easy-27	vydra	y	„vydra“ je vyjmenované slovo, píše se y.
+V-easy-28	vysoká	y	„vysoká“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-easy-29	vysoko	y	„vysoko“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-easy-30	vyžle	y	„vyžle“ je vyjmenované slovo, píše se y.
+V-easy-31	povyk	y	„povyk“ je vyjmenované slovo, píše se y.
+V-easy-32	zvykám	y	„zvykám“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-easy-33	vyhrabal	y	„vyhrabal“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-34	vyměnil	y	„vyměnil“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-35	vytírá	y	„vytírá“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-36	vyjel	y	„vyjel“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-37	vyklubalo	y	„vyklubalo“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-38	vyšívá	y	„vyšívá“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-39	vyluštil	y	„vyluštil“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-40	vyrazili	y	„vyrazili“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-41	vylezla	y	„vylezla“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-42	nejvyšší	y	„nejvyšší“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-easy-43	vymíchal	y	„vymíchal“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-44	vyráběli	y	„vyráběli“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-45	vypnul	y	„vypnul“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-46	vyrostla	y	„vyrostla“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-47	Vypij	y	„Vypij“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-48	vykouklo	y	„vykouklo“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-easy-49	Vydry	y	„Vydry“ patří k vyjmenovanému slovu „vydra“, píše se y.
+V-easy-50	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-easy-51	višně	i	„višně“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-52	virózu	i	„virózu“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-53	vitrína	i	„vitrína“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-54	vichřice	i	„vichřice“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-55	vinice	i	„vinice“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-56	Viktor	i	„Viktor“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-57	David	i	„David“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-58	pravidla	i	„pravidla“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-59	povidla	i	„povidla“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-60	visí	i	„visí“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-61	rovina	i	„rovina“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-62	polovinu	i	„polovinu“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-63	noviny	i	„noviny“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-64	hlavičku	i	„hlavičku“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-65	sovička	i	„sovička“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-66	travičce	i	„travičce“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-67	nevinně	i	„nevinně“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-68	navigaci	i	„navigaci“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-69	levičák	i	„levičák“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-70	slavit	i	„slavit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-71	mluvit	i	„mluvit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-72	bavit	i	„bavit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-73	postavit	i	„postavit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-74	opravit	i	„opravit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-easy-75	pozdravit	i	„pozdravit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-1	vyje	y	„vyje“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-medium-1	vítr	í	„vítr“ není vyjmenované ani příbuzné slovo, píše se í.
+V-medium-2	vysokém	y	„vysokém“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-2	výr	ý	„výr“ je vyjmenované slovo, píše se y.
+V-medium-3	Vydra	y	„Vydra“ je vyjmenované slovo, píše se y.
+V-medium-3	vylezla	y	„vylezla“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-4	žvýká	ý	„žvýká“ patří k vyjmenovanému slovu „žvýkat“, píše se y.
+V-medium-4	žvýkačku	ý	„žvýkačku“ patří k vyjmenovanému slovu „žvýkat“, píše se y.
+V-medium-5	výskaly	ý	„výskaly“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-medium-5	viděly	i	„viděly“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-6	vytáhl	y	„vytáhl“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-6	výhně	ý	„výhně“ patří k vyjmenovanému slovu „výheň“, píše se y.
+V-medium-7	výletě	ý	„výletě“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-7	viděli	i	„viděli“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-8	výšku	ý	„výšku“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-8	vysoká	y	„vysoká“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-9	Zvířata	í	„zvíře“ není příbuzné se „zvykat“. Píše se í.
+V-medium-9	zvykla	y	„zvykla“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-medium-10	Vyžle	y	„Vyžle“ je vyjmenované slovo, píše se y.
+V-medium-10	vítá	í	„vítá“ není vyjmenované ani příbuzné slovo, píše se í.
+V-medium-11	výborné	ý	„výborné“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-11	vysvědčení	y	„vysvědčení“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-12	kvikalo	i	„kvikalo“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-12	výskali	ý	„výskali“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-medium-13	víla	í	„víla“ není vyjmenované ani příbuzné slovo, píše se í.
+V-medium-13	vyletěla	y	„vyletěla“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-14	Slavík	í	„Slavík“ není vyjmenované ani příbuzné slovo, píše se í.
+V-medium-14	vysoko	y	„vysoko“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-15	výhru	ý	„výhru“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-15	vitamínové	i	„vitamínové“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-16	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-medium-16	neviděli	i	„neviděli“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-17	povyk	y	„povyk“ je vyjmenované slovo, píše se y.
+V-medium-17	slavík	í	„slavík“ není vyjmenované ani příbuzné slovo, píše se í.
+V-medium-18	vyhazoval	y	„vyhazoval“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-18	vidlemi	i	„vidlemi“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-19	konvice	i	„konvice“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-19	vypila	y	„vypila“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-20	vyl	y	„vyl“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-medium-20	kvikot	i	„kvikot“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-21	Výr	ý	„Výr“ je vyjmenované slovo, píše se y.
+V-medium-21	vichřice	i	„vichřice“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-22	Vydra	y	„Vydra“ je vyjmenované slovo, píše se y.
+V-medium-22	vytáhla	y	„vytáhla“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-23	výletě	ý	„výletě“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-23	višně	i	„višně“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-24	výheň	ý	„výheň“ je vyjmenované slovo, píše se y.
+V-medium-24	vyhrnul	y	„vyhrnul“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-25	Nežvýkej	ý	„Nežvýkej“ patří k vyjmenovanému slovu „žvýkat“, píše se y.
+V-medium-25	pravidlo	i	„pravidlo“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-26	výskaly	ý	„výskaly“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-medium-26	povidlové	i	„povidlové“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-27	Viktor	i	„Viktor“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-27	vyžle	y	„vyžle“ je vyjmenované slovo, píše se y.
+V-medium-28	zvyk	y	„zvyk“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-medium-28	pravidlo	i	„pravidlo“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-29	vysoké	y	„vysoké“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-29	vidět	i	„vidět“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-30	poloviny	i	„poloviny“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-30	výšky	ý	„výšky“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-31	novinách	i	„novinách“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-31	povyku	y	„povyku“ patří k vyjmenovanému slovu „povyk“, píše se y.
+V-medium-32	visí	i	„visí“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-32	vyje	y	„vyje“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-medium-33	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-medium-33	slavit	i	„slavit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-34	Zvykám	y	„Zvykám“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-medium-34	mluvit	i	„mluvit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-35	Výr	ý	„Výr“ je vyjmenované slovo, píše se y.
+V-medium-35	sovička	i	„sovička“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-36	Vichřice	i	„Vichřice“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-36	vyvrátila	y	„vyvrátila“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-37	Vypil	y	„Vypil“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-37	višní	i	„višní“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-38	rovině	i	„rovině“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-38	vyjedeš	y	„vyjedeš“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-39	David	i	„David“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-39	vyhrál	y	„vyhrál“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-40	Vyžle	y	„Vyžle“ je vyjmenované slovo, píše se y.
+V-medium-40	hlavičku	i	„hlavičku“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-41	Viktor	i	„Viktor“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-41	nejvyšší	y	„nejvyšší“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-42	rozžvýkal	ý	„rozžvýkal“ patří k vyjmenovanému slovu „žvýkat“, píše se y.
+V-medium-42	opravit	i	„opravit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-43	vypnul	y	„vypnul“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-43	novin	i	„novin“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-44	výskali	ý	„výskali“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-medium-44	bavila	i	„bavila“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-45	vinicí	i	„vinicí“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-45	vyje	y	„vyje“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-medium-46	levičák	i	„levičák“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-46	zvykl	y	„zvykl“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-medium-47	pozdravit	i	„pozdravit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-47	vy	y	„vy“ je vyjmenované slovo, píše se y.
+V-medium-48	virózu	i	„virózu“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-48	vyležel	y	„vyležel“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-49	vysvědčení	y	„vysvědčení“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-49	slavit	i	„slavit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-50	Výr	ý	„Výr“ je vyjmenované slovo, píše se y.
+V-medium-50	vír	í	„vír“ je ve vodě. Nezaměňuj s „výr“ (sova). Píše se í.
+V-medium-51	vyl	y	„vyl“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-medium-51	vila	i	„vila“ je od slova vít (vít věnec). Nezaměňuj s „vyla“ (vlčice vyla). Píše se i.
+V-medium-52	Vydra	y	„Vydra“ je vyjmenované slovo, píše se y.
+V-medium-52	travičce	i	„travičce“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-53	vyskočil	y	„vyskočil“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-53	višni	i	„višni“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-54	vitríně	i	„vitríně“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-54	výšky	ý	„výšky“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-55	Povidla	i	„Povidla“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-55	výborně	ý	„výborně“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-56	vyprávěl	y	„vyprávěl“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-medium-56	pravidlech	i	„pravidlech“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-57	povyk	y	„povyk“ je vyjmenované slovo, píše se y.
+V-medium-57	mluvit	i	„mluvit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-58	visí	i	„visí“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-58	vyžle	y	„vyžle“ je vyjmenované slovo, píše se y.
+V-medium-59	vysoká	y	„vysoká“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-medium-59	hlavičku	i	„hlavičku“ není vyjmenované ani příbuzné slovo, píše se i.
+V-medium-60	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-medium-60	bavite	i	„bavite“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-1	vyl	y	„vyl“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-1	vilo	i	„vilo“ je od slova vít (vít věnec). Nezaměňuj s „vylo“ (výt). Píše se i.
+V-hard-1	kvítí	í	„kvítí“ není vyjmenované ani příbuzné slovo, píše se í.
+V-hard-2	Výr	ý	„Výr“ je vyjmenované slovo, píše se y.
+V-hard-2	víru	í	„vír“ je ve vodě. Nezaměňuj s „výr“ (sova). Píše se í.
+V-hard-2	vydra	y	„vydra“ je vyjmenované slovo, píše se y.
+V-hard-3	vyla	y	„vyla“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-3	vily	i	„vila“ je dům. Nezaměňuj s „vyla“ (vlčice vyla). Píše se i.
+V-hard-3	vysoko	y	„vysoko“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-4	Zvířata	í	„zvíře“ není příbuzné se „zvykat“. Píše se í.
+V-hard-4	zvykla	y	„zvykla“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-hard-4	výběh	ý	„výběh“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-5	žvýkal	ý	„žvýkal“ patří k vyjmenovanému slovu „žvýkat“, píše se y.
+V-hard-5	žvýkačku	ý	„žvýkačku“ patří k vyjmenovanému slovu „žvýkat“, píše se y.
+V-hard-5	vyprskla	y	„vyprskla“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-6	výskaly	ý	„výskaly“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-hard-6	kvikala	i	„kvikala“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-6	vyžle	y	„vyžle“ je vyjmenované slovo, píše se y.
+V-hard-6	zvířata	í	„zvíře“ není příbuzné se „zvykat“. Píše se í.
+V-hard-7	výheni	ý	„výheni“ patří k vyjmenovanému slovu „výheň“, píše se y.
+V-hard-7	vykoval	y	„vykoval“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-7	vidle	i	„vidle“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-8	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-hard-8	neviděli	i	„neviděli“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-8	vyběhlo	y	„vyběhlo“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-8	vyžle	y	„vyžle“ je vyjmenované slovo, píše se y.
+V-hard-9	výletě	ý	„výletě“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-9	viděli	i	„viděli“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-9	výra	ý	„výra“ patří k vyjmenovanému slovu „výr“, píše se y.
+V-hard-9	vysoko	y	„vysoko“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-10	Vítr	í	„Vítr“ není vyjmenované ani příbuzné slovo, píše se í.
+V-hard-10	vyl	y	„vyl“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-10	povyk	y	„povyk“ je vyjmenované slovo, píše se y.
+V-hard-11	Vítězové	í	„Vítězové“ není vyjmenované ani příbuzné slovo, píše se í.
+V-hard-11	výskali	ý	„výskali“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-hard-11	výhru	ý	„výhru“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-12	Slavík	í	„Slavík“ není vyjmenované ani příbuzné slovo, píše se í.
+V-hard-12	vysoko	y	„vysoko“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-12	zvykli	y	„zvykli“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-hard-13	víla	í	„víla“ není vyjmenované ani příbuzné slovo, píše se í.
+V-hard-13	vyplnila	y	„vyplnila“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-13	vydra	y	„vydra“ je vyjmenované slovo, píše se y.
+V-hard-14	lavici	i	„lavici“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-14	neviděli	i	„neviděli“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-14	vyměnili	y	„vyměnili“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-15	vyjí	y	„vyjí“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-15	kvičí	i	„kvičí“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-15	výr	ý	„výr“ je vyjmenované slovo, píše se y.
+V-hard-16	vyl	y	„vyl“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-16	vítr	í	„vítr“ není vyjmenované ani příbuzné slovo, píše se í.
+V-hard-16	výr	ý	„výr“ je vyjmenované slovo, píše se y.
+V-hard-17	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-hard-17	vyhráli	y	„vyhráli“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-17	pravidla	i	„pravidla“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-18	vyla	y	„vyla“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-18	vila	i	„vila“ je od slova vít (vít věnec). Nezaměňuj s „vyla“ (vlčice vyla). Píše se i.
+V-hard-18	vyprávěl	y	„vyprávěl“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-19	David	i	„David“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-19	vylezl	y	„vylezl“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-19	vysokou	y	„vysokou“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-20	Výr	ý	„Výr“ je vyjmenované slovo, píše se y.
+V-hard-20	vysoko	y	„vysoko“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-20	vidí	i	„vidí“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-21	novinách	i	„novinách“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-21	výr	ý	„výr“ je vyjmenované slovo, píše se y.
+V-hard-21	vydra	y	„vydra“ je vyjmenované slovo, píše se y.
+V-hard-22	rozžvýkal	ý	„rozžvýkal“ patří k vyjmenovanému slovu „žvýkat“, píše se y.
+V-hard-22	noviny	i	„noviny“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-22	vyhodit	y	„vyhodit“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-23	vytáhl	y	„vytáhl“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-23	výhně	ý	„výhně“ patří k vyjmenovanému slovu „výheň“, píše se y.
+V-hard-23	vykoval	y	„vykoval“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-24	Vyžle	y	„Vyžle“ je vyjmenované slovo, píše se y.
+V-hard-24	vyskočilo	y	„vyskočilo“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-24	polovinu	i	„polovinu“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-25	Vichřice	i	„Vichřice“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-25	vydry	y	„vydry“ patří k vyjmenovanému slovu „vydra“, píše se y.
+V-hard-25	vysokým	y	„vysokým“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-26	Zvykli	y	„Zvykli“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-hard-26	mluvit	i	„mluvit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-26	vyžle	y	„vyžle“ je vyjmenované slovo, píše se y.
+V-hard-27	Výr	ý	„Výr“ je vyjmenované slovo, píše se y.
+V-hard-27	vír	í	„vír“ je ve vodě. Nezaměňuj s „výr“ (sova). Píše se í.
+V-hard-27	vyla	y	„vyla“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-27	vila	i	„vila“ je od slova vít (vít věnec). Nezaměňuj s „vyla“ (vlčice vyla). Píše se i.
+V-hard-28	Výletníci	ý	„Výletníci“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-28	výskali	ý	„výskali“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-hard-28	výšky	ý	„výšky“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-29	Levičák	i	„Levičák“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-29	David	i	„David“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-29	vyhrál	y	„vyhrál“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-30	Žvýkačky	ý	„Žvýkačky“ patří k vyjmenovanému slovu „žvýkat“, píše se y.
+V-hard-30	pravidlo	i	„pravidlo“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-30	vy	y	„vy“ je vyjmenované slovo, píše se y.
+V-hard-31	výletě	ý	„výletě“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-31	vinice	i	„vinice“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-31	vysoké	y	„vysoké“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-32	vitríně	i	„vitríně“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-32	visí	i	„visí“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-32	vyhrál	y	„vyhrál“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-33	vytáhla	y	„vytáhla“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-33	povidla	i	„povidla“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-33	výskali	ý	„výskali“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-hard-34	vyje	y	„vyje“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-34	sovička	i	„sovička“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-34	vinici	i	„vinici“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-35	Vy	y	„Vy“ je vyjmenované slovo, píše se y.
+V-hard-35	pravidlům	i	„pravidlům“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-35	bavite	i	„bavite“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-36	opravit	i	„opravit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-36	vitrínu	i	„vitrínu“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-36	vyměnit	y	„vyměnit“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-37	Viktor	i	„Viktor“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-37	zvyknout	y	„zvyknout“ patří k vyjmenovanému slovu „zvykat“, píše se y.
+V-hard-37	vyndával	y	„vyndával“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-38	vyžle	y	„vyžle“ je vyjmenované slovo, píše se y.
+V-hard-38	vyje	y	„vyje“ patří k vyjmenovanému slovu „výt“, píše se y.
+V-hard-38	vidí	i	„vidí“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-39	Nejvyšší	y	„Nejvyšší“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-39	výhled	ý	„výhled“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-39	výborný	ý	„výborný“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-40	Polovinu	i	„Polovinu“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-40	slavili	i	„slavili“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-40	vyčerpaní	y	„vyčerpaní“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-41	Travička	i	„Travička“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-41	vydra	y	„vydra“ je vyjmenované slovo, píše se y.
+V-hard-41	výr	ý	„výr“ je vyjmenované slovo, píše se y.
+V-hard-42	výheň	ý	„výheň“ je vyjmenované slovo, píše se y.
+V-hard-42	vykládal	y	„vykládal“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-42	vyráběly	y	„vyráběly“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-43	Povyk	y	„Povyk“ je vyjmenované slovo, píše se y.
+V-hard-43	zvýšila	ý	„zvýšila“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-43	mluvit	i	„mluvit“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-43	výletě	ý	„výletě“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-44	Višně	i	„Višně“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-44	vysoko	y	„vysoko“ patří k vyjmenovanému slovu „vysoký“, píše se y.
+V-hard-44	výskáním	ý	„výskáním“ patří k vyjmenovanému slovu „výskat“, píše se y.
+V-hard-45	vyhrát	y	„vyhrát“ začíná předponou vy-/vý-, ta se píše vždy s y.
+V-hard-45	pravidla	i	„pravidla“ není vyjmenované ani příbuzné slovo, píše se i.
+V-hard-45	vy	y	„vy“ je vyjmenované slovo, píše se y.
+Z-easy-1	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-easy-2	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-easy-3	Ruzyni	y	„Ruzyni“ patří k vyjmenovanému slovu „Ruzyně“, píše se y.
+Z-easy-4	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-easy-5	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-easy-6	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-easy-7	jazykolam	y	„jazykolam“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-easy-8	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-easy-9	Ruzyně	y	„Ruzyně“ je vyjmenované slovo, píše se y.
+Z-easy-10	zimě	i	„zimě“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-11	zip	i	„zip“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-12	kozička	i	„kozička“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-13	hrozinky	i	„hrozinky“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-14	vázička	i	„vázička“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-15	mrazivé	i	„mrazivé“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-16	vozidlo	i	„vozidlo“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-17	zimní	i	„zimní“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-18	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-easy-19	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-easy-20	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-easy-21	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-easy-22	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-easy-23	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-easy-24	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-easy-25	jazyka	y	„jazyka“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-easy-26	jazykem	y	„jazykem“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-easy-27	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-easy-28	jazyka	y	„jazyka“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-easy-29	jazyku	y	„jazyku“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-easy-30	Ruzyni	y	„Ruzyni“ patří k vyjmenovanému slovu „Ruzyně“, píše se y.
+Z-easy-31	Ruzyně	y	„Ruzyně“ je vyjmenované slovo, píše se y.
+Z-easy-32	Jazykolamy	y	„Jazykolamy“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-easy-33	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-easy-34	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-easy-35	mezi	i	„mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-36	Jezinkách	i	„Jezinkách“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-37	mrazit	i	„mrazit“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-38	zimovat	i	„zimovat“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-39	vozil	i	„vozil“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-40	pokazil	i	„pokazil“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-41	přezimuje	i	„přezimuje“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-42	muzika	i	„muzika“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-43	muzikantech	i	„muzikantech“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-44	benzin	i	„benzin“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-45	zimáku	i	„zimáku“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-46	zimomřivá	i	„zimomřivá“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-47	hrozily	i	„hrozily“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-48	urazil	i	„urazil“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-49	porazit	i	„porazit“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-50	pozice	i	„pozice“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-easy-51	kazit	i	„kazit“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-1	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-medium-1	zíval	í	„zívat“ není příbuzné s „nazývat“. Píše se í.
+Z-medium-2	jazýček	ý	„jazýček“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-2	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-medium-3	Zítra	í	„Zítra“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-3	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-4	Ruzyni	y	„Ruzyni“ patří k vyjmenovanému slovu „Ruzyně“, píše se y.
+Z-medium-4	Brazílie	í	„Brazílie“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-5	kozí	í	„kozí“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-5	jazykem	y	„jazykem“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-6	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-medium-6	zítra	í	„zítra“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-7	zimě	i	„zimě“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-7	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-8	zívá	í	„zívat“ není příbuzné s „nazývat“. Píše se í.
+Z-medium-8	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-9	zipu	i	„zipu“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-9	jazýček	ý	„jazýček“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-10	vozíku	í	„vozíku“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-10	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-11	jazýček	ý	„jazýček“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-11	hrozinky	i	„hrozinky“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-12	mrazivý	i	„mrazivý“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-12	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-medium-13	Kozička	i	„Kozička“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-13	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-medium-14	jazýčkem	ý	„jazýčkem“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-14	mezitím	i	„mezitím“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-15	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-medium-15	přezimuje	i	„přezimuje“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-16	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-medium-16	Mrazík	í	„Mrazík“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-17	Ruzyni	y	„Ruzyni“ patří k vyjmenovanému slovu „Ruzyně“, píše se y.
+Z-medium-17	zírali	í	„zírali“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-18	Mezi	i	„Mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-18	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-19	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-medium-19	muziky	i	„muziky“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-20	zima	i	„zima“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-20	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-medium-21	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-medium-21	mezi	i	„mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-22	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-22	zimovat	i	„zimovat“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-23	Ruzyni	y	„Ruzyni“ patří k vyjmenovanému slovu „Ruzyně“, píše se y.
+Z-medium-23	mezi	i	„mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-24	Muzikant	i	„Muzikant“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-24	jazykolam	y	„jazykolam“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-25	nazývají	ý	„nazývají“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-medium-25	Jezinky	i	„Jezinky“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-26	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-medium-26	pokazilo	i	„pokazilo“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-27	zívl	í	„zívnout“ není příbuzné s „nazývat“. Píše se í.
+Z-medium-27	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-medium-28	Zírali	í	„Zírali“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-28	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-medium-29	Získal	í	„Získal“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-29	jazyka	y	„jazyka“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-30	zídce	í	„zídce“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-30	jazýček	ý	„jazýček“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-31	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-31	přezimuje	i	„přezimuje“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-32	porazil	i	„porazil“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-32	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-medium-33	Ruzyně	y	„Ruzyně“ je vyjmenované slovo, píše se y.
+Z-medium-33	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-34	Zítra	í	„Zítra“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-34	muzikál	i	„muzikál“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-35	urazila	i	„urazila“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-35	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-medium-36	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-36	vozíčku	í	„vozíčku“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-37	Mezi	i	„Mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-medium-37	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-medium-38	jezírka	í	„jezírka“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-medium-38	jazykem	y	„jazykem“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-medium-39	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-medium-39	muzikanti	i	„muzikanti“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-1	Zítra	í	„Zítra“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-hard-1	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-1	Ruzyně	y	„Ruzyně“ je vyjmenované slovo, píše se y.
+Z-hard-2	zívá	í	„zívat“ není příbuzné s „nazývat“. Píše se í.
+Z-hard-2	nazýváme	ý	„nazýváme“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-hard-2	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-3	zimě	i	„zimě“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-3	mrazivém	i	„mrazivém“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-3	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-hard-4	Kozička	i	„Kozička“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-4	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-hard-4	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-5	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-hard-5	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-hard-5	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-hard-6	Ruzyni	y	„Ruzyni“ patří k vyjmenovanému slovu „Ruzyně“, píše se y.
+Z-hard-6	vozíku	í	„vozíku“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-hard-6	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-7	zívala	í	„zívat“ není příbuzné s „nazývat“. Píše se í.
+Z-hard-7	jazýček	ý	„jazýček“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-hard-7	hrozinky	i	„hrozinky“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-8	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-hard-8	zima	i	„zima“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-8	zimní	i	„zimní“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-9	zipu	i	„zipu“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-9	jazýček	ý	„jazýček“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-hard-9	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-10	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-hard-10	vozidlo	i	„vozidlo“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-10	Ruzyně	y	„Ruzyně“ je vyjmenované slovo, píše se y.
+Z-hard-11	Brzy	y	„Brzy“ je vyjmenované slovo, píše se y.
+Z-hard-11	zívali	í	„zívat“ není příbuzné s „nazývat“. Píše se í.
+Z-hard-11	Ruzyni	y	„Ruzyni“ patří k vyjmenovanému slovu „Ruzyně“, píše se y.
+Z-hard-12	nazývají	ý	„nazývají“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-hard-12	Jezinky	i	„Jezinky“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-12	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-13	Mezi	i	„Mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-13	mrazivý	i	„mrazivý“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-13	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-14	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-hard-14	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-14	mezi	i	„mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-15	zimáku	i	„zimáku“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-15	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-15	zívali	í	„zívat“ není příbuzné s „nazývat“. Píše se í.
+Z-hard-16	zimovat	i	„zimovat“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-16	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-16	přezimuje	i	„přezimuje“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-17	Zírali	í	„Zírali“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-hard-17	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-hard-17	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-18	Muzikanti	i	„Muzikanti“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-18	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-18	mezi	i	„mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-19	Ruzyni	y	„Ruzyni“ patří k vyjmenovanému slovu „Ruzyně“, píše se y.
+Z-hard-19	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-19	zívají	í	„zívat“ není příbuzné s „nazývat“. Píše se í.
+Z-hard-20	Pokazil	i	„Pokazil“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-20	mezi	i	„mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-20	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-21	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-hard-21	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-hard-21	jazýček	ý	„jazýček“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-hard-22	porazíme	í	„porazíme“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-hard-22	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-22	získali	í	„získali“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-hard-23	jazýčkem	ý	„jazýčkem“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-hard-23	zívalo	í	„zívat“ není příbuzné s „nazývat“. Píše se í.
+Z-hard-23	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-23	mezi	i	„mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-24	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-24	vozil	i	„vozil“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-24	mezitím	i	„mezitím“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-25	přezimuje	i	„přezimuje“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-25	zima	i	„zima“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-25	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-26	hrozily	i	„hrozily“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-26	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-26	jezírka	í	„jezírka“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-hard-27	Jazykolam	y	„Jazykolam“ patří k vyjmenovanému slovu „jazyk“, píše se y.
+Z-hard-27	nazývá	ý	„nazývá“ patří k vyjmenovanému slovu „nazývat“, píše se y.
+Z-hard-27	jazyk	y	„jazyk“ je vyjmenované slovo, píše se y.
+Z-hard-28	pokazil	i	„pokazil“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-28	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-28	mezi	i	„mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-29	Mezi	i	„Mezi“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-29	muzikanty	i	„muzikanty“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-29	brzy	y	„brzy“ je vyjmenované slovo, píše se y.
+Z-hard-30	Jezinky	i	„Jezinky“ není vyjmenované ani příbuzné slovo, píše se i.
+Z-hard-30	Mrazík	í	„Mrazík“ není vyjmenované ani příbuzné slovo, píše se í.
+Z-hard-30	brzy	y	„brzy“ je vyjmenované slovo, píše se y.

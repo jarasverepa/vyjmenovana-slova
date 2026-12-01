@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Náhled nových sportů</title>
+<style>
+  :root { --navy: #1d2b7a; --deep: #0b1038; --orange: #ff8a1f; --yellow: #ffd23f; --mint: #7bd389; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, "Segoe UI", sans-serif; background: var(--deep); color: #fff; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { margin: 8px 0 4px; font-size: 1.6rem; }
+  h2 { font-size: 1.1rem; margin: 18px 0 8px; color: #c9d2ff; }
+  p { margin: 4px 0 12px; color: #c9d2ff; line-height: 1.4; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-bottom: 14px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+  button {
+    font: inherit; font-weight: 800; font-size: 1rem; cursor: pointer; text-align: left;
+    border: 2px solid #3b4aa0; background: var(--navy); color: #fff; border-radius: 14px; padding: 9px 12px;
+  }
+  .sport small { display: block; font-weight: 600; font-size: .8rem; color: #aab4ea; margin-top: 2px; }
+  .sport.new { border-color: var(--mint); }
+  .sport.new small::after { content: " · NOVÝ"; color: var(--mint); font-weight: 800; }
+  .sport.on { background: var(--yellow); color: #1a2040; border-color: #d9ab14; }
+  .sport.on small { color: #4a4a20; }
+  .outcomes button { background: var(--orange); border-color: #d96a05; text-align: center; }
+  .outcomes button:active { transform: translateY(2px); }
+  canvas { width: 100%; aspect-ratio: 360 / 200; display: block; border-radius: 18px; background: #141b47; }
+  .desc { min-height: 2.8em; margin-top: 10px; font-size: 1rem; color: #e6eaff; }
+  .note { font-size: .92rem; color: #9aa6e0; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; color: #dfe4ff; }
+  td, th { border-bottom: 1px solid #2a3570; padding: 6px 4px; text-align: left; }
+  th { color: #9aa6e0; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🏅 Náhled nových sportů</h1>
+  <p>Vyberte sport a klepněte na jeden ze tří výsledků. Nové sporty mají zelený rámeček. Pro porovnání jsou tu i tři současné.</p>
+
+  <div class="grid" id="sports"></div>
+  <canvas id="stage"></canvas>
+  <div class="desc" id="desc"></div>
+  <div class="row outcomes">
+    <button data-o="goal">🎉 Všechno správně</button>
+    <button data-o="near">😮 Aspoň polovina</button>
+    <button data-o="miss">🙈 Méně než polovina</button>
+  </div>
+  <div class="row">
+    <button id="sound">🔊 Zvuk zapnutý</button>
+    <button id="three">▶ Tento sport: všechny 3 výsledky</button>
+    <button id="all">▶ Všechny nové sporty postupně</button>
+  </div>
+
+  <h2>Kdy se sport odemkne (schváleno)</h2>
+  <p class="note">Hokej se odemkne od 100 bodů a každý další sport o 150 bodů později. Na střední obtížnosti dítě získá asi 20 bodů za trénink, takže nový sport přibude zhruba každých 7–8 tréninků. Medaile, rekordy a všechno ostatní fungují u nových sportů stejně jako u fotbalu.</p>
+  <table id="plan"><tr><th>Sport</th><th>Odemkne se od</th><th>Všechno správně</th><th>Aspoň polovina</th><th>Méně než polovina</th></tr></table>
+</main>
+<script src="../app/sound.js"></script>
+<script src="../app/anim.js"></script>
+<script src="../app/sporty/golf.js"></script>
+<script src="../app/sporty/bowling.js"></script>
+<script src="../app/sporty/tenis.js"></script>
+<script src="../app/sporty/volejbal.js"></script>
+<script src="../app/sporty/sipky.js"></script>
+<script src="../app/sporty/lukostrelba.js"></script>
+<script src="../app/sporty/kulecnik.js"></script>
+<script>
+  const SPORTS = [
+    { id: 'football', icon: '⚽', name: 'Fotbal', need: 0, d: ['Gól do sítě', 'Tyčka', 'Vedle branky'] },
+    { id: 'hockey', icon: '🏒', name: 'Hokej', need: 100, d: ['Gól, rozsvítí se světlo', 'Tyčka', 'Vedle'] },
+    { id: 'basketball', icon: '🏀', name: 'Basketbal', need: 250, d: ['Koš', 'Odraz od obroučky', 'Vedle'] },
+    { id: 'bowling', icon: '🎳', name: 'Bowling', need: 400, isNew: true, d: ['Strike, padnou všechny kuželky', 'Padne 7 kuželek z 10', 'Koule spadne do žlábku'] },
+    { id: 'archery', icon: '🏹', name: 'Lukostřelba', need: 550, isNew: true, d: ['Desítka (přiblížení terče ukáže zásah)', 'Zásah na okraj terče', 'Šíp přeletí terč'] },
+    { id: 'volleyball', icon: '🏐', name: 'Volejbal', need: 700, isNew: true, d: ['Smeč dopadne na zem soupeře', 'Soupeř smeč zablokuje', 'Smeč letí do autu'] },
+    { id: 'golf', icon: '⛳', name: 'Golf', need: 850, isNew: true, d: ['Míček spadne do jamky', 'Míček se zastaví těsně u jamky', 'Míček se kutálí mimo jamku'] },
+    { id: 'darts', icon: '🎯', name: 'Šipky', need: 1000, isNew: true, d: ['Šipka do středu terče', 'Šipka na okraj terče', 'Šipka se odrazí od zdi'] },
+    { id: 'tennis', icon: '🎾', name: 'Tenis', need: 1150, isNew: true, d: ['Eso, soupeř nedosáhne', 'Míček se zarazí o síť', 'Míček dopadne za čáru (aut)'] },
+    { id: 'billiards', icon: '🎱', name: 'Kulečník', need: 1300, isNew: true, d: ['Osmička spadne do díry', 'Koule narazí na roh díry a odrazí se', 'Koule narazí do mantinelu vedle díry'] },
+  ];
+  const OUT = ['goal', 'near', 'miss'];
+  let sport = 'golf';
+  const grid = document.getElementById('sports'), desc = document.getElementById('desc');
+  Anim.attach(document.getElementById('stage'));
+
+  function select(id) {
+    sport = id;
+    grid.querySelectorAll('.sport').forEach(b => b.classList.toggle('on', b.dataset.s === id));
+    const sp = SPORTS.find(s => s.id === id);
+    desc.textContent = `${sp.icon} ${sp.name}: ` + sp.d.map((t, i) => ['🎉', '😮', '🙈'][i] + ' ' + t).join('  ·  ');
+    Anim.idle(id);
+  }
+  for (const sp of SPORTS) {
+    const b = document.createElement('button');
+    b.className = 'sport' + (sp.isNew ? ' new' : ''); b.dataset.s = sp.id;
+    b.innerHTML = `${sp.icon} ${sp.name}<small>${sp.need ? 'od ' + sp.need + ' bodů' : 'hned od začátku'}</small>`;
+    b.onclick = () => select(sp.id);
+    grid.appendChild(b);
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${sp.icon} ${sp.name}${sp.isNew ? ' <b style="color:var(--mint)">nový</b>' : ''}</td><td>${sp.need} bodů</td>` + sp.d.map(t => `<td>${t}</td>`).join('');
+    document.getElementById('plan').appendChild(tr);
+  }
+  select(sport);
+
+  const play = (o) => { Anim.idle(sport); Anim.play(sport, o); };
+  document.querySelectorAll('.outcomes button').forEach(b => b.onclick = () => play(b.dataset.o));
+  const snd = document.getElementById('sound');
+  const refresh = () => { snd.textContent = Sound.enabled ? '🔊 Zvuk zapnutý' : '🔇 Zvuk vypnutý'; };
+  snd.onclick = () => { Sound.setEnabled(!Sound.enabled); refresh(); };
+  refresh();
+  const wait = (ms) => new Promise(r => setTimeout(r, ms));
+  let busy = false;
+  async function sequence(ids) {
+    if (busy) return; busy = true;
+    for (const s of ids) { select(s); for (const o of OUT) { play(o); await wait(2700); } }
+    busy = false;
+  }
+  document.getElementById('three').onclick = () => sequence([sport]);
+  document.getElementById('all').onclick = () => sequence(SPORTS.filter(s => s.isNew).map(s => s.id));
+</script>
+</body>
+</html>

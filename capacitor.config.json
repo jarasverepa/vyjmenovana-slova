@@ -1,0 +1,9 @@
+﻿{
+  "appId": "cz.ypsilympiada.app",
+  "appName": "YPSILAND",
+  "webDir": "app",
+  "android": {
+    "allowMixedContent": false,
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}

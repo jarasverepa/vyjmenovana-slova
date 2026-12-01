@@ -1,0 +1,23 @@
+{
+  "_popis": "Uložená data, jak je zapisuje aplikace verze 1.1 (bez čísla verze dat). Neměnit – hlídá, že nové verze umí přečíst data dětí z 1.1.",
+  "player": "Kanonýr",
+  "theme": "unicorn",
+  "sound": false,
+  "letters": ["B", "S"],
+  "level": "medium",
+  "sport": "hockey",
+  "points": 187,
+  "medals": {
+    "football": { "easy": { "c60": 6, "c80": 5, "c100": 3 }, "medium": { "c60": 3, "c80": 1, "c100": 0 } },
+    "hockey": { "medium": { "c60": 1, "c80": 0, "c100": 0 } }
+  },
+  "records": [
+    { "id": "s1764500000000", "date": 1764500000000, "points": 46, "correct": 39, "total": 48, "rounds": 3, "level": "medium", "letters": "BS", "sport": "hockey", "player": "Kanonýr" },
+    { "id": "s1764400000000", "date": 1764400000000, "points": 10, "correct": 5, "total": 5, "rounds": 1, "level": "easy", "letters": "B", "sport": "football", "player": "Kanonýr" }
+  ],
+  "history": {
+    "B-medium-3": { "seen": 1764500000000, "due": 1764672800000 },
+    "S-medium-1": { "seen": 1764500000000, "due": null }
+  },
+  "stickers": { "být": 3, "bydlit": 2, "syn": 1 }
+}
