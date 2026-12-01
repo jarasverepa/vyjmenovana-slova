@@ -612,8 +612,11 @@ test('poučení: 1 chyba hned, 2 a více chyb až když animace dojíždí', asy
 test('ikona profilu: výr ve vzhledu Noční výr, jednorožec ve vzhledu Jednorožec', async () => {
   for (const [theme, shown, hidden] of [['owl', 'only-owl', 'only-unicorn'], ['unicorn', 'only-unicorn', 'only-owl']]) {
     const { context, page } = await open({ player: 'T', theme, sound: false });
-    assert.ok(await page.isVisible(`#btn-player .avatar .${shown}`), theme);
-    assert.ok(!(await page.isVisible(`#btn-player .avatar .${hidden}`)), theme);
+    // zobrazení podle vzhledu (CSS display); měření „viditelnosti“ SVG skupin se mezi prohlížeči liší
+    const shownStyle = (cls) => page.$$eval(`#btn-player .avatar .${cls}`, (els) => els.length > 0 && els.every((el) => getComputedStyle(el).display !== 'none'));
+    await page.waitForSelector('#btn-player:not([hidden])');
+    assert.ok(await shownStyle(shown), theme + ': ' + shown + ' má být vidět');
+    assert.ok(!(await shownStyle(hidden)), theme + ': ' + hidden + ' má být skrytý');
     assert.equal((await page.textContent('#player-hello')).trim(), 'T');
     await context.close();
   }
