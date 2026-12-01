@@ -5,7 +5,7 @@
   "description": "YPSILAND – procvičování vyjmenovaných slov pro děti",
   "scripts": {
     "data": "node nastroje/sestav-data.mjs",
-    "test": "node nastroje/sestav-data.mjs && node --test tests/",
+    "test": "node nastroje/sestav-data.mjs && node --test \"tests/*.test.mjs\"",
     "test:unit": "node --test tests/logic.test.mjs tests/data.test.mjs",
     "test:e2e": "node --test tests/e2e.test.mjs",
     "test:iphone": "node --test tests/e2e-iphone.mjs",
