@@ -9,11 +9,11 @@ vm.runInNewContext(readFileSync(new URL('../app/data.js', import.meta.url), 'utf
 const D = ctx.window.DATA;
 const gaps = (s) => s.parts.filter((p) => typeof p === 'object');
 
-test('celkem 1200 vět, správné počty na písmeno', () => {
-  assert.equal(D.sentences.length, 1200);
+test('celkem 1830 vět, správné počty na písmeno', () => {
+  assert.equal(D.sentences.length, 1830);
   for (const L of D.letters) {
     const n = (lv) => D.sentences.filter((s) => s.letter === L && s.level === lv).length;
-    const expected = L === 'Z' ? [51, 39, 30] : [75, 60, 45];
+    const expected = L === 'Z' ? [81, 69, 60] : [105, 90, 75];
     assert.deepEqual([n('easy'), n('medium'), n('hard')], expected, `písmeno ${L}`);
   }
 });
@@ -84,7 +84,7 @@ test('žádná věta se neopakuje', () => {
 test('seznam vyjmenovaných slov podle schválení', () => {
   assert.equal(D.words.B[0], 'být');
   assert.ok(!D.words.B.includes('by'));
-  assert.ok(D.words.B.indexOf('babyka') === D.words.B.indexOf('Přibyslav') - 1, 'babyka před Přibyslav');
+  assert.ok(D.words.B.indexOf('babyka') === D.words.B.indexOf('(Přibyslav)') - 1, 'babyka před (Přibyslav)');
   assert.ok(D.words.Z.includes('Ruzyně'));
   for (const L of D.letters) assert.ok(D.words[L].length >= 4, L);
 });

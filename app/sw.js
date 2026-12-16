@@ -1,7 +1,7 @@
 // Vygenerováno nástrojem nastroje/sestav-data.mjs – needitovat ručně.
 // Offline zásobník webové verze: při instalaci uloží všechny soubory hry, pak hra běží i bez internetu.
 // Nová verze se stáhne na pozadí a projeví se při dalším spuštění. Data hráče (localStorage) se nemažou.
-const CACHE = "ypsiland-1.6-7--82e70b72e7";
+const CACHE = "ypsiland-1.7-8--557ba2f68f";
 const FILES = [
  "./",
  "anim.js",

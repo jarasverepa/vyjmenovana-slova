@@ -291,7 +291,7 @@ test('chytrý výběr: věta s chybou se po 2 dnech vrátí a po správné odpov
 test('chytrý výběr: nejdřív věty, které dítě ještě nevidělo', async () => {
   const now = Date.now(), DAY = 864e5;
   const history = {};
-  for (let i = 1; i <= 75; i++) if (i > 5) history[`S-easy-${i}`] = { seen: now - DAY, due: null };
+  for (let i = 1; i <= 105; i++) if (i > 5) history[`S-easy-${i}`] = { seen: now - DAY, due: null };
   const { context, page } = await open({ player: 'T', theme: 'owl', sound: false, history });
   await startLesson(page, ['S'], 'easy');
   const ids = await page.evaluate(() => window.__ypsi.lessonIds());

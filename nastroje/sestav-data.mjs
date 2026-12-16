@@ -70,7 +70,7 @@ const STEMS = {
   'hmyz': ['hmyz'],
   'myš': ['myš'],
   'hlemýžď': ['hlemýžď', 'hlemýžd'],
-  'mýtit': ['mýtin', 'mýtí'],
+  'mýtit': ['mýtin', 'mýtí', 'mýtil', 'mýtit'],
   'zamykat': ['myk'],
   'smýkat': ['smýk', 'smyk'],
   'dmýchat': ['dmých', 'dmych'],
@@ -111,7 +111,7 @@ const STEMS = {
   'výt': ['výt'],
   'výskat': ['výsk'],
   'zvykat': ['zvyk'],
-  'žvýkat': ['žvýk'],
+  'žvýkat': ['žvýk', 'žvyk'],
   'vydra': ['vydr'],
   'výr': [],
   'vyžle': ['vyžl'],
@@ -278,7 +278,11 @@ const review = [];
             expl = e.text;
             // nálepka = vyjmenované slovo ze seznamu, ke kterému slovo patří (předpona vy- nálepku nemá)
             if (e.base !== 'vy-') {
-              sticker = words[letter].find((w) => w === e.base || w.startsWith(e.base + ' ')) || null;
+              // slovo v seznamu může být v závorkách, např. „(Pyšely)“ – závorky se při hledání přehlížejí
+              sticker = words[letter].find((w) => {
+                const bare = w.replace(/^\((.*)\)$/, '$1');
+                return bare === e.base || bare.startsWith(e.base + ' ');
+              }) || null;
               if (!sticker) problems.push(`${id}: „${e.base}“ není v seznamu slov pro ${letter}`);
             }
           }

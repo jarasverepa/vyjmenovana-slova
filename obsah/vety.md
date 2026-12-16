@@ -10,13 +10,15 @@ Pravidla:
 - Kromě vyjmenovaných slov jsou i slova s „i“ po stejném písmenu, aby odpověď nebyla pořád „y“.
 - Mezery jsou jen přímo za procvičovaným písmenem (ne v koncovkách).
 
-Počty na písmeno: 75 lehkých, 60 středních, 45 těžkých (celkem 1200 vět).
+Počty na písmeno: 105 lehkých, 90 středních, 75 těžkých (celkem 1830 vět).
 Aplikace: chytrý výběr (nejdřív neviděné věty, chybné se vracejí), při chybě hned krátké vysvětlení.
 Míchání písmen: věty z vybraných písmen rovným dílem.
 
 Stav: věty 1–25 / 1–20 / 1–15 (u Z 1–17 / 1–13 / 1–10) SCHVÁLENO 30. 11. 2026.
 Verze 1.4: přidány věty od čísla 26 / 21 / 16 (u Z od 18 / 14 / 11) – sestavil Claude, rodič je předem nekontroloval.
-Z má snížené počty 51/39/30.
+Prosinec 2026: přidáno +30 vět do každé obtížnosti u každého písmena (od čísla 76 / 61 / 46, u Z od 52 / 40 / 31).
+Sestavil Claude podle schváleného vzorku: víc i/í, mezery i/y namíchané náhodně, důraz na méně častá vyjmenovaná slova.
+Z má snížené počty 81/69/60.
 
 ## B
 
@@ -96,6 +98,36 @@ Z má snížené počty 51/39/30.
 73. Tob[i]áš chodí do druhé třídy.
 74. Do hnědé popelnice dáváme b[i]oodpad.
 75. Lyžař má novou komb[i]nézu.
+76. Liška si v noře udělala příb[y]tek.
+77. Hříbě cupitá vedle kob[y]ly.
+78. Zb[y]něk rád skládá puzzle.
+79. Zb[y]šek má nové brýle.
+80. Teta jezdí do Nového B[y]džova vlakem.
+81. Na stěně visí dědův starý b[i]č.
+82. Na půdě stojí dědův b[i]cykl.
+83. Brácha dostal k Vánocům b[i]cí soupravu.
+84. Na hodině b[i]ologie jsme zkoumali listy.
+85. Lyžaři jeli nahoru v malé kab[i]nce.
+86. Pes dostal na tlapku ob[i]nadlo.
+87. Pastevec zahnal dob[y]tek do ohrady.
+88. Na jaře přib[y]lo v zahradě ptáků.
+89. Na kraji lesa stojí mladá bab[y]ka.
+90. Táta umí b[y]stře počítat z hlavy.
+91. Bab[i]čka háčkuje teplou čepici.
+92. Za domem máme b[y]linkový záhon.
+93. Na dvoře visí b[i]dlo na klepání koberců.
+94. Papoušek sedí na b[i]dýlku.
+95. Na dvoře se b[i]li dva kohouti.
+96. Z ob[i]lných zrn se mele mouka.
+97. Kluci si v lese postavili b[i]vak.
+98. V muzeu visí obraz slavné b[i]tvy.
+99. Ve sklepě zb[y]lo pár jablek.
+100. Do Přib[y]slavi jedeme autobusem.
+101. B[y]stří kluci vyřešili hádanku rychle.
+102. Ob[y]čejná vrána sedí na plotě.
+103. Truhlář vyrábí náb[y]tek ze dřeva.
+104. V tom městě žije hodně ob[y]vatel.
+105. Hob[i]t bydlel v noře pod kopcem.
 
 ### Střední
 1. Na pastvě stál černý b[ý]k a b[í]lá koza.
@@ -158,6 +190,36 @@ Z má snížené počty 51/39/30.
 58. Tob[i]áš b[y]dlí hned vedle školy.
 59. V testu b[y]la otázka, kolem čeho ob[í]há Země.
 60. Lyžařská komb[i]néza b[y]la celá mokrá.
+61. Kluci si na b[i]cyklech závodili kolem b[í]lého kostela.
+62. Zb[y]něk každé ráno krmil dob[y]tek.
+63. Ve škole v B[y]džově mají nový kab[i]net přírodopisu.
+64. Zb[y]šek dostal k narozeninám b[í]lého králíčka.
+65. V Přib[y]slavi mají ob[y]čej pořádat pouť na náměstí.
+66. Farmář práskl b[i]čem a b[í]lá husa utekla.
+67. Na b[í]lém ubruse stála konvice s b[y]linkovým čajem.
+68. B[ý]k na pastvě b[y]l klidný, dokud neuviděl červený šátek.
+69. Na zahradě jsme sb[í]rali jablka do b[í]lých košíků.
+70. Kob[y]la a hříbě se pásly pod starou bab[y]kou.
+71. V ob[y]čejné krabici jsme schovávali sb[í]rku známek.
+72. Strýc b[y]dlí v malém b[y]tě nad pekárnou.
+73. Zapomněl jsem nab[í]ječku v kab[i]nce lanovky.
+74. Na pastvě b[ý]k ob[í]hal ohradu dokola.
+75. Ob[y]vatelé ulice b[y]li rádi, že jim opravili chodník.
+76. Teta nám k obědu nab[í]dla polévku a b[í]lé pečivo.
+77. Zb[y]něk má b[y]strý zrak a vidí i hodně daleko.
+78. Trenér nás nechal dob[í]hat tři kola a b[y]lo to náročné.
+79. V herbáři mám vylisované b[y]linky a b[í]lé sedmikrásky.
+80. Při b[i]ngu jsem vyhrál b[í]lého plyšového medvídka.
+81. Bratr b[y]l na b[i]ologické olympiádě druhý.
+82. B[y]strá veverka sb[í]rala oříšky na zimu.
+83. Kocour b[y]l celý b[í]lý, jen ocas měl černý.
+84. B[i]zon i b[ý]k mají mohutné rohy.
+85. Ptáci si v budce udělali příb[y]tek a přinesli tam b[í]lé peříčko.
+86. Kuchař v b[i]stru nab[í]dl dětem palačinky.
+87. Ze zb[y]tků dřeva vyrobil truhlář náb[y]tek pro panenky.
+88. Pes ob[í]hal dvorek a štěkal na b[i]dlo s prádlem.
+89. Netopýři si na půdě našli příb[y]tek a v noci b[y]li slyšet.
+90. Na b[i]cyklu mám b[í]lý zvonek.
 
 ### Těžká
 1. Kovář v Přib[y]slavi b[i]l kladivem do železa, až b[y]l celý zpocený.
@@ -205,6 +267,36 @@ Z má snížené počty 51/39/30.
 43. Táta říká, že b[ý]t silný neznamená b[í]t ostatní, ale b[ý]t laskavý.
 44. Sestra sb[í]rá samolepky, brácha sb[í]rá kamínky a já sb[í]rám známky, které b[y]ly po dědovi.
 45. Na horách b[y]la b[y]střina tak studená, že nikdo neb[y]l tak odvážný, aby se v ní koupal.
+46. Ob[y]vatelé B[y]džova vyhnali dob[y]tek na pastvu, kde se pásl i b[ý]k.
+47. Kluci si na b[i]cyklech přivezli b[í]lý dort a b[i]li se o poslední kousek.
+48. Hob[i]t sb[í]ral v lese houby a nab[í]dl je kamarádům k večeři.
+49. Zb[y]něk a Zb[y]šek b[y]li na výletě v Přib[y]slavi.
+50. Ve sklepě jsme našli starý náb[y]tek, zaprášený b[i]cykl a b[í]lou krabici s dopisy.
+51. Farmář vyhnal dob[y]tek na pastvu, práskl b[i]čem a b[í]lý pes stádo hlídal.
+52. Na hodině b[i]ologie jsme se učili, že b[y]liny léčí a b[i]zoni žijí v Americe.
+53. Pod starou bab[y]kou b[y]lo ticho, jen ob[y]čejný vrabec čimčaral.
+54. V b[i]tvě u hradu se vojáci b[i]li tak dlouho, až b[y]li všichni unavení.
+55. Teta nab[í]dla b[y]linkový čaj a b[í]lé sušenky, ale nikdo nechtěl.
+56. V b[y]tě nad námi b[y]dlí rodina, která má doma b[i]cí soupravu.
+57. Ob[i]lí na poli b[y]lo zralé, a tak ho kombajny sb[í]raly od rána.
+58. Zb[y]šek b[y]l nejlepší v b[i]ngu, protože měl b[y]strou hlavu.
+59. Na pouti v Přib[y]slavi jsme jedli b[í]lou cukrovou vatu a b[i]li do bubnu.
+60. Kob[y]la se lekla b[ý]ka a utekla až za b[í]lou stodolu.
+61. Po b[i]tvě sb[í]rali vojáci zbraně a ošetřovali rány ob[i]nadlem.
+62. V muzeu v B[y]džově jsme viděli starý náb[y]tek a ob[y]čejné nádobí.
+63. Papoušek seděl na b[i]dýlku, louskal b[í]lá semínka a b[y]l spokojený.
+64. Když b[i]la osmá, bab[i]čka nás poslala spát, protože b[y]lo pozdě.
+65. Na pastvě b[ý]k b[ý]val klidný, ale když uviděl b[i]č, zabučel.
+66. Pastevec sb[í]ral b[y]liny a jeho pes hlídal dob[y]tek u lesa.
+67. Ve škole jsme sb[í]rali kaštany a ob[i]lí pro lesní zvířata a b[y]lo jich hodně.
+68. Truhlář vyrobil náb[y]tek pro panenky, b[í]lou postýlku a ob[y]čejný stolek.
+69. B[i]zoni se b[i]li rohy, b[ý]k se díval a my jsme b[y]li v bezpečí za plotem.
+70. Zb[y]něk dob[í]hal do cíle poslední, ale b[y]l rád, že vůbec doběhl.
+71. Lyžaři jeli nahoru v kab[i]nce lanovky a všude kolem b[y]lo b[í]lo.
+72. Ob[y]vatelé našeho domu b[y]li zvědaví, kdo b[i]je kladivem do zdi.
+73. Na b[i]cyklu jsem dojel do Přib[y]slavi a b[y]l jsem tam za hodinu.
+74. Bratr nab[i]l baterii do fotoaparátu a nafotil b[í]lou sovu na b[i]dýlku.
+75. Rybář žil v malém příb[y]tku u řeky, pil b[y]linkový čaj a jeho jediným přítelem b[y]l ob[y]čejný kos.
 
 ## L
 
@@ -284,6 +376,36 @@ Z má snížené počty 51/39/30.
 73. Na pouti hrála l[i]dová hudba.
 74. L[i]bor je náš brankář.
 75. Pes vrtí ocasem a ol[i]zuje mi ruku.
+76. Kocour ol[i]zuje misku od smetany.
+77. Na kopci je l[y]sé místo bez stromů.
+78. Ml[y]nář nese pytel mouky.
+79. Táta si brousí l[y]že na závody.
+80. Na zahradě roste l[i]lie.
+81. Na posteli sedí pl[y]šový slon.
+82. Ze sporáku unikal pl[y]n.
+83. Kachna pol[y]kla celého červa.
+84. Ze zahrady sl[y]šíme kosa.
+85. Babička sbírá l[i]pový květ.
+86. Na l[i]stu sedí slunéčko.
+87. Do pl[y]tkého bazénu smí i malé děti.
+88. Děda pochází z Vol[y]ně.
+89. Kozy okusovaly pel[y]něk u plotu.
+90. Kl[i]ka u dveří je studená.
+91. V l[i]stopadu padá listí.
+92. Kl[i]d, nikam nespěchej.
+93. Tatínek sl[i]bil výlet do zoo.
+94. Na sněhu jsme jezdili na l[y]žích.
+95. Kol[i]břík je malý ptáček.
+96. Na pizzu dáme ol[i]vy.
+97. Kluk pl[i]vl pecku do trávy.
+98. Po řece pl[y]ne loďka.
+99. Pod l[i]pou je příjemný stín.
+100. Hroch spol[y]kal meloun vcelku.
+101. L[i]bor jezdí na kole.
+102. Kamarád z L[i]berce přijel na návštěvu.
+103. Na stole stojí sklenice l[i]monády.
+104. V zimě jedeme na l[y]žák.
+105. Sestra l[i]tuje, že nejela s námi.
 
 ### Střední
 1. Ve ml[ý]ně se mele obil[í].
@@ -346,6 +468,36 @@ Z má snížené počty 51/39/30.
 58. El[i]ška se učí l[y]žovat.
 59. Kopec za vsí je l[y]sý, roste tam jen pel[y]něk.
 60. Pohádku o L[i]buši jsme sl[y]šeli v rozhlase.
+61. Na kl[i]ce u dveří visí kl[í]če od chaty.
+62. Po dlouhém běhu mě pálila l[ý]tka a sl[y]šel jsem, jak mi buší srdce.
+63. Košík z l[ý]ka vydrží dlouho, říkal l[i]dový řemeslník.
+64. Za humny se l[i]ška pl[í]žila ke kurníku.
+65. Ml[y]nářova kočka sl[y]šela každou myš.
+66. Nepl[ý]tvej papírem, kreslit se dá i na druhou stranu l[i]stu.
+67. Na l[y]žařském výcviku jsme jedli l[í]vance.
+68. Ve Vol[y]ni teče řeka a na jejím břehu rostou l[í]sky.
+69. Kluk pl[i]val pecky od třešní do pl[y]tké kaluže.
+70. L[i]bor si odřel l[ý]tko o kolo.
+71. Had pomalu pol[y]kal vajíčko a l[i]dé se divili.
+72. Ve třídě byl kl[i]d, jen jsme sl[y]šeli tikat hodiny.
+73. Pel[y]něk se suší na půdě v pl[y]tké krabici.
+74. Sl[i]bujeme, že nebudeme pl[ý]tvat jídlem.
+75. Na l[y]žích jsme sjeli k chatě a pak jsme pl[y]nule zastavili.
+76. V l[i]stopadu jsme hrabali l[i]stí na hromady.
+77. Pod starou l[í]pou jsme sbírali l[i]sty do herbáře.
+78. Pl[y]nová trouba v kuchyni sl[y]šitelně syčela.
+79. Ve sklepě se objevila pl[í]seň a táta sl[í]bil, že ji vyčistí.
+80. Kol[i]břík saje nektar z květů l[i]lie.
+81. Kolem ml[ý]na rostou l[í]sky.
+82. Ve ml[ý]ně jsme nesl[y]šeli vlastního slova.
+83. El[i]ška si do sešitu kreslí l[i]nky pravítkem.
+84. Na l[y]žařském kurzu jsme si nakreslili mapu sjezdovek na l[i]st papíru.
+85. V pl[y]tkém rybníce plaval l[í]n.
+86. L[i]dé v sále ztichli, když sl[y]šeli první tóny.
+87. Ol[i]vy a l[i]metky jsme koupili na trhu.
+88. Táta mi koupil nové l[y]že a l[y]žařské boty.
+89. Hroch spol[y]kal meloun a pak l[í]ně usnul ve vodě.
+90. Na kl[i]nice mi lékař poslechl pl[í]ce.
 
 ### Těžká
 1. Pes l[í]že sníh, který se nalepil na moje l[y]že, a já ho sl[y]ším funět.
@@ -393,6 +545,36 @@ Z má snížené počty 51/39/30.
 43. V pl[y]tkém potoce jsme stavěli hráz z kamení a l[i]stí, dokud nezačalo l[í]t.
 44. Starý ml[y]nář sl[y]šel, jak voda pl[y]ne pod ml[ý]nským kolem.
 45. Na semaforu bl[i]kala zelená, sl[y]šel jsem pípání a přešel jsem ul[i]ci.
+46. Na jarmarku ve Vol[y]ni prodávali pl[y]šové hračky, l[í]zátka a l[i]metky.
+47. V l[í]tém boji vyhrála l[y]žařka, a tak jí l[i]dé tleskali.
+48. V muzeu ve Vol[y]ni jsme viděli košík z l[ý]ka a l[i]dové kroje.
+49. Kluk pl[i]vl pecku do trávy, kl[i]dně si sedl pod l[í]pu a ol[i]zoval si prsty.
+50. Ml[y]nář sl[y]šel, jak vítr hučí, a nepl[ý]tval časem.
+51. Pel[y]něk rostl na l[y]sém kopci, kde se l[i]šky schovávaly v norách.
+52. Při fotbale mě kamarád kopl do l[ý]tka, ale sl[í]bil, že se to už nestane, a l[i]toval toho.
+53. L[i]bor sl[í]bil babičce, že jí v l[i]stopadu pomůže s l[i]stím.
+54. Při plavání v pl[y]tké vodě jsem spol[y]kal trochu vody a sl[y]šel jsem šplouchání.
+55. El[i]ška se na kl[i]nice bála, ale doktor jí dal l[í]zátko.
+56. Kol[i]bříci kolem l[i]lií kroužili tak rychle, že jsme je skoro nesl[y]šeli.
+57. Ze sporáku unikal pl[y]n, táta kl[i]dně otevřel okna a sousedé sl[y]šeli, co se děje.
+58. Voda v náhonu pomalu pl[y]ne, ml[ý]nské kolo se točí a pod l[í]pami se pasou kozy.
+59. V babiččině herbáři je pel[y]něk, l[i]pový květ a l[í]stky jahodníku.
+60. Ve Vol[y]ni sl[y]ne místní pekárna l[í]vanci s povidly.
+61. Sestra potichu vzl[y]kala, protože si o kl[i]ku roztrhla nové šaty a l[i]tovala jich.
+62. Na l[y]žařském kurzu jsme jedli l[í]vance, hráli si s pl[y]šákem a l[y]žovali do tmy.
+63. Kluci pl[ý]tvali papírem, a tak jim paní učitelka dala jen jeden l[i]st a řekla, ať jsou kl[i]dní.
+64. Hroch spol[y]kal meloun, sl[y]šitelně si odfrkl a l[í]ně se ponořil.
+65. Na l[y]sém kopci rostl jen pel[y]něk a v pl[y]tké tůňce nebyla voda.
+66. V kl[i]dné vodě plaval l[í]n a ryby pol[y]kaly bublinky.
+67. Do košíku jsme dali ol[i]vy, l[i]metky a l[i]bový salám.
+68. Ml[y]nářova dcera sl[y]šela, jak l[i]dé ve vsi zpívají.
+69. Z l[ý]ka si děti pletly náramky a l[i]dé na trhu je kl[i]dně kupovali.
+70. Na sjezdovce u L[i]berce jsme jezdili na l[y]žích, dokud jsme nesl[y]šeli hlášení o zavírání vleků.
+71. Kluk se pl[í]žil kolem psa tak tiše, že ho pes vůbec nesl[y]šel a dál l[í]ně spal.
+72. Babička nepl[ý]tvá ničím, ze zbytků l[i]stů dělá kompost a z l[ý]ka pletla košíky.
+73. Pl[y]šový medvídek ležel holčičce v kl[í]ně, když usínala pod l[i]povým stromem.
+74. Kozy pol[y]kaly pel[y]něk, kytky i l[i]sty z keře a pak kl[i]dně odpočívaly.
+75. Lékař mi poslechl pl[í]ce, kl[i]dně se usmál a sl[í]bil, že brzy budu zdravý.
 
 ## M
 
@@ -472,6 +654,36 @@ Z má snížené počty 51/39/30.
 73. Strýček Em[i]l opravuje auta.
 74. Zítra m[i] začíná kroužek.
 75. Ve třídě máme m[i]kroskop.
+76. M[y] jdeme v sobotu na výlet.
+77. Táta um[y]l auto před garáží.
+78. M[y]čka hučí v kuchyni.
+79. M[y]slivec má zelený klobouk.
+80. Na louce bzučí hm[y]z.
+81. Kočka číhá na m[y]š u stodoly.
+82. Večer zam[y]káme dveře na klíč.
+83. Do Litom[y]šle jedeme na prázdniny.
+84. M[y]slím, že zítra bude pršet.
+85. Sestra m[y]je nádobí.
+86. Kocour chytil m[y]šku.
+87. Z m[y]sli mi nejde ta písnička.
+88. Školník ráno odem[y]ká bránu.
+89. Brácha m[y]slí jen na fotbal.
+90. Kom[i]ník čistí komín.
+91. M[i]rek hraje na kytaru.
+92. Na stole stojí m[i]ska s ovocem.
+93. Kocour m[i]luje teplé mléko.
+94. M[i]kuláš nosí dětem dárky.
+95. Za m[i]nutu zazvoní.
+96. V kasičce mám m[i]nce.
+97. Mám novou m[i]kinu s kapucí.
+98. Na lince stojí m[i]xér.
+99. M[i]mino spí v kočárku.
+100. Dívám se m[i]kroskopem na lístek.
+101. M[i]lena peče bábovku.
+102. Pes zm[i]zel za rohem.
+103. Táta si vzal do vlaku m[i]nerálku.
+104. Žirafa je m[i]lé zvíře.
+105. Do školy chodíme m[i]mo park.
 
 ### Střední
 1. M[y] máme rádi m[í]čové hry.
@@ -534,6 +746,36 @@ Z má snížené počty 51/39/30.
 58. Pohádku o chytré m[y]šce m[i] četla maminka.
 59. Ten nesm[y]sl si vym[y]slel brácha.
 60. Ve škole jsme se učili o pyram[i]dách a hm[y]zu.
+61. Když se hlem[ý]žď lekne, schová se do ulity a tykadla mu zm[i]zí.
+62. Dřevorubci m[ý]tili les u Kam[ý]ku.
+63. M[i]rek kopl m[í]č až na střechu.
+64. Kluci dm[ý]chali do balonku tak dlouho, až praskl a m[y] jsme se lekli.
+65. M[i]lena um[y]la všechny hrnky.
+66. Kom[i]ník vylezl na střechu a zm[i]zel v komíně.
+67. Ze stromů letí chm[ý]ří a m[y] kýcháme.
+68. Sova v noci loví m[y]ši a m[y] ji slyšíme houkat.
+69. Babička m[í]chá těsto a m[i]xér stojí v koutě.
+70. Na m[í]stě starého lesa je teď m[ý]tina.
+71. Za m[i]nutu zam[y]kají obchod.
+72. M[i]kuláš přinesl M[i]rkovi uhlí.
+73. Pod lupou jsme pozorovali drobný hm[y]z a M[í]ša si ho kreslila.
+74. Litom[y]šl má krásný zámek, řekla paní průvodkyně a m[i]le se usmála.
+75. Na zledovatělé silnici dostal kam[i]on sm[y]k.
+76. M[y]slím, že jsem se zm[ý]lil v počítání.
+77. M[i]mino se smálo, když jsme mu ukázali barevný m[í]ček.
+78. Na Kam[ý]ku se k nám nachom[ý]tl turista s mapou.
+79. M[y]š ukradla z m[i]sky kus sýra.
+80. M[í]ša si um[y]la ruce mýdlem.
+81. Kluci m[i]nuli bránu a m[í]č skončil v plotě.
+82. Večer m[y]jeme nádobí v m[y]čce.
+83. Nad Kam[ý]kem svítí m[i]liony hvězd.
+84. Housata mají jemné chm[ý]ří a m[i]lují vodu.
+85. M[y]slivec postavil krmelec na m[ý]tině u lesa.
+86. Kluk s m[i]kinou přes hlavu zm[i]zel ve tmě.
+87. Po zápase jsme si um[y]li kopačky a pečlivě zam[y]kali šatnu.
+88. Na hladině plavaly m[i]nce a m[í]stní děti je lovily.
+89. Po dešti vylézají hlem[ý]ždi a m[y] dáváme pozor, kam šlapeme.
+90. Na m[í]stním hřišti hrajeme m[í]čové hry.
 
 ### Těžká
 1. M[y] chceme m[í]t čisté ruce, a proto si je musíme m[ý]t.
@@ -581,6 +823,36 @@ Z má snížené počty 51/39/30.
 43. M[y]slivec ukázal Em[i]lovi drobné stopy, které ve sněhu nechala m[y]š.
 44. Ve skříni jsem našel m[i]kinu a kom[i]ks, o kterých jsem m[y]slel, že jsem je ztratil.
 45. Nemá sm[y]sl se hádat, kdo um[y]je nádobí, uděláme to m[y] dva spolu.
+46. Na pouť se nachom[ý]tl kouzelník a vytáhl z klobouku m[í]č i m[y]š.
+47. Na Kam[ý]ku jsme na kraji lesa viděli m[y]šku, jak sbírá zrníčka, a m[y] jsme byli potichu.
+48. Káčátka mají jemné chm[ý]ří, m[i]lují vodu a na m[í]stním rybníku plavou za mámou.
+49. M[i]rek, M[i]lena a M[í]ša hráli na zahradě s m[í]čem.
+50. Bouřka sm[ý]kala stany po louce, m[y] jsme je honili a M[i]rek se tomu smál.
+51. Kom[i]ník vylezl na střechu, zm[i]zel v komíně a za m[i]nutu byl celý černý.
+52. M[y]slivec ukázal dětem, jak m[ý]tit křoví, a M[i]lena mu pomáhala.
+53. Drak dm[ý]chal oheň z tlamy, m[y] jsme se schovali a rytíř si m[y]slel, že vyhrál.
+54. M[í]stní dřevorubci m[ý]tili les, m[y]slivci hlídali zvěř a m[y] děti jsme sbíraly šišky.
+55. M[i]xér rozmixoval jahody, m[y] jsme je nalili do m[i]sek a hned snědli.
+56. Za m[i]nutu začne zápas, m[y]slí si trenér, a kluci rychle zam[y]kají šatnu.
+57. Hm[y]z se schovává v trávě, m[y]ši v norách a m[i]lí ptáčci v hnízdech.
+58. M[i]kuláš přinesl do školy m[i]nce z čokolády a m[i]lé dopisy.
+59. V Litom[y]šli se k nám nachom[ý]tl průvodce a m[i]le nás provedl zámkem.
+60. Ze stromu padalo chm[ý]ří, m[y] jsme kýchali a M[í]ša musela k doktorovi.
+61. Když se zm[ý]lím, opravím to a m[y]slím na to, ať se chyba neopakuje, říká m[i]stryně.
+62. Po obědě táta m[y]l nádobí, m[y] jsme utírali a M[i]lena zametala.
+63. M[i]mino natáhlo ručičky po m[í]čku, ale m[í]ček se odkutálel.
+64. Hlem[ý]žď vylezl na m[i]sku s pejskovými granulemi a m[y] jsme se smáli.
+65. M[y]ška se vplížila do spíže, ale kocour ji zahnal m[i]mo dům a pak spokojeně zm[i]zel na půdě.
+66. Kamarád se zm[ý]lil, když m[y]slel, že m[ý]tina je za řekou.
+67. Táta m[y]je okna, sestra m[y]je nádobí a já zam[y]kám kola v garáži.
+68. M[í]ša m[i]luje m[i]kiny s obrázky a m[í]vá jich plnou skříň.
+69. Na zahradě jsme pozorovali hm[y]z, hlem[ý]ždě a m[y]ši.
+70. Strýc z Kam[ý]ku nás pozval na m[í]stní pouť, kde jsme vyhráli plyšovou m[y]š.
+71. M[y]slím, že se m[ý]líš, řekla M[i]lena a ukázala na mapu.
+72. Na táboře jsme večer dm[ý]chali do ohně, m[y]li ešusy a m[y]slivec nám vyprávěl strašidelné příběhy.
+73. M[i]rek zm[i]zel za rohem, protože si m[y]slel, že ho nikdo nevidí.
+74. Po m[í]stní řece pluly kachny a jejich mláďata s chm[ý]řím jsme m[y] krmili rohlíkem.
+75. M[i]nutu před koncem zápasu se kluk zm[ý]lil a m[í]č poslal do vlastní branky.
 
 ## P
 
@@ -660,6 +932,36 @@ Z má snížené počty 51/39/30.
 73. Nap[i]j se vody.
 74. Sešit má kovovou sp[i]rálu.
 75. Ježek je p[i]chlavý.
+76. Kdo zlobil, ať zp[y]tuje svědomí.
+77. Holub p[y]šně chodí po náměstí.
+78. Na květu tulipánu je žlutý p[y]l.
+79. Kůň má tvrdé kop[y]to.
+80. Na zádech nesu p[y]tel brambor.
+81. Koza má měkký p[y]sk.
+82. Rosa se ráno třp[y]tí na trávě.
+83. Za lež musel p[y]kat.
+84. Autobus do P[y]šel jede v osm.
+85. Kupuji p[y]tlík bonbonů.
+86. V dílně visí nová p[i]la.
+87. Op[i]ce loupe banán.
+88. P[i]rát hledá poklad.
+89. Náš soused je p[i]lot.
+90. Kap[i]tán stojí na lodi.
+91. Pečeme p[i]škoty.
+92. Sestra má na nose p[i]hy.
+93. Doktor vzal p[i]nzetu.
+94. Na podzim p[i]lně uklízíme zahradu.
+95. Myška tiše p[i]ští.
+96. Čteme první kap[i]tolu.
+97. V zoo jsme viděli tap[i]ra.
+98. Kuchař upekl p[i]rohy.
+99. Brácha je p[i]lný žák.
+100. Ve stodole stojí p[y]tle s obilím.
+101. Na pláži jsme jedli p[i]zzu.
+102. Sestra se p[y]šní novými šaty.
+103. Na p[i]knik si bereme deku.
+104. Na p[y]sku mám opar.
+105. Na tržnici prodávají p[i]stácie.
 
 ### Střední
 1. Na pískoviště jsme přinesli p[y]tel p[í]sku.
@@ -722,6 +1024,36 @@ Z má snížené počty 51/39/30.
 58. P[i]pi Dlouhá punčocha zvedla koně, i když měl těžká kop[y]ta.
 59. Maminka se zap[ý]řila, když jí táta zahrál na p[i]áno.
 60. Slep[i]ce hrabaly v trávě, kde rostl p[ý]r.
+61. Táta vytrhával ze záhonu p[ý]r a p[í]skal si u toho.
+62. Ve tmě jsem klop[ý]tl o p[i]lu, kterou táta nechal na zahradě.
+63. P[i]ráti schovali poklad do p[í]sku.
+64. Netop[ý]r vyletěl za soumraku a tiše p[i]štěl.
+65. Slep[ý]š se schoval pod p[y]tel s pískem.
+66. Op[i]ce ukradla turistovi p[i]tí.
+67. Kap[i]tán lodi zap[í]skal na píšťalku.
+68. Teta se zap[ý]řila, když jí strejda přinesl p[i]voňky.
+69. Včely sbírají p[y]l a p[i]lně létají z květu na květ.
+70. P[i]lot zap[í]nal motory.
+71. Kluk klop[ý]tal po kamenech a zranil si p[y]sk.
+72. V mrazu se kos načep[ý]řil a čekal, až mu přineseme jablka z p[y]tle.
+73. P[i]hatá holčička jedla p[i]škoty.
+74. Kůň měl na kop[y]tech nové podkovy, které se třp[y]tily.
+75. Pes p[i]l z kaluže a pak klop[ý]tal domů.
+76. Fotbalisté z P[y]šel vyhráli turnaj a byli na sebe p[y]šní.
+77. Sp[i]sovatel přečetl dětem první kap[i]tolu.
+78. Na p[í]sku se třp[y]tily mušle.
+79. Za nepořádek v dílně jsme p[y]kali, táta nám zabavil p[i]lku.
+80. V zoo jsme viděli tap[i]ra a op[i]ce.
+81. Kluk p[y]šně ukazoval, jak se jeho nové kolo třp[y]tí.
+82. Kozy okusovaly p[ý]r a p[y]sky měly zelené.
+83. V cukrárně jsme si dali p[i]škotovou roládu a p[i]li horkou čokoládu.
+84. Netop[ý]ři a slep[ý]ši jsou chránění živočichové.
+85. Na p[i]rátské lodi se třp[y]til zlatý poklad.
+86. Mladý kohout se načep[ý]řil a p[y]šně zakokrhal.
+87. P[i]sklata p[í]pají v hnízdě.
+88. Sestra se zap[ý]řila, když dostala za p[í]semku jedničku.
+89. Hříbě se postavilo na tenké nožky, klop[ý]talo a ťukalo kop[ý]tky o zem.
+90. P[í]sničku o p[i]rátech zpívá celá třída.
 
 ### Těžká
 1. Včela sbírala p[y]l, zatímco brácha p[i]l limonádu a p[í]skal si.
@@ -769,6 +1101,36 @@ Z má snížené počty 51/39/30.
 43. Sp[i]sovatel pop[i]sal, jak p[y]šný princ zp[y]toval svědomí.
 44. Ve škole jsme se učili, že včely op[y]lují květy, a p[i]lně jsme si to zap[i]sovali do sešitu s kovovou sp[i]rálou.
 45. Babička zašívala děravý p[y]tel, vytáhla si třísku p[i]nzetou a pak se nap[i]la čaje.
+46. Na krmítku se sýkorky načep[ý]řily, aby jim nebyla zima, a p[i]lně zobaly semínka z p[y]tlíku.
+47. V P[y]šelích jsme potkali opravdového p[i]lota a dostali jsme od něj p[í]šťalku.
+48. Na oslavě se zap[ý]řil i děda, když jsme mu zazp[í]vali p[í]sničku k narozeninám.
+49. P[i]ráti zakopali poklad do p[í]sku a kap[i]tán nakreslil mapu.
+50. Na půdě visí netop[ý]ři, ve sklepě stojí p[y]tle s bramborami a na zahradě kvetou p[i]voňky.
+51. Kluk se p[y]šně chlubil, ale pak klop[ý]tl na schodech a p[y]kal za svou chloubu rozbitým kolenem.
+52. Op[i]ce v zoo ukradla ošetřovateli p[y]tlík oříšků a p[i]štěla radostí.
+53. Teta pěstuje p[i]voňky, strejda je p[i]lně zalévá a já si u toho p[í]skám.
+54. Včely sbírají p[y]l, p[i]lně létají a v úlu se jim třp[y]tí med.
+55. Sp[i]sovatel p[í]še knihu o p[i]rátovi, který se p[y]šnil dlouhými vousy.
+56. Po hádce se sestrou jsem zp[y]toval svědomí a koupil jsem jí p[i]škotový dort s p[i]stáciemi.
+57. Kovář přibil koni podkovy na kop[y]ta, p[i]lníkem upravil hřebíky a pak se nap[i]l studené vody.
+58. Na stavbě nosili dělníci p[y]tle s cementem, řezali p[i]lou prkna a p[í]skali si.
+59. Slep[ý]š vypadá jako had, ale je to beznohá ještěrka, p[í]še se v knize, kterou p[i]lně čteme.
+60. Kohout se p[y]šně procházel po dvoře, načep[ý]řil peří a zakokrhal tak, že se sp[í]cí kočka probudila.
+61. Na pouti v P[y]šelích jsme vyhráli p[i]rátský klobouk a domů jsme šli p[y]šní.
+62. P[i]lot letadla nám zamával, kap[i]tán lodi zatroubil a my jsme p[y]šně mávali zpátky.
+63. Na poli se rozrostl p[ý]r, děda ho p[i]lně vytrhával a p[y]tle s plevelem odvezl na kompost.
+64. Vrabci se načep[ý]řili, zap[í]pali a p[i]lně zobali drobky.
+65. Kocour vypil mléko, olízl si p[y]sk a usnul na p[y]tli vedle p[í]pajících kuřat.
+66. Kap[i]tán p[y]šně oznámil, že loď za chvíli přistane, a p[i]lot zapnul motory.
+67. Když na jaře kvetou stromy, sestra kýchá kvůli p[y]lu, polyká p[i]lulky a p[i]je hodně vody.
+68. Pes si při běhu poranil tlapku, klop[ý]tal a p[i]štěl, a tak mu veterinář vytáhl trn p[i]nzetou.
+69. Na vánočním stromku se třp[y]tí ozdoby, p[i]škoty voní z kuchyně a my zp[í]váme koledy.
+70. Za zlobení musel kluk p[y]kat, nesměl na p[i]knik a doma psal p[í]smenka.
+71. Na túře jsme klop[ý]tali přes kořeny, p[i]li ze studánky a večer jsme p[y]šně ukazovali puchýře.
+72. Silná P[i]pi zvedla koně nad hlavu a p[y]šně se na nás usmála p[i]hatým obličejem.
+73. V zahradnictví prodávali p[i]voňky, třp[y]tivé květináče a p[y]tle s hlínou.
+74. Kluci z P[y]šel vyhráli turnaj, p[y]šně zvedli pohár a p[y]tel bonbonů rozdělili mezi všechny.
+75. Na p[í]sečné pláži jsme stavěli hrad, p[i]li ledový čaj a p[í]skali na racky.
 
 ## S
 
@@ -848,6 +1210,36 @@ Z má snížené počty 51/39/30.
 73. Děda nos[i]l klobouk.
 74. Ve škole visí has[i]cí přístroj.
 75. Kluci zápas[i]li na žíněnce.
+76. Za domem vede rušná s[i]lnice.
+77. Na mezi panáčkuje s[y]sel.
+78. Táta je s[i]lný jako medvěd.
+79. Ráno bylo s[y]chravo a mlhavo.
+80. Hasiči zapnuli s[i]rénu.
+81. Had v trávě tiše s[y]čí.
+82. Na stole leží s[y]rová mrkev.
+83. Do polévky s[y]peme sůl.
+84. Děkuji, už jsem s[y]tý.
+85. Strejda má malého s[y]na.
+86. Na zahradě us[y]chá tráva.
+87. Čaj cedíme přes s[i]tko.
+88. S[i]mona jezdí na koni.
+89. S[i]lvestr je poslední den roku.
+90. V lese roste os[i]ka.
+91. Mobil ztratil s[i]gnál.
+92. S[i]lák zvedl činku.
+93. Malé děti s[y]pou písek do kyblíku.
+94. V létě jedeme na S[i]cílii.
+95. Sestra se jmenuje S[i]lvie.
+96. Na S[i]biři žijí tygři.
+97. S[y]novec přijel na prázdniny.
+98. V zimě s[y]peme chodník pískem.
+99. Kocour s[y]kl na psa.
+100. Holub má s[i]vé peří.
+101. Kluk s[y]pal cukr do čaje.
+102. V krabičce zbyla jedna s[i]rka.
+103. S[y]sel si dělá zásoby na zimu.
+104. S[i]nice zbarvila rybník do zelena.
+105. Pára s[y]čí v hrnci.
 
 ### Střední
 1. K snídani jsem měl chleba se s[ý]rem a byl jsem s[y]tý.
@@ -910,6 +1302,36 @@ Z má snížené počty 51/39/30.
 58. S[ý]ček s[i] sedl na komín.
 59. S[ý]korky zobaly brus[i]nky z keříku.
 60. Slyšel js[i] ten s[y]kot?
+61. Na pastvině jsme pozorovali s[y]sla a s[i]lný vítr nám čechral vlasy.
+62. Strýc S[i]lvestr nám nas[y]pal do dlaní ořechy.
+63. Po s[y]chravém dni jsme si doma dali chleba se s[ý]rem.
+64. Rybáři opravovali s[í]tě a s[i]lná lana.
+65. S[ý]kora si postavila hnízdo v dutině staré os[i]ky.
+66. Na s[i]lnici houkala hasičská s[i]réna.
+67. Můj s[y]n je už s[y]tý, řekla maminka číšníkovi.
+68. S[i]mona vyhrála závod, protože měla nejvíc s[í]ly.
+69. Kocour s[y]čel a s[ý]kory odletěly.
+70. Za s[i]lného sucha us[y]chají louky.
+71. Do s[í]tě se chytil s[ý]ček, ale hajný ho vysvobodil.
+72. Do pytlíku jsme s[y]pali s[ý]rové křupky.
+73. Malé kotě bylo s[i]rotek, a tak ho s[i]lná fenka zahřívala.
+74. Na jaře slunce s[í]lí a ze s[i]lnic mizí sníh.
+75. S[y]sel si nanosil do nory zrní a byl s[y]tý.
+76. Na S[i]cílii jsme ochutnali s[ý]r z ovčího mléka.
+77. Na podzim je s[y]chravo a s[ý]korky hledají potravu.
+78. Had s[y]kl tak s[i]lně, že jsme utekli.
+79. S[i]lvie dostala k svátku s[í]ťovku na míče.
+80. Kuchař s[y]pal s[ý]r na těstoviny.
+81. Nas[y]pal jsem do misky ořechy a s[ý]korka si hned jeden odnesla.
+82. Mobil neměl s[i]gnál, a tak jsme s[i]lnici hledali podle mapy.
+83. Ve stanu jsme natáhli s[í]ť proti komárům a ráno jsme snídali s[ý]r s chlebem.
+84. Os[i]ky a břízy rostou podél s[i]lnice do vsi.
+85. S[y]chravé počasí nevadí s[y]slům, ti spí v noře.
+86. Kluci s[y]čeli jako hadi a S[i]mona se lekla.
+87. S[y]novec vyrobil pro s[ý]korky dřevěnou budku.
+88. Na S[i]lvestra jsme zapálili prskavky s[i]rkou.
+89. Za horka us[y]chají potoky a ryby nemají s[í]lu plavat.
+90. S[y]rová mrkev a s[ý]r jsou zdravá svačina.
 
 ### Těžká
 1. S[ý]rová pomazánka voní krásně, ale s[í]rové prameny v lázních s[i]lně páchnou.
@@ -957,6 +1379,36 @@ Z má snížené počty 51/39/30.
 43. Něco tu s[y]čí, as[i] je to pneumatika, nebo js[i] to ty?
 44. S[ý]kora s[i] postavila hnízdo v budce, kterou jsme pověs[i]li na strom.
 45. Ve s[ý]pce bylo s[y]pké obilí a myši s[i] tam žily jako v pohádce.
+46. Ve stanici pro zraněná zvířata pečují o s[ý]čka, který se zamotal do s[í]tě, a ten teď s[í]lí každým dnem.
+47. Na pískovišti jsme s[y]pali hrad, s[i]lnější kluci nosili vodu a S[i]mona zdobila věže mušlemi.
+48. V kuchyni s[y]čela pánev, s[ý]r se roztékal a táta s[y]pal na pizzu bylinky.
+49. Na s[i]lnici byla mlha, protože bylo s[y]chravo, a hasičská s[i]réna zněla z dálky.
+50. Malý s[y]sel vykoukl z nory, s[y]kl na nás a schoval se, protože ho vyděsila s[i]réna.
+51. V zimě s[ý]korky hladoví, a tak jim děda s[y]pe slunečnici a věší na strom lojové koule v s[í]ťce.
+52. Strýc S[i]lvestr je s[i]lák a unese i s[í]ť plnou ryb.
+53. Rybáři opravili s[í]tě, nas[y]pali do vody krmení a čekali na s[i]gnál od kapitána.
+54. Kluk už byl s[y]tý, ale když uviděl s[ý]rový koláč, s[í]la vůle ho opustila.
+55. Na S[i]cílii je s[i]lné slunce, a proto tam tráva v létě us[y]chá.
+56. Po s[y]chravém podzimu přišla zima, s[ý]kory hladověly a my jsme jim s[y]pali zrní.
+57. S[i]mona a S[i]lvie nas[y]paly slepicím zrní a pak si lehly do houpací s[í]tě.
+58. Had s[y]čel, kocour s[y]kal a pes štěkal tak s[i]lně, že se probudil celý dům.
+59. S[y]rová zelenina je zdravá, s[ý]r dodá s[í]lu a s[i]rup z bezu je dobrý na kašel.
+60. Na lodi zachytili s[i]gnál, rybáři natáhli s[í]tě a námořníci s[y]pali sůl na ulovené ryby.
+61. S[y]novec chtěl vidět s[y]sla, ale počasí bylo s[y]chravé, a tak zůstali doma.
+62. Malé kotě zůstalo s[i]rotkem, ale s[i]lná fenka ho zahřívala, až zes[í]lilo.
+63. Na s[í]dlišti postavili hřiště, dělníci nas[y]pali písek a přiběhl tam i s[y]n paní domovnice.
+64. Za s[i]lného větru se os[i]ky chvěly a s[ý]korky se schovaly do budky.
+65. Kuchař s[y]pal mouku, přidal s[ý]r a pak přes s[í]tko scedil polévku.
+66. Za horka us[y]chá tráva, s[y]sli schovávají zásoby a hasiči mají s[i]rény připravené.
+67. Cestou po s[i]lnici jsme viděli pole se s[y]sly a s[ý]korky na drátech.
+68. Táta nas[y]pal do kamen uhlí, zapálil oheň s[i]rkou a za chvíli kamna s[y]čela horkem.
+69. Pozorovali jsme s[ý]čka dalekohledem, ale s[i]lný vítr a s[y]chravo nás zahnaly domů.
+70. S[i]lák v cirkusu měl tolik s[í]ly, že unesl tři pytle s[y]pkého písku.
+71. S[y]n paní učitelky dostal k narozeninám s[i]rénu na kolo a celé odpoledne s ní houkal po s[i]lnici.
+72. Kocour s[y]čel na s[ý]korku za oknem, ale přes s[í]ť ji chytit nemohl.
+73. S[y]rové těsto jsme vyválely, pos[y]paly s[ý]rem a S[i]mona ho dala do trouby.
+74. Na S[i]biři bývají s[i]lné mrazy, a tak lidé nosí kožichy a jedí s[y]tá jídla.
+75. Děda zasadil os[i]ku, s[y]n zasel trávu a vnuk s[y]pal hnojivo.
 
 ## V
 
@@ -1036,6 +1488,36 @@ Z má snížené počty 51/39/30.
 73. Chci postav[i]t hrad z písku.
 74. Táta umí oprav[i]t kolo.
 75. Nezapomeň pozdrav[i]t paní učitelku.
+76. V[y] jste ale šikovní!
+77. Ten strom je v[y]soký.
+78. V[y]žle štěká na pošťáka.
+79. Naše v[y]žle umí podat tlapku.
+80. Na dvoře je velký pov[y]k.
+81. Pes si zv[y]kl na nový domov.
+82. Kluk v[y]skočil z postele.
+83. Na hřišti jsme v[i]děli ježka.
+84. Na zahradě stojí v[i]dle.
+85. Na zdi v[i]sí obraz.
+86. V noci přišla v[i]chřice.
+87. Pomeranč má hodně v[i]tamínů.
+88. V[i]lém hraje na housle.
+89. V[i]ktor umí plavat.
+90. Za školou je v[i]nice.
+91. Ježek se sv[i]nul do klubíčka.
+92. Na střeše je malý v[i]kýř.
+93. Telefon v kapse v[i]bruje.
+94. Známe prav[i]dla hry.
+95. V[y]soko na nebi letí čáp.
+96. V[y]běhli jsme ven.
+97. V[y]lezli jsme na kopec.
+98. Dnes v[i]dím duhu.
+99. V[y]tahujeme sáně ze sklepa.
+100. V muzeu jsou staré mince ve v[i]tríně.
+101. Táta si zv[y]ká na nové brýle.
+102. Lékař řekl, že mám v[i]rózu.
+103. Kocour v[y]lezl na strom.
+104. Lano je ov[i]nuté kolem stromu.
+105. Z konve v[y]tekla voda.
 
 ### Střední
 1. V lese v[y]je vlk a v[í]tr hučí.
@@ -1098,6 +1580,36 @@ Z má snížené počty 51/39/30.
 58. Na háčku v[i]sí vodítko pro naše v[y]žle.
 59. Žirafa je v[y]soká, ale má malou hlav[i]čku.
 60. V[y] se dneska bav[i]te skvěle.
+61. V[y]dra chytila rybu a v[í]tězně s ní vylezla na břeh.
+62. V[í]la tančila na louce v měsíčním sv[i]tu.
+63. Vlk v[y]l do tmy a v[ý]r houkal na stromě.
+64. O v[í]kendu jsme v horách v[i]děli kamzíky.
+65. Pes žv[ý]kal kost a v[y]žle mu ji závidělo.
+66. V[i]chřice vyvrátila stromy a v[í]tr hvízdal celou noc.
+67. Na v[ý]letě jsme v[y]lezli na rozhlednu.
+68. Na stole sv[í]tí sv[í]čka.
+69. Na novou školu jsme si rychle zv[y]kli a máme tam v[í]c kamarádů.
+70. Paní učitelka nám v[y]světlila prav[i]dla hry.
+71. Na zahradě v[i]sí houpačka a v[í]tr s ní houpe.
+72. V[y]žle v[y]běhlo na zahradu a začalo hrabat.
+73. V[i]ktor vyhrál v kv[í]zu první místo.
+74. Na louce jsme natrhali kv[í]tí a babička z něj uv[i]la věneček.
+75. Kočka si zv[y]kla na nový domov a ráda sedí v[y]soko na skříni.
+76. V[í]ko od hrnce spadlo na zem a kocour v[y]skočil leknutím.
+77. Krávy přežv[y]kují trávu a v[í]tr jim čechrá srst.
+78. V[y]soko v horách žije sv[i]šť.
+79. Ve v[i]le u lesa bydlí paní, která chová v[y]žle.
+80. Večer jsme v[i]děli, jak na obloze sv[í]tí kometa.
+81. V létě byla na náměstí v[ý]heň, a tak jsme v[y]hledali stín.
+82. Když trenér oznámil v[ý]hru, v šatně nastal pov[y]k.
+83. Na v[i]nici jsme pomáhali sbírat hrozny a v[í]tr nám foukal do zad.
+84. Pes celou noc v[y]l, protože si nezv[y]kl být sám.
+85. Z v[i]kýře jsme v[i]děli celé město.
+86. V[y] dva si vezměte v[i]dle a pojďte pomoct.
+87. Telefon v[i]broval a sestra v[y]skočila z křesla.
+88. V[ý]r a v[y]dra jsou chránění živočichové.
+89. V[i]tamíny nám pomáhají, abychom měli v[í]c síly.
+90. Katedrálu svatého V[í]ta jsme v[i]děli z Petřína.
 
 ### Těžká
 1. Vlk v[y]l na měsíc, zatímco děvčátko v[i]lo věneček z kv[í]tí.
@@ -1145,6 +1657,36 @@ Z má snížené počty 51/39/30.
 43. Pov[y]k ve třídě utichl, až když paní učitelka zv[ý]šila hlas a začala mluv[i]t o v[ý]letě.
 44. V[i]šně dozrály, kosi na ně sedali v[y]soko ve větvích a my jsme je plašili hlasitým v[ý]skáním.
 45. Kdo chce v[y]hrát, musí dodržovat prav[i]dla a nesmí podvádět, to v[y] přece víte.
+46. Když pošťákovi spadla taška, nastal pov[y]k, protože v[í]tr rozfoukal dopisy až k sousedově v[i]le.
+47. V zaparkovaném autě byla v[ý]heň, tak jsme v[y]běhli ven a čekali, až v[í]tr auto ochladí.
+48. V[y]dra se v[y]nořila u jezu, chvíli se v[y]hřívala na slunci a pak zmizela pod hladinou.
+49. V[i]ktor tvrdil, že v[i]děl v lese v[í]lu, ale nikdo mu to nevěřil.
+50. V[ý]r houkal v[y]soko na stromě a v[i]chřice lámala větve.
+51. Na v[í]kend jsme jeli na chatu, v[y]lezli na rozhlednu a v[i]děli tři hrady.
+52. V[y]žle si zv[y]klo na nový obojek a už ho nežv[ý]ká.
+53. Za oknem kv[í]lel v[í]tr, ale na stole sv[í]tily sv[í]čky.
+54. V noci vlk v[y]l, v[ý]r houkal a my jsme se báli v[y]lézt ze stanu.
+55. Na v[i]nici jsme pomáhali dědovi, v[y]nášeli koše s hrozny a v[í]tr nám čechral vlasy.
+56. V[i]lém si zv[y]kl chodit na tréninky, a proto v[y]hrál závod ve skoku do v[ý]šky.
+57. V[i]dle, hrábě a lopaty v[i]sí v kůlně, kam v[y] nesmíte chodit.
+58. V[i]chřice v[y]vrátila stromy, v[í]tr hvízdal a v[ý]r se schoval v dutině.
+59. Na horách jsme v[i]děli sv[i]ště, kteří pískali z v[ý]šky skal.
+60. V pohádce v[í]la splnila chudému chlapci přání, a tak si v[y]bral v[i]lu s velkou zahradou.
+61. Krávy přežv[y]kovaly trávu, v[í]tr jim čechral srst a ve v[y]soké trávě cvrkali cvrčci.
+62. V[í]tek si zapsal prav[i]dla hry, ale stejně v[y]hrála sestra.
+63. V horách jsme slyšeli, jak vlci v[y]jí, a ráno jsme v[i]děli jejich stopy v[y]soko ve sněhu.
+64. Na kolotoči jsme v[ý]skali, v[í]tr nám foukal do tváří a táta nás v[i]děl z lavičky.
+65. Ve v[i]le na kopci bydlí v[y]soký pán, který chová dvě v[y]žlata.
+66. Na trhu byl pov[y]k, protože prodavač v[y]volával ceny a v[í]tr mu shazoval stánek.
+67. Pod v[í]kem staré krabice jsme našli v[i]zitky a dědovo v[y]svědčení.
+68. Kočka seděla v[y]soko na v[i]kýři a dívala se, jak v[í]tr žene mraky.
+69. Na v[ý]stavě psů v[y]hrálo naše v[y]žle první cenu.
+70. Doktor řekl, že mám v[i]rózu, a tak jsem musel jíst v[i]tamíny a v[y]ležet tři dny v posteli.
+71. V[y] jste tak v[y]rostli, že vás skoro nepoznávám, řekla babička a v[í]tala nás ve dveřích.
+72. Když autobus v[y]jel na kopec, v[i]děli jsme v[i]nice a starý hrad.
+73. V zoo jsme pozorovali v[y]dry, v[ý]ra i sv[i]ště.
+74. Za v[í]tězství v turnaji jsme dostali v[y]soký pohár a celý tým v[ý]skal.
+75. Děda si nikdy nezv[y]kl na mobil, a když telefon v[i]broval, lekl se a v[y]skočil z křesla.
 
 ## Z
 (Méně slov, proto snížené počty: 51 lehkých, 39 středních, 30 těžkých.)
@@ -1201,6 +1743,36 @@ Z má snížené počty 51/39/30.
 49. Musíme poraz[i]t soupeře.
 50. Hráči se postavili na své poz[i]ce.
 51. Nechci si kaz[i]t zuby.
+52. Ráno vstáváme brz[y].
+53. Kocour si olízl jaz[y]kem tlapku.
+54. Autobus jede až do Ruz[y]ně.
+55. Na jaře brz[y] kvetou sněženky.
+56. Lízátko mi obarvilo jaz[y]k na modro.
+57. Venku je z[i]ma.
+58. Batoh se zavírá na z[i]p.
+59. Na z[i]mu si kupujeme teplé boty.
+60. Do bábovky dáme roz[i]nky.
+61. Z[i]ta má ráda koně.
+62. Ježek z[i]muje v listí.
+63. Kluk sedí mez[i] dvěma kamarády.
+64. Ve vlaku seděl ciz[i]nec s mapou.
+65. Babička pěstuje z[i]mostráz.
+66. Hroz[i]nky jsou sladké.
+67. Koz[i]čka mečí na louce.
+68. Na koncert přijeli muz[i]kanti.
+69. Kozy se pasou mez[i] skalami.
+70. V Braz[i]lii je teplo.
+71. Děda má z[i]nkovou vanu.
+72. Jaz[y]kem cítíme chuť.
+73. Brz[y] bude léto.
+74. Po tváři jí stekla slz[i]čka.
+75. Kluk má rád z[i]mní sporty.
+76. Brz[y] ráno kokrhá kohout.
+77. Had vystrkuje jaz[y]k.
+78. Z[i]kmund byl český král.
+79. Na podzim se brz[y] stmívá.
+80. Mez[i] stromy běží srnka.
+81. Babička bydlí v Ruz[y]ni.
 
 ### Střední
 1. Brz[y] ráno jsem z[í]val.
@@ -1242,6 +1814,36 @@ Z má snížené počty 51/39/30.
 37. Mez[i] stromy brz[y] vyjde slunce.
 38. U jez[í]rka se napila liška a olízla si jaz[y]kem čumák.
 39. Naše kapela se naz[ý]vá Veselí muz[i]kanti.
+40. Jak se naz[ý]vá ptáček, který v z[i]mě sedá na krmítko?
+41. Na hodině cizího jaz[y]ka jsme se učili nová slovíčka a brz[y] je umíme.
+42. Hřiště v Ruz[y]ni je mez[i] dvěma ulicemi.
+43. Ciz[i]nec se ptal, jak se naz[ý]vá tahle ulice.
+44. V bábovce byly roz[i]nky a mez[i] nimi oříšky.
+45. Z[i]ta si brz[y] zvykla na novou školu.
+46. Kolibřík saje nektar dlouhým jaz[y]kem a brz[y] je sytý.
+47. Kytky z balkonu přez[i]mují ve sklepě a brz[y] na jaře je zase vyneseme ven.
+48. Děda naz[ý]vá naši kočku princeznou, protože spí jen na polštáři mez[i] plyšáky.
+49. V Braz[i]lii se mluví portugalským jaz[y]kem.
+50. Rybník v z[i]mě zamrzl a brz[y] se po něm bruslilo.
+51. Muz[i]kanti si na pódiu sedli mez[i] dva reproduktory.
+52. Koz[i]čka olizovala sůl jaz[y]kem.
+53. Z[í]tra si vezmu z[i]mní bundu, protože má mrznout.
+54. Z[i]mostráz roste mez[i] záhony.
+55. Ten ptáček se naz[ý]vá červenka a brz[y] na jaře zpívá.
+56. Ciz[i]nci mluvili jaz[y]kem, kterému jsme nerozuměli.
+57. Malé děti z[í]raly z okna na první z[i]mní vločky.
+58. Táta natankoval benz[í]n a brz[y] jsme vyrazili.
+59. Ve škole jsme se učili, jak se naz[ý]vají části rostlin, a z[í]tra o tom budeme psát.
+60. Srnka stála na louce, ale brz[y] zmizela mez[i] keři.
+61. Na voz[í]ku jsme vezli kočku Z[i]tu k veterináři.
+62. Jaz[y]ky ohně olizovaly polena a brz[y] bylo v chatě teplo.
+63. Kluk pokaz[i]l vlaštovku a brz[y] složil novou.
+64. V Ruz[y]ni má děda zahradu, kde brz[y] zrají třešně.
+65. Zatoulané kotě přez[i]movalo v naší kůlně mez[i] dřevem.
+66. Na muz[i]kál jsme jeli brz[y] odpoledne.
+67. Žirafa má tmavý jaz[y]k, kterým trhá listy, i když jsou mez[i] trny.
+68. Z[i]mní spáči usínají brz[y] na podzim.
+69. Dědeček naz[ý]val traktor železným koněm a jezdil s ním až do z[i]my.
 
 ### Těžká
 1. Z[í]tra brz[y] ráno poletíme z Ruz[y]ně k moři.
@@ -1274,3 +1876,33 @@ Z má snížené počty 51/39/30.
 28. Déšť pokaz[i]l náš výlet, ale brz[y] přestal a mez[i] mraky vysvitlo slunce.
 29. Mez[i] muz[i]kanty byl i kluk, který se brz[y] stal hvězdou kapely.
 30. Jez[i]nky a Bezinky, Mraz[í]k a Popelka jsou pohádky, které brz[y] uvidíme v televizi.
+31. Na hodině cizího jaz[y]ka jsme se učili, jak se anglicky naz[ý]vá z[i]ma.
+32. Ciz[i]nec se v Ruz[y]ni ztratil, ale brz[y] mu někdo ukázal cestu.
+33. V z[i]mě ježci přez[i]mují pod listím a brz[y] na jaře vylezou.
+34. Žába chytá mouchy jaz[y]kem tak rychle, že to mez[i] tím ani nestihneme spatřit, a brz[y] je sytá.
+35. Z[i]ta a Z[i]kmund se dohodli, že z[í]tra vstanou brz[y].
+36. Na pouti hráli muz[i]kanti, prodávaly se hroz[i]nky v čokoládě a brz[y] začal ohňostroj.
+37. Jak se naz[ý]vá ten jaz[y]k, kterým mluví v Braz[i]lii?
+38. Ve sklepě jsme našli z[i]nkovou vanu a dědův voz[í]k, ale brz[y] jsme je zase uklidili.
+39. Kocour seděl mez[i] květináči, olizoval si jaz[y]kem srst a z[í]ral na ptáky.
+40. V z[i]mě jsme krmili ptáky, brz[y] ráno jsme sypali zrní a koz[i]čkám nosili seno.
+41. Ve vlaku seděl ciz[i]nec, mluvil neznámým jaz[y]kem a z[í]val.
+42. Po Ruz[y]ni jezdí autobusy, mez[i] domy rostou stromy a brz[y] tam otevřou nový park.
+43. Bratr pokaz[i]l dort, ale brz[y] upekl nový a ozdobil ho roz[i]nkami.
+44. Lékař se mi podíval na jaz[y]k a řekl, že rýma brz[y] přejde a z[í]tra můžu do školy.
+45. Čápi z[i]mují v Africe, a tak brz[y] odletí a my budeme z[í]rat na prázdná hnízda.
+46. Mez[i] kamarády mám i kluka z Braz[i]lie, který mluví třemi jaz[y]ky.
+47. O z[i]mních prázdninách jsme stavěli sněhuláka, z[i]ma nám nevadila a brz[y] jsme měli červené tváře.
+48. Náš pes se naz[ý]vá Bobík, má dlouhý jaz[y]k a brz[y] ráno nás budí.
+49. Na stole stála váz[i]čka s kytkou a mez[i] talíři ležely roz[i]nky.
+50. Koz[i]čka utekla mez[i] sousedovy záhony a okousala tam z[i]mostráz.
+51. Brz[y] ráno jsme vyrazili do Ruz[y]ně a cestou jsme si říkali jaz[y]kolamy.
+52. Ciz[i]nci naz[ý]vají Prahu matkou měst a brz[y] ráno už fotí Karlův most.
+53. Ze z[i]mních bot jsme vytřepali sníh, mokré čepice jsme pověsili mez[i] kamna a brz[y] bylo všechno suché.
+54. Ve škole jsme hráli divadlo o jez[i]nkách, Z[i]ta hrála babičku a brz[y] všichni tleskali.
+55. Z[í]tra pojedeme do Ruz[y]ně za tetou, která brz[y] slaví narozeniny.
+56. Kluk vyplázl jaz[y]k, ale paní učitelka to viděla, a tak z[í]tra musí zůstat po škole a uklidit mez[i] lavicemi.
+57. V prosinci brz[y] napadne sníh a mez[i] Vánoci a Novým rokem máme z[i]mní prázdniny.
+58. Na z[i]mní procházce mimino ochutnalo sníh jaz[ý]čkem a brz[y] chtělo další.
+59. Na hodině jsme se dozvěděli, že mez[i] zvířaty má nejdelší jaz[y]k mravenečník, a brz[y] jsme to vyprávěli doma.
+60. Zubař naz[ý]vá cukr nepřítelem zubů a radí, ať si je čistíme brz[y] ráno i večer a mez[i] jídly nemlsáme.
